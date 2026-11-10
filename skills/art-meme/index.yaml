@@ -1173,10 +1173,10 @@ works:
     bindings:
       the-condemned: condemned
       the-squad: squad
-  - structure: grim-necessary-work
+  - structure: accusation-vs-indifference
     bindings:
-      the-executor: squad
-      the-task: condemned
+      the-accuser: condemned
+      the-indifferent: squad
 - id: homer-gulfstream
   title: The Gulf Stream
   artist: Winslow Homer

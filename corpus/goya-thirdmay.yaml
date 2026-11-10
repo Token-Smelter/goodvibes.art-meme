@@ -25,5 +25,5 @@ targets:
 uses:
   - structure: the-reckoning
     bindings: { the-condemned: condemned, the-squad: squad }
-  - structure: grim-necessary-work
-    bindings: { the-executor: squad, the-task: condemned }
+  - structure: accusation-vs-indifference
+    bindings: { the-accuser: condemned, the-indifferent: squad }

@@ -2,13 +2,13 @@
 
 | Structure | Works |
 |---|---|
-| accusation-vs-indifference | ciseri-eccehomo |
+| accusation-vs-indifference | ciseri-eccehomo, goya-thirdmay |
 | demanded-proof | caravaggio-thomas |
 | denial-amid-disaster | bruegel-icarus, homer-gulfstream, millais-ophelia |
 | disproportionate-pain | caravaggio-lizard |
 | feral-consumption | goya-saturn |
 | fragile-edifice | chardin-cards |
-| grim-necessary-work | gentileschi-judith, goya-thirdmay, titian-sisyphus |
+| grim-necessary-work | gentileschi-judith, titian-sisyphus |
 | hubris-before-fall | rubens-phaeton |
 | premature-celebration | rembrandt-belshazzar |
 | self-destruction | goya-saturn, repin-ivan |

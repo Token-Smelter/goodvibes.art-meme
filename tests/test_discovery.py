@@ -125,8 +125,8 @@ class CommittedCorpusTests(unittest.TestCase):
 
     def test_new_multi_use_paintings_surface_under_both_structures(self):
         for wid, first, second, q in [
-            ("goya-thirdmay", "the-reckoning", "grim-necessary-work",
-             "firing squad condemned executes grim necessary work"),
+            ("goya-thirdmay", "the-reckoning", "accusation-vs-indifference",
+             "firing squad condemned accusation indifference"),
             ("titian-sisyphus", "the-eternal-task", "grim-necessary-work",
              "eternal task boulder grim necessary work"),
         ]:
@@ -138,8 +138,8 @@ class CommittedCorpusTests(unittest.TestCase):
     def test_grim_work_offers_distinct_paintings_and_respects_exclusions(self):
         ids = lambda *f: {a["id"] for s in self.discover("grim necessary work", *f)["structures"]
                           if s["structure"] == "grim-necessary-work" for a in s["artworks"]}
-        self.assertGreaterEqual(ids(), {"gentileschi-judith", "goya-thirdmay", "titian-sisyphus"})
-        self.assertEqual(ids("graphic-violence") & {"goya-thirdmay", "gentileschi-judith"}, set())
+        self.assertGreaterEqual(ids(), {"gentileschi-judith", "titian-sisyphus"})
+        self.assertNotIn("gentileschi-judith", ids("graphic-violence"))
         self.assertIn("titian-sisyphus", ids("graphic-violence"))
 
     def test_older_multi_use_paintings_keep_both_structures(self):
