@@ -42,7 +42,7 @@ uses:
   bindings:
     the-condemned: condemned
     the-squad: squad
-- structure: accusation-vs-indifference
+- structure: lone-individual-vs-organized-force
   bindings:
-    the-accuser: condemned
-    the-indifferent: squad
+    the-individual: condemned
+    the-force: squad

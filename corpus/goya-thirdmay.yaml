@@ -25,5 +25,5 @@ targets:
 uses:
   - structure: the-reckoning
     bindings: { the-condemned: condemned, the-squad: squad }
-  - structure: accusation-vs-indifference
-    bindings: { the-accuser: condemned, the-indifferent: squad }
+  - structure: lone-individual-vs-organized-force
+    bindings: { the-individual: condemned, the-force: squad }

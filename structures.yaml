@@ -183,3 +183,10 @@
   origin_examples:
     - kind: artwork
       ref: titian-sisyphus
+
+- id: lone-individual-vs-organized-force
+  description: one powerless individual stands exposed and defiant before an organized, impersonal, overwhelming force
+  roles: [the-individual, the-force]
+  origin_examples:
+    - kind: artwork
+      ref: goya-thirdmay

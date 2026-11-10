@@ -125,8 +125,8 @@ class CommittedCorpusTests(unittest.TestCase):
 
     def test_new_multi_use_paintings_surface_under_both_structures(self):
         for wid, first, second, q in [
-            ("goya-thirdmay", "the-reckoning", "accusation-vs-indifference",
-             "firing squad condemned accusation indifference"),
+            ("goya-thirdmay", "the-reckoning", "lone-individual-vs-organized-force",
+             "powerless individual defiant before organized overwhelming force"),
             ("titian-sisyphus", "the-eternal-task", "grim-necessary-work",
              "eternal task boulder grim necessary work"),
         ]:

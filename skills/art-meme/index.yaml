@@ -225,6 +225,15 @@ structures:
   origin_examples:
   - kind: artwork
     ref: titian-sisyphus
+- id: lone-individual-vs-organized-force
+  description: one powerless individual stands exposed and defiant before an organized,
+    impersonal, overwhelming force
+  roles:
+  - the-individual
+  - the-force
+  origin_examples:
+  - kind: artwork
+    ref: goya-thirdmay
 works:
 - id: bosch-stone
   title: Cutting the Stone (The Extraction of the Stone of Madness)
@@ -1173,10 +1182,10 @@ works:
     bindings:
       the-condemned: condemned
       the-squad: squad
-  - structure: accusation-vs-indifference
+  - structure: lone-individual-vs-organized-force
     bindings:
-      the-accuser: condemned
-      the-indifferent: squad
+      the-individual: condemned
+      the-force: squad
 - id: homer-gulfstream
   title: The Gulf Stream
   artist: Winslow Homer
