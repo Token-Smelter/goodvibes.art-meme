@@ -8,7 +8,7 @@
 | disproportionate-pain | caravaggio-lizard |
 | feral-consumption | goya-saturn |
 | fragile-edifice | chardin-cards |
-| grim-necessary-work | gentileschi-judith |
+| grim-necessary-work | gentileschi-judith, goya-thirdmay, titian-sisyphus |
 | hubris-before-fall | rubens-phaeton |
 | premature-celebration | rembrandt-belshazzar |
 | self-destruction | goya-saturn, repin-ivan |

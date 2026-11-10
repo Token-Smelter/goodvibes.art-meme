@@ -13,7 +13,8 @@ Usage:
 --structures prints matching works (id, matched structures, bindings,
 registers) as YAML. Empty output means: abstain or try different structures.
 
---browse lists every structure with its roles and how many works cover it.
+--browse lists every structure with its roles and the eligible works that
+cover it (honouring --exclude-flags).
 
 --query is lexical discovery, not semantic understanding: it counts shared
 word stems between the query and each structure's id, description, roles and
@@ -91,13 +92,15 @@ def eligible_options(idx, structure_id, excluded):
     return options, blocked
 
 
-def browse(idx):
+def browse(idx, excluded):
     out = []
     for s in idx["structures"]:
-        works = [w["id"] for w in idx["works"]
-                 if any(u["structure"] == s["id"] for u in w.get("uses", []))]
-        out.append({"structure": s["id"], "description": s["description"],
-                    "roles": s["roles"], "works": works})
+        options, blocked = eligible_options(idx, s["id"], excluded)
+        row = {"structure": s["id"], "description": s["description"],
+               "roles": s["roles"], "works": [o["id"] for o in options]}
+        if blocked:
+            row["excluded_by_flags"] = blocked
+        out.append(row)
     return out
 
 
@@ -167,7 +170,7 @@ def main(argv=None):
 
     idx = load_index()
     if args.browse:
-        print(dump(browse(idx)))
+        print(dump(browse(idx, excluded)))
     elif args.query is not None:
         print(dump(discover(idx, args.query, excluded, args.limit)))
     else:

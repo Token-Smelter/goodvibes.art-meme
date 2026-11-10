@@ -42,3 +42,7 @@ uses:
   bindings:
     the-laborer: sisyphus
     the-burden: boulder
+- structure: grim-necessary-work
+  bindings:
+    the-executor: sisyphus
+    the-task: boulder

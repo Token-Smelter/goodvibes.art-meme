@@ -84,6 +84,11 @@ class DiscoveryTests(unittest.TestCase):
         self.assertEqual((rows["feast"]["works"], rows["quiet"]["works"], rows["chase"]["roles"]),
                          (["both", "feaster"], [], ["hunter", "prey"]))
 
+    def test_browse_honours_exclusions(self):
+        rows = {r["structure"]: r for r in run_yaml("--browse", "--exclude-flags", "gore")}
+        self.assertEqual((rows["feast"]["works"], rows["feast"]["excluded_by_flags"]),
+                         (["feaster"], ["both"]))
+
     def test_structures_filter_still_works_and_rejects_unknown(self):
         found = run_yaml("--structures", "feast", "--exclude-flags", "gore")
         self.assertEqual([w["id"] for w in found], ["feaster"])
@@ -108,7 +113,36 @@ class CommittedCorpusTests(unittest.TestCase):
                          {"the-pursuit": {"the-pursuer": "pursuer", "the-pursued": "pursued"}})
         self.assertTrue(w["source"]["asset"].endswith("1985.66.471 - Smithsonian American Art Museum.jpg"))
 
-    def test_real_multi_use_paintings_surface_under_both_structures(self):
+    def discover(self, query, *flags):
+        with patch.object(match, "load_index", return_value=self.index):
+            return match.discover(self.index, query, set(flags), 30)
+
+    def assert_returned_under(self, wid, structure, bindings, query, *flags):
+        result = self.discover(query, *flags)
+        entry = next(s for s in result["structures"] if s["structure"] == structure)
+        art = next(a for a in entry["artworks"] if a["id"] == wid)
+        self.assertEqual(art["bindings"], bindings)
+
+    def test_new_multi_use_paintings_surface_under_both_structures(self):
+        for wid, first, second, q in [
+            ("goya-thirdmay", "the-reckoning", "grim-necessary-work",
+             "firing squad condemned executes grim necessary work"),
+            ("titian-sisyphus", "the-eternal-task", "grim-necessary-work",
+             "eternal task boulder grim necessary work"),
+        ]:
+            uses = self.uses(wid)
+            self.assertEqual(set(uses), {first, second})
+            for structure in (first, second):
+                self.assert_returned_under(wid, structure, uses[structure], q)
+
+    def test_grim_work_offers_distinct_paintings_and_respects_exclusions(self):
+        ids = lambda *f: {a["id"] for s in self.discover("grim necessary work", *f)["structures"]
+                          if s["structure"] == "grim-necessary-work" for a in s["artworks"]}
+        self.assertGreaterEqual(ids(), {"gentileschi-judith", "goya-thirdmay", "titian-sisyphus"})
+        self.assertEqual(ids("graphic-violence") & {"goya-thirdmay", "gentileschi-judith"}, set())
+        self.assertIn("titian-sisyphus", ids("graphic-violence"))
+
+    def test_older_multi_use_paintings_keep_both_structures(self):
         self.assertEqual(set(self.uses("homer-gulfstream")), {"denial-amid-disaster", "the-distant-hope"})
         self.assertEqual(set(self.uses("goya-saturn")), {"feral-consumption", "self-destruction"})
 

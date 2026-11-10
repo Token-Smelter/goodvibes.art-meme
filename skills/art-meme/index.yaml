@@ -1173,6 +1173,10 @@ works:
     bindings:
       the-condemned: condemned
       the-squad: squad
+  - structure: grim-necessary-work
+    bindings:
+      the-executor: squad
+      the-task: condemned
 - id: homer-gulfstream
   title: The Gulf Stream
   artist: Winslow Homer
@@ -1676,6 +1680,10 @@ works:
     bindings:
       the-laborer: sisyphus
       the-burden: boulder
+  - structure: grim-necessary-work
+    bindings:
+      the-executor: sisyphus
+      the-task: boulder
 - id: wright-airpump
   title: An Experiment on a Bird in the Air Pump
   artist: Joseph Wright of Derby
