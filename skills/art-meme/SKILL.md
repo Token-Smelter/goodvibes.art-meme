@@ -15,8 +15,14 @@ Run the commands below from this skill's own directory (`cd` there first) so the
 
 ## Pipeline
 
-1. **Distill** the situation into one sentence: *who wants what, who's winning, who's horrified.* Choose 1–3 candidate structure ids from `index.yaml` `structures` (read the whole file — it's small). Note the desired comic register and any content constraints from context (e.g. exclude `graphic-violence` in professional settings).
-2. **Filter (code, not judgment):**
+1. **Distill** the situation into one sentence: *who wants what, who's winning, who's horrified.* Then write **2–4 plausible structural readings** of it (a situation usually has more than one: e.g. a looming deadline is both a pursuit and a grand project that will never finish). Note the desired comic register and any content constraints from context (e.g. exclude `graphic-violence` in professional settings).
+2. **Discover (code, lexical):** put each reading in plain words and run
+   ```bash
+   uv run scripts/match.py --query "<reading in your own words>" [--exclude-flags <flag,flag>] [--limit 5]
+   uv run scripts/match.py --browse          # all structures, roles, covering works
+   ```
+   `--query` ranks structures by shared word stems only; it is not semantic understanding, so a high score is not a fit and a missing one is not a refutation. Each structure comes back with its description, roles, and eligible artworks with actual role→target bindings. Statuses: `no-match` (no structure shares a word — rephrase or `--browse`; never force a nearest one) and per-structure `coverage: uncovered` (structure exists, no eligible painting — say so). Present the user a **short shortlist** (2–4 structure + artwork pairs): why each reading fits, which participant maps to which role, and the painting alternatives under it. Then choose one (or let the user) and continue.
+   When you already know the structure ids, filter directly (hard gates in code, not judgment):
    ```bash
    uv run scripts/match.py --structures <id,id> [--exclude-flags <flag,flag>]
    ```

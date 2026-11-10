@@ -206,6 +206,17 @@ structures:
   origin_examples:
   - kind: artwork
     ref: goya-colossus
+- id: the-pursuit
+  description: one party chases another flat out and is closing in, while the quarry
+    can only keep running
+  roles:
+  - the-pursuer
+  - the-pursued
+  origin_examples:
+  - kind: session
+    ref: the deadline gaining on the half-finished migration
+  - kind: artwork
+    ref: catlin-comanche-osage
 - id: the-eternal-task
   description: carrying the boulder up the hill again, knowing it comes back down
   roles:
@@ -479,6 +490,64 @@ works:
     bindings:
       the-doubter: doubter
       the-wound: wound
+- id: catlin-comanche-osage
+  title: Comanche Warrior Lancing an Osage, at Full Speed
+  artist: George Catlin
+  date: 1837-1839
+  source:
+    provider: commons
+    asset: File:George Catlin - Comanche Warrior Lancing an Osage, at Full Speed -
+      1985.66.471 - Smithsonian American Art Museum.jpg
+    rights: public-domain
+  image: images/catlin-comanche-osage.jpg
+  what_is_happening: two riders gallop hard to the left beneath a vast muted sky;
+    the rear Comanche rider levels a lance at the back of the forward Osage rider,
+    who is looking over his shoulder. This is combat, not a race and not allies
+  legible_in_2s: true
+  content_flags:
+  - graphic-violence
+  - native-american-depiction
+  content_intensity: moderate
+  comic_registers:
+  - dark
+  - hyperbolic
+  - deadpan
+  targets:
+  - id: pursuer
+    kind: figure
+    subject_point:
+    - 0.4
+    - 0.68
+    label_box:
+    - 0.38
+    - 0.4
+    - 0.3
+    - 0.06
+  - id: pursued
+    kind: figure
+    subject_point:
+    - 0.16
+    - 0.72
+    label_box:
+    - 0.03
+    - 0.44
+    - 0.3
+    - 0.06
+  - id: lance
+    kind: object
+    subject_point:
+    - 0.56
+    - 0.68
+    label_box:
+    - 0.62
+    - 0.52
+    - 0.3
+    - 0.06
+  uses:
+  - structure: the-pursuit
+    bindings:
+      the-pursuer: pursuer
+      the-pursued: pursued
 - id: chardin-cards
   title: The House of Cards
   artist: Jean Siméon Chardin

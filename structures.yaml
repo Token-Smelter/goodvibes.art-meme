@@ -168,6 +168,15 @@
     - kind: artwork
       ref: goya-colossus
 
+- id: the-pursuit
+  description: one party chases another flat out and is closing in, while the quarry can only keep running
+  roles: [the-pursuer, the-pursued]
+  origin_examples:
+    - kind: session
+      ref: "the deadline gaining on the half-finished migration"
+    - kind: artwork
+      ref: catlin-comanche-osage
+
 - id: the-eternal-task
   description: carrying the boulder up the hill again, knowing it comes back down
   roles: [the-laborer, the-burden]

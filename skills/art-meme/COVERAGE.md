@@ -22,6 +22,7 @@
 | the-live-demo | rembrandt-tulp, wright-airpump |
 | the-looming | goya-colossus, martin-wrath |
 | the-overwhelm | munch-scream |
+| the-pursuit | catlin-comanche-osage |
 | the-reckoning | delaroche-janegrey, goya-thirdmay |
 | the-survey | friedrich-wanderer |
 | unheeded-warning | rembrandt-belshazzar |
@@ -29,10 +30,10 @@
 | Register | Works |
 |---|---|
 | absurdist | 6 |
-| dark | 20 |
-| deadpan | 12 |
+| dark | 21 |
+| deadpan | 13 |
 | grandiose | 1 |
-| hyperbolic | 11 |
+| hyperbolic | 12 |
 | light | 8 |
 | wry | 17 |
 

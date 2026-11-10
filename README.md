@@ -66,6 +66,18 @@ printf '%s\n' '{"artwork":"titian-sisyphus","labels":{"sisyphus":"me","boulder":
 
 The image command returns a local `path` for inspection and source provenance. The renderer also downloads automatically when needed. It keeps the full composition, adds labels without cropping, and appends artist/title/date below the canvas.
 
+## Discover structures first
+
+A situation usually admits several structural readings. The agent writes 2–4 of them in plain words and runs, from `skills/art-meme/`:
+
+```bash
+uv run scripts/match.py --query "a deadline chasing our half-finished migration"
+uv run scripts/match.py --browse
+uv run scripts/match.py --structures the-pursuit --exclude-flags graphic-violence
+```
+
+`--query` returns candidate structures with description, roles, and eligible artworks grouped under each with their role→target bindings (a painting with several `uses[]` appears under each). Scoring is lexical word-stem overlap, not semantic understanding, and it never returns a nearest structure by force: `status: no-match` means no word overlap; `coverage: uncovered` means the structure exists but no eligible painting does (after `--exclude-flags`, which are also listed as `excluded_by_flags`). The agent then shortlists structure + painting pairs with the role mapping before rendering. `--structures` keeps its original filter behavior.
+
 ## Images stay outside the package
 
 The repository and generated skill distribute **code and annotations, not artwork files**. Downloads resolve the exact recorded Wikimedia Commons filename, never a new artwork search.
