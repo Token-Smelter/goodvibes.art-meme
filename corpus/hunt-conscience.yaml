@@ -1,0 +1,37 @@
+id: hunt-conscience
+title: The Awakening Conscience
+artist: William Holman Hunt
+date: "1853"
+source:
+  provider: commons
+  asset: "File:Hunt-AwakeningConscience1853.jpg"
+  rights: public-domain
+image: images/hunt-conscience.jpg
+image_sha256: null
+what_is_happening: in a cluttered Victorian parlor beside an upright piano, a young woman in a white gown starts half-upright off the lap of a lounging bearded gentleman, clasping her hands and staring wide-eyed toward the sunlit garden reflected in the mirror while he grins up at her mid-song with one hand on her arm and the other on the piano keys, and a cat pins a bird on the carpet at lower left
+legible_in_2s: true
+content_flags: [animal-distress]
+content_intensity: mild
+comic_registers: [wry, deadpan, dark, hyperbolic]
+targets:
+  - id: woman
+    kind: figure
+    subject_point: [0.56, 0.14]
+    label_box: [0.46, 0.03, 0.27, 0.07]
+  - id: man
+    kind: figure
+    subject_point: [0.14, 0.345]
+    label_box: [0.03, 0.16, 0.26, 0.07]
+  - id: piano
+    kind: object
+    subject_point: [0.82, 0.60]
+    label_box: [0.68, 0.91, 0.28, 0.07]
+uses:
+  - structure: dawning-betrayal
+    bindings: { the-bearer-of-news: man, the-stunned-group: woman }
+  - structure: revealed-constant
+    bindings: { the-realizer: woman, the-hidden-constant: piano }
+  - structure: premature-celebration
+    bindings: { the-celebrant: man, the-unfinished-business: woman }
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: woman }

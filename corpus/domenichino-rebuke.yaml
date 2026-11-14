@@ -1,0 +1,41 @@
+id: domenichino-rebuke
+title: The Rebuke of Adam and Eve
+artist: Domenichino
+date: "1626"
+source:
+  provider: commons
+  asset: "File:Domenichino, The Rebuke of Adam and Eve, 1626, NGA 111718.jpg"
+  rights: cc0
+image: images/domenichino-rebuke.jpg
+image_sha256: null
+what_is_happening: borne aloft on four cherubs in billowing red and blue drapery, bearded God points in rebuke at standing Adam, who shrugs open-palmed toward kneeling Eve, who in turn points straight down at the serpent slithering on the ground while a lamb and snarling lion watch at lower right
+legible_in_2s: true
+content_flags: [nudity, religious-figure]
+content_intensity: moderate
+comic_registers: [wry, light, deadpan, hyperbolic, absurdist]
+targets:
+  - id: god
+    kind: figure
+    subject_point: [0.49, 0.27]
+    label_box: [0.30, 0.03, 0.27, 0.07]
+  - id: adam
+    kind: figure
+    subject_point: [0.39, 0.44]
+    label_box: [0.45, 0.58, 0.26, 0.07]
+  - id: eve
+    kind: figure
+    subject_point: [0.088, 0.70]
+    label_box: [0.02, 0.29, 0.25, 0.07]
+  - id: serpent
+    kind: figure
+    subject_point: [0.15, 0.93]
+    label_box: [0.32, 0.91, 0.26, 0.07]
+uses:
+  - structure: self-sabotage-blame
+    bindings: { the-self-saboteur: adam, the-scapegoat: eve }
+  - structure: betrayed-mentor
+    bindings: { the-authority: god, the-wayward-figure: adam }
+  - structure: overkill-response
+    bindings: { the-overkill-actor: god, the-outmatched-target: adam }
+  - structure: surprised-by-own-consequence
+    bindings: { the-shocked-actor: adam, the-own-consequence: god }

@@ -1,0 +1,69 @@
+id: turner-temeraire
+title: The Fighting Temeraire
+artist: J. M. W. Turner
+date: '1839'
+source:
+  provider: commons
+  asset: File:The Fighting Temeraire, JMW Turner, National Gallery.jpg
+  rights: public-domain
+image: images/turner-temeraire.jpg
+what_is_happening: a small dark steam tugboat belching brown smoke from its tall funnel
+  chugs across calm glassy water in the left foreground, towing a tall, pale, ghostly
+  three-masted sailing warship behind it while a fiery sunset blazes low on the right
+  horizon
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+- hyperbolic
+targets:
+- id: warship
+  kind: object
+  subject_point:
+  - 0.2
+  - 0.68
+  label_box:
+  - 0.03
+  - 0.86
+  - 0.26
+  - 0.06
+- id: tugboat
+  kind: object
+  subject_point:
+  - 0.35
+  - 0.74
+  label_box:
+  - 0.42
+  - 0.86
+  - 0.27
+  - 0.06
+- id: sunset
+  kind: region
+  subject_point:
+  - 0.78
+  - 0.7
+  label_box:
+  - 0.66
+  - 0.48
+  - 0.28
+  - 0.06
+uses:
+- structure: grim-necessary-work
+  bindings:
+    the-executor: tugboat
+    the-task: warship
+- structure: fragile-edifice
+  bindings:
+    the-edifice: warship
+    the-load-bearing-detail: tugboat
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: warship
+    the-bleak-reality: tugboat
+- structure: strong-vs-weak
+  bindings:
+    the-mighty: warship
+    the-pathetic: tugboat

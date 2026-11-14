@@ -1,0 +1,41 @@
+id: delaroche-bonaparte
+title: Bonaparte Crossing the Alps
+artist: Paul Delaroche
+date: "1848"
+source:
+  provider: commons
+  asset: "File:Paul Delaroche - Napoleon Crossing the Alps - Google Art Project 2.jpg"
+  rights: public-domain
+image: images/delaroche-bonaparte.jpg
+image_sha256: null
+what_is_happening: a weary, unsmiling Bonaparte in a drab grey coat and bicorne hat rides a plodding dark mule up a steep snow-covered mountain pass, led on foot by a weather-beaten local guide gripping a wooden climbing staff
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [deadpan, wry, dark, light]
+targets:
+  - id: bonaparte
+    kind: figure
+    subject_point: [0.41, 0.12]
+    label_box: [0.27, 0.02, 0.28, 0.07]
+  - id: alpine-pass
+    kind: region
+    subject_point: [0.145, 0.34]
+    label_box: [0.02, 0.20, 0.25, 0.07]
+  - id: guide
+    kind: figure
+    subject_point: [0.735, 0.335]
+    label_box: [0.65, 0.18, 0.29, 0.07]
+  - id: mule
+    kind: figure
+    subject_point: [0.54, 0.64]
+    label_box: [0.40, 0.88, 0.28, 0.07]
+uses:
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: bonaparte, the-bleak-reality: mule }
+  - structure: fragile-edifice
+    bindings: { the-edifice: bonaparte, the-load-bearing-detail: guide }
+  - structure: the-eternal-task
+    bindings: { the-laborer: mule, the-burden: bonaparte }
+  - structure: grim-necessary-work
+    bindings: { the-executor: bonaparte, the-task: alpine-pass }

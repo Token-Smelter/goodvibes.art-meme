@@ -1,0 +1,79 @@
+id: dodd-bounty
+title: The Mutineers Turning Lieut. Bligh Adrift from H.M.S. Bounty
+artist: Robert Dodd
+date: '1790'
+source:
+  provider: commons
+  asset: File:Mutiny HMS Bounty.jpg
+  rights: public-domain
+image: images/dodd-bounty.jpg
+what_is_happening: armed mutineers crowd the towering high stern deck of HMS Bounty
+  on the left looking down as bareheaded Lieutenant Bligh stands in a dangerously
+  overcrowded open launch below on the right, gesturing back at his lost ship as the
+  castaways push off onto open sea
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- dark
+- hyperbolic
+targets:
+- id: mutineers
+  kind: group
+  subject_point:
+  - 0.27
+  - 0.33
+  label_box:
+  - 0.37
+  - 0.16
+  - 0.26
+  - 0.07
+- id: bounty
+  kind: object
+  subject_point:
+  - 0.17
+  - 0.61
+  label_box:
+  - 0.06
+  - 0.72
+  - 0.25
+  - 0.07
+- id: bligh
+  kind: figure
+  subject_point:
+  - 0.65
+  - 0.49
+  label_box:
+  - 0.47
+  - 0.33
+  - 0.25
+  - 0.07
+- id: castaways
+  kind: group
+  subject_point:
+  - 0.56
+  - 0.73
+  label_box:
+  - 0.46
+  - 0.81
+  - 0.26
+  - 0.07
+uses:
+- structure: usurpation
+  bindings:
+    the-usurper: mutineers
+    the-displaced-authority: bligh
+- structure: the-exit
+  bindings:
+    the-departer: castaways
+    the-abandoned-mess: bounty
+- structure: betrayed-mentor
+  bindings:
+    the-authority: bligh
+    the-wayward-figure: mutineers
+- structure: strong-vs-weak
+  bindings:
+    the-mighty: bounty
+    the-pathetic: castaways

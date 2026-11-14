@@ -1,0 +1,37 @@
+id: vrubel-demon
+title: "The Demon Seated"
+artist: Mikhail Vrubel
+date: "1890"
+source:
+  provider: commons
+  asset: "File:Vrubel Demon.jpg"
+  rights: public-domain
+image: images/vrubel-demon.jpg
+image_sha256: null
+what_is_happening: a muscular, bare-chested young man with dark curly hair sits hunched on a mountain crest in blue drapery, arms resting over drawn-up knees with fingers tightly locked together, gazing broodingly left toward a glowing sunset horizon while giant faceted crystalline flowers loom behind his back
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [dark, wry, deadpan, hyperbolic]
+targets:
+  - id: demon
+    kind: figure
+    subject_point: [0.35, 0.26]
+    label_box: [0.03, 0.08, 0.27, 0.08]
+  - id: horizon
+    kind: region
+    subject_point: [0.08, 0.70]
+    label_box: [0.01, 0.42, 0.22, 0.08]
+  - id: flowers
+    kind: object
+    subject_point: [0.84, 0.65]
+    label_box: [0.69, 0.87, 0.28, 0.08]
+uses:
+  - structure: the-long-wait
+    bindings: { the-waiter: demon, the-awaited-thing: horizon }
+  - structure: the-survey
+    bindings: { the-surveyor: demon, the-expanse: horizon }
+  - structure: suppressed-rage
+    bindings: { the-composed-exterior: demon, the-rage-trigger: horizon }
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: demon }

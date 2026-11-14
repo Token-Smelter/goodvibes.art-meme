@@ -1,0 +1,31 @@
+id: ge-pilate
+title: "What Is Truth?"
+artist: Nikolai Ge
+date: "1890"
+source:
+  provider: commons
+  asset: "File:What is truth.jpg"
+  rights: public-domain
+image: images/ge-pilate.jpg
+image_sha256: null
+what_is_happening: standing in harsh floor-sunlight with his back mostly turned in a draped toga, a stocky Roman official flings out one hand in a scoffing, dismissive gesture as he pivots toward a dark doorway, while a gaunt, disheveled prisoner in a dark robe stands motionless in deep wall shadow staring steadily back
+legible_in_2s: true
+content_flags: [religious-figure]
+content_intensity: mild
+comic_registers: [wry, deadpan, dark, hyperbolic]
+targets:
+  - id: pilate
+    kind: figure
+    subject_point: [0.26, 0.19]
+    label_box: [0.05, 0.06, 0.30, 0.07]
+  - id: christ
+    kind: figure
+    subject_point: [0.73, 0.20]
+    label_box: [0.58, 0.06, 0.30, 0.07]
+uses:
+  - structure: truth-rejected
+    bindings: { the-rejector: pilate, the-unwanted-truth: christ }
+  - structure: mockery-echo
+    bindings: { the-mocker: pilate, the-mocked-target: christ }
+  - structure: misplaced-intensity
+    bindings: { the-intense-speaker: pilate, the-unimpressed-audience: christ }

@@ -1,0 +1,33 @@
+id: caravaggio-goliath
+title: David with the Head of Goliath
+artist: Caravaggio
+date: c. 1609-1610
+source:
+  provider: commons
+  asset: "File:David with the Head of Goliath-Caravaggio (1610).jpg"
+  rights: public-domain
+image: images/caravaggio-goliath.jpg
+image_sha256: null
+what_is_happening: emerging from pitch-black shadow, a half-draped youth holds a gleaming sword low in one hand and extends his other arm to dangle a bearded giant's severed, bleeding head by the hair, gazing down at it with a furrowed brow of somber sorrow rather than triumph
+legible_in_2s: true
+content_flags: [graphic-violence, gore]
+content_intensity: grotesque
+comic_registers: [dark, wry, deadpan, hyperbolic]
+targets:
+  - id: david
+    kind: figure
+    subject_point: [0.47, 0.19]
+    label_box: [0.32, 0.05, 0.30, 0.07]
+  - id: goliath
+    kind: figure
+    subject_point: [0.89, 0.58]
+    label_box: [0.68, 0.24, 0.28, 0.07]
+  - id: sword
+    kind: object
+    subject_point: [0.17, 0.88]
+    label_box: [0.04, 0.58, 0.26, 0.07]
+uses:
+  - structure: grim-necessary-work
+    bindings: { the-executor: david, the-task: goliath }
+  - structure: betrayed-mentor
+    bindings: { the-authority: david, the-wayward-figure: goliath }

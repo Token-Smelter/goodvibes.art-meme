@@ -1,0 +1,69 @@
+id: tiepolo-trojanhorse
+title: The Procession of the Trojan Horse into Troy
+artist: Giovanni Domenico Tiepolo
+date: '1760'
+source:
+  provider: commons
+  asset: File:The Procession of the Trojan Horse in Troy by Giovanni Domenico Tiepolo
+    (cropped).jpg
+  rights: public-domain
+image: images/tiepolo-trojanhorse.jpg
+what_is_happening: crowds of Trojans heave from behind the wheels and strain on taut
+  ropes ahead to haul a colossal white wooden horse inscribed "PALADI VOTVM" on a
+  four-wheeled cart past Troy's stone walls
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- dark
+- deadpan
+- hyperbolic
+targets:
+- id: wooden_horse
+  kind: object
+  subject_point:
+  - 0.43
+  - 0.28
+  label_box:
+  - 0.18
+  - 0.03
+  - 0.28
+  - 0.07
+- id: rope_haulers
+  kind: group
+  subject_point:
+  - 0.8
+  - 0.62
+  label_box:
+  - 0.71
+  - 0.04
+  - 0.27
+  - 0.07
+- id: rear_pushers
+  kind: group
+  subject_point:
+  - 0.16
+  - 0.62
+  label_box:
+  - 0.01
+  - 0.16
+  - 0.22
+  - 0.07
+uses:
+- structure: welcomed-subversion
+  bindings:
+    the-recipient: rope_haulers
+    the-trojan-gift: wooden_horse
+- structure: plan-collapse
+  bindings:
+    the-leader: rope_haulers
+    the-doomed-followers: rear_pushers
+- structure: premature-celebration
+  bindings:
+    the-celebrant: rope_haulers
+    the-unfinished-business: wooden_horse
+- structure: ironic-triumph
+  bindings:
+    the-celebrant: rear_pushers
+    the-dubious-prize: wooden_horse

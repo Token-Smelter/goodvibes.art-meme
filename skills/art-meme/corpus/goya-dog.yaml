@@ -1,0 +1,63 @@
+id: goya-dog
+title: The Dog
+artist: Francisco Goya
+date: c. 1819-1823
+source:
+  provider: commons
+  asset: File:Perro semihundido (Juan Laurent) 2.jpg
+  rights: public-domain
+image: images/goya-dog.jpg
+what_is_happening: only the small head of a dog peeks above a steep dark slope at
+  the bottom of the frame, gazing upward into a vast empty monochrome expanse
+legible_in_2s: true
+content_flags:
+- animal-distress
+content_intensity: mild
+comic_registers:
+- dark
+- wry
+- deadpan
+- absurdist
+targets:
+- id: dog
+  kind: figure
+  subject_point:
+  - 0.37
+  - 0.85
+  label_box:
+  - 0.12
+  - 0.9
+  - 0.28
+  - 0.07
+- id: void
+  kind: region
+  subject_point:
+  - 0.35
+  - 0.28
+  label_box:
+  - 0.2
+  - 0.24
+  - 0.3
+  - 0.08
+- id: slope
+  kind: region
+  subject_point:
+  - 0.74
+  - 0.84
+  label_box:
+  - 0.62
+  - 0.88
+  - 0.3
+  - 0.07
+uses:
+- structure: lost-in-emptiness
+  bindings:
+    the-solitary-figure: dog
+    the-void: void
+- structure: the-long-wait
+  bindings:
+    the-waiter: dog
+    the-awaited-thing: void
+- structure: the-overwhelm
+  bindings:
+    the-overwhelmed: dog

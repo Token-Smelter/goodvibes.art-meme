@@ -1,0 +1,65 @@
+id: perov-mytishchi
+title: Tea-Drinking in Mytishchi, near Moscow
+artist: Vasily Perov
+date: '1862'
+source:
+  provider: commons
+  asset: File:Чаепитие в Мытищах, близ Москвы.jpg
+  rights: public-domain
+image: images/perov-mytishchi.jpg
+what_is_happening: under shade trees at an outdoor table with a brass samovar, a plump
+  monk in black sips steaming tea from a saucer with upturned, indifferent eyes while
+  a maid refilling his samovar shoves away a ragged, blind, peg-legged war veteran
+  and a barefoot orphan boy holding out his cap
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- dark
+- deadpan
+targets:
+- id: monk
+  kind: figure
+  subject_point:
+  - 0.26
+  - 0.31
+  label_box:
+  - 0.03
+  - 0.05
+  - 0.28
+  - 0.07
+- id: maid
+  kind: figure
+  subject_point:
+  - 0.44
+  - 0.23
+  label_box:
+  - 0.34
+  - 0.05
+  - 0.27
+  - 0.07
+- id: beggars
+  kind: group
+  subject_point:
+  - 0.73
+  - 0.46
+  label_box:
+  - 0.68
+  - 0.18
+  - 0.28
+  - 0.07
+uses:
+- structure: neglected-priority
+  bindings:
+    the-doting-party: maid
+    the-favored: monk
+    the-neglected: beggars
+- structure: pointed-non-comment
+  bindings:
+    the-observer: monk
+    the-judged-behavior: beggars
+- structure: truth-rejected
+  bindings:
+    the-rejector: monk
+    the-unwanted-truth: beggars

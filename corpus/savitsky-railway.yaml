@@ -1,0 +1,41 @@
+id: savitsky-railway
+title: Repair Work on the Railway
+artist: Konstantin Savitsky
+date: 1874
+source:
+  provider: commons
+  asset: "File:Savitsky Repair work on the railway gtg h.jpg"
+  rights: public-domain
+image: images/savitsky-railway.jpg
+image_sha256: null
+what_is_happening: ragged laborers in shoulder straps strain to haul overflowing wooden wheelbarrows of earth and rock across planks beside railway tracks while a uniformed overseer in tall boots stands idle on the slope behind them
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, dark]
+targets:
+  - id: overseer
+    kind: figure
+    subject_point: [0.371, 0.355]
+    label_box: [0.21, 0.13, 0.27, 0.075]
+  - id: laborers
+    kind: group
+    subject_point: [0.635, 0.48]
+    label_box: [0.53, 0.13, 0.27, 0.075]
+  - id: wheelbarrow
+    kind: object
+    subject_point: [0.41, 0.76]
+    label_box: [0.28, 0.90, 0.28, 0.075]
+  - id: broken-barrows
+    kind: object
+    subject_point: [0.84, 0.74]
+    label_box: [0.64, 0.90, 0.28, 0.075]
+uses:
+  - structure: hollow-contribution
+    bindings: { the-poser: overseer, the-actual-workers: laborers }
+  - structure: grim-necessary-work
+    bindings: { the-executor: laborers, the-task: wheelbarrow }
+  - structure: the-eternal-task
+    bindings: { the-laborer: laborers, the-burden: wheelbarrow }
+  - structure: asymmetric-effort
+    bindings: { the-overextender: laborers, the-minimal-contributor: overseer }

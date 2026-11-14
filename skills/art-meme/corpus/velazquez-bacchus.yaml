@@ -1,0 +1,81 @@
+id: velazquez-bacchus
+title: The Triumph of Bacchus
+artist: Diego Velázquez
+date: 1628-1629
+source:
+  provider: commons
+  asset: File:Velázquez - El Triunfo de Baco o Los Borrachos (Museo del Prado, 1628-29).jpg
+  rights: public-domain
+image: images/velazquez-bacchus.jpg
+what_is_happening: seated bare-chested on a wine barrel in rose and white drapery,
+  a pale young Bacchus casually places a wreath of vine leaves onto the bowed head
+  of a kneeling man in a yellow jerkin while glancing off to the side, as a tight
+  huddle of weathered, grinning tavern drinkers on the right raise bowls and glasses
+  of wine
+legible_in_2s: true
+content_flags:
+- substance-use
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- hyperbolic
+- light
+targets:
+- id: bacchus
+  kind: figure
+  subject_point:
+  - 0.39
+  - 0.17
+  label_box:
+  - 0.18
+  - 0.03
+  - 0.24
+  - 0.07
+- id: wreath
+  kind: object
+  subject_point:
+  - 0.51
+  - 0.4
+  label_box:
+  - 0.45
+  - 0.03
+  - 0.24
+  - 0.07
+- id: kneeler
+  kind: figure
+  subject_point:
+  - 0.6
+  - 0.61
+  label_box:
+  - 0.45
+  - 0.91
+  - 0.24
+  - 0.07
+- id: drinkers
+  kind: group
+  subject_point:
+  - 0.79
+  - 0.46
+  label_box:
+  - 0.71
+  - 0.8
+  - 0.25
+  - 0.07
+uses:
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: bacchus
+    the-anointed: kneeler
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: bacchus
+    the-bleak-reality: drinkers
+- structure: ironic-triumph
+  bindings:
+    the-celebrant: drinkers
+    the-dubious-prize: wreath
+- structure: collective-mischief
+  bindings:
+    the-crew: drinkers
+    the-shared-stunt: wreath

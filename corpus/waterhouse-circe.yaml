@@ -1,0 +1,41 @@
+id: waterhouse-circe
+title: Circe Offering the Cup to Ulysses
+artist: John William Waterhouse
+date: "1891"
+source:
+  provider: commons
+  asset: "File:Circe Offering the Cup to Odysseus (2457 x 4023px ed.).jpg"
+  rights: public-domain
+image: images/waterhouse-circe.jpg
+image_sha256: null
+what_is_happening: enthroned on a lion-carved chair in a sheer grey-blue gown, Circe tilts her chin imperiously down at the viewer while extending a red-filled goblet in her right hand and holding a dark wand aloft in her left; behind her, a large circular mirror reflects bearded Ulysses approaching warily with his hand on his sword, while a bewitched wild boar lies curled at her feet
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, dark, deadpan, hyperbolic]
+targets:
+  - id: circe
+    kind: figure
+    subject_point: [0.47, 0.155]
+    label_box: [0.38, 0.02, 0.28, 0.07]
+  - id: cup
+    kind: object
+    subject_point: [0.27, 0.21]
+    label_box: [0.04, 0.03, 0.27, 0.07]
+  - id: ulysses
+    kind: figure
+    subject_point: [0.70, 0.38]
+    label_box: [0.70, 0.49, 0.27, 0.07]
+  - id: boar
+    kind: figure
+    subject_point: [0.83, 0.78]
+    label_box: [0.62, 0.90, 0.30, 0.07]
+uses:
+  - structure: lopsided-trade
+    bindings: { the-offerer: circe, the-recipient: ulysses, the-poisoned-offer: cup }
+  - structure: welcomed-subversion
+    bindings: { the-recipient: ulysses, the-trojan-gift: cup }
+  - structure: cosmetic-facade
+    bindings: { the-polished-front: circe, the-hidden-mess: boar }
+  - structure: smug-thesis
+    bindings: { the-provocateur: circe, the-thesis: cup }

@@ -1,0 +1,70 @@
+id: repin-cossacks
+title: Reply of the Zaporozhian Cossacks
+artist: Ilya Repin
+date: 1880-1891
+source:
+  provider: commons
+  asset: File:Ilja Jefimowitsch Repin - Reply of the Zaporozhian Cossacks - Yorck.jpg
+  rights: public-domain
+image: images/repin-cossacks.jpg
+what_is_happening: a boisterous crowd of armed Cossacks roar with laughter, smoke
+  pipes, and clutch their sides around a rough plank table while a grinning scribe
+  in dark clothes writes a letter with a quill pen at the center
+legible_in_2s: true
+content_flags:
+- substance-use
+content_intensity: mild
+comic_registers:
+- light
+- wry
+- hyperbolic
+- dark
+- absurdist
+targets:
+- id: laughing-cossacks
+  kind: group
+  subject_point:
+  - 0.78
+  - 0.35
+  label_box:
+  - 0.68
+  - 0.03
+  - 0.29
+  - 0.08
+- id: scribe
+  kind: figure
+  subject_point:
+  - 0.48
+  - 0.57
+  label_box:
+  - 0.35
+  - 0.03
+  - 0.24
+  - 0.08
+- id: letter
+  kind: object
+  subject_point:
+  - 0.5
+  - 0.67
+  label_box:
+  - 0.38
+  - 0.89
+  - 0.24
+  - 0.08
+uses:
+- structure: collective-mischief
+  bindings:
+    the-crew: laughing-cossacks
+    the-shared-stunt: letter
+- structure: ironic-triumph
+  bindings:
+    the-celebrant: laughing-cossacks
+    the-dubious-prize: letter
+- structure: premature-celebration
+  bindings:
+    the-celebrant: laughing-cossacks
+    the-unfinished-business: letter
+- structure: smug-thesis
+  bindings:
+    the-provocateur: scribe
+    the-thesis: letter

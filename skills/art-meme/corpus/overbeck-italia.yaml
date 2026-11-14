@@ -1,0 +1,66 @@
+id: overbeck-italia
+title: Italia and Germania
+artist: Friedrich Overbeck
+date: '1828'
+source:
+  provider: commons
+  asset: File:Friedrich Overbeck 008.jpg
+  rights: public-domain
+image: images/overbeck-italia.jpg
+what_is_happening: two laurel- and myrtle-crowned women sit side by side before Italianate
+  and Gothic landscapes; dark-haired Italia lowers her eyes serenely while blonde
+  Germania leans her forehead close, gazing intently into Italia's face and clasping
+  Italia's hand between both of her own
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- light
+- wry
+- deadpan
+- absurdist
+targets:
+- id: italia
+  kind: figure
+  subject_point:
+  - 0.3
+  - 0.38
+  label_box:
+  - 0.03
+  - 0.05
+  - 0.27
+  - 0.07
+- id: germania
+  kind: figure
+  subject_point:
+  - 0.66
+  - 0.38
+  label_box:
+  - 0.58
+  - 0.05
+  - 0.27
+  - 0.07
+- id: clasped_hands
+  kind: region
+  subject_point:
+  - 0.5
+  - 0.72
+  label_box:
+  - 0.36
+  - 0.9
+  - 0.28
+  - 0.07
+uses:
+- structure: unlikely-convergence
+  bindings:
+    party-a: italia
+    party-b: germania
+    the-shared-cause: clasped_hands
+- structure: misplaced-intensity
+  bindings:
+    the-intense-speaker: germania
+    the-unimpressed-audience: italia
+- structure: asymmetric-effort
+  bindings:
+    the-overextender: germania
+    the-minimal-contributor: italia

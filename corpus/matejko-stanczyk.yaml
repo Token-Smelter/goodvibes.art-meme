@@ -1,0 +1,37 @@
+id: matejko-stanczyk
+title: Stańczyk
+artist: Jan Matejko
+date: 1862
+source:
+  provider: commons
+  asset: "File:Jan Matejko, Stańczyk.jpg"
+  rights: public-domain
+image: images/matejko-stanczyk.jpg
+image_sha256: null
+what_is_happening: a court jester in bright red costume slumps brooding in a dark room beside an open sealed dispatch on a table while royal ball guests celebrate unaware through an open doorway behind him
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [dark, wry, deadpan]
+targets:
+  - id: stanczyk
+    kind: figure
+    subject_point: [0.52, 0.20]
+    label_box: [0.36, 0.03, 0.28, 0.07]
+  - id: dispatch
+    kind: object
+    subject_point: [0.25, 0.47]
+    label_box: [0.04, 0.64, 0.26, 0.07]
+  - id: guests
+    kind: group
+    subject_point: [0.86, 0.24]
+    label_box: [0.71, 0.03, 0.27, 0.07]
+uses:
+  - structure: secret-in-the-corner
+    bindings: { the-knower: stanczyk, the-oblivious-group: guests }
+  - structure: odd-one-out
+    bindings: { the-serious-peers: guests, the-outlier: stanczyk }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: guests, the-disaster: dispatch }
+  - structure: suppressed-rage
+    bindings: { the-composed-exterior: stanczyk, the-rage-trigger: dispatch }

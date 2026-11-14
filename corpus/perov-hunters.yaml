@@ -1,0 +1,41 @@
+id: perov-hunters
+title: The Hunters at Rest
+artist: Vasily Perov
+date: "1871"
+source:
+  provider: commons
+  asset: "File:Wassili Grigorjewitsch Perow - Hunters resting.jpg"
+  rights: public-domain
+image: images/perov-hunters.jpg
+image_sha256: null
+what_is_happening: three hunters rest on dry hillside grass beside rifles and a small pile of dead game; the older bearded hunter on the left leans forward wide-eyed with clawed hands spinning a dramatic tale, the younger hunter on the right listens transfixed with an unlit cigarette in hand, and the middle hunter grins knowingly while scratching behind his ear
+legible_in_2s: true
+content_flags: [substance-use]
+content_intensity: mild
+comic_registers: [light, wry, hyperbolic, deadpan]
+targets:
+  - id: storyteller
+    kind: figure
+    subject_point: [0.29, 0.30]
+    label_box: [0.08, 0.07, 0.24, 0.08]
+  - id: skeptic
+    kind: figure
+    subject_point: [0.43, 0.31]
+    label_box: [0.36, 0.07, 0.24, 0.08]
+  - id: novice
+    kind: figure
+    subject_point: [0.63, 0.28]
+    label_box: [0.62, 0.07, 0.24, 0.08]
+  - id: catch
+    kind: group
+    subject_point: [0.26, 0.88]
+    label_box: [0.37, 0.86, 0.22, 0.08]
+uses:
+  - structure: the-hustle
+    bindings: { the-hustler: storyteller, the-mark: novice }
+  - structure: veteran-amusement
+    bindings: { the-veteran: skeptic, the-panicking-novice: novice }
+  - structure: pointed-non-comment
+    bindings: { the-observer: skeptic, the-judged-behavior: storyteller }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: storyteller, the-bleak-reality: catch }

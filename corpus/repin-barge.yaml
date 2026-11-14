@@ -1,0 +1,37 @@
+id: repin-barge
+title: Barge Haulers on the Volga
+artist: Ilya Repin
+date: 1870-1873
+source:
+  provider: commons
+  asset: "File:Ilia Efimovich Repin (1844-1930) - Volga Boatmen (1870-1873).jpg"
+  rights: public-domain
+image: images/repin-barge.jpg
+image_sha256: null
+what_is_happening: eleven ragged, exhausted men lean forward in leather chest harnesses along a sandy riverbank to haul a tall-masted wooden barge upstream, while one younger worker in a torn pink tunic near the center stands more upright and looks off into the distance
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [dark, wry, deadpan, hyperbolic]
+targets:
+  - id: haulers
+    kind: group
+    subject_point: [0.21, 0.50]
+    label_box: [0.05, 0.85, 0.25, 0.095]
+  - id: youth
+    kind: figure
+    subject_point: [0.42, 0.48]
+    label_box: [0.30, 0.74, 0.24, 0.095]
+  - id: barge
+    kind: object
+    subject_point: [0.76, 0.48]
+    label_box: [0.64, 0.72, 0.25, 0.095]
+uses:
+  - structure: the-eternal-task
+    bindings: { the-laborer: haulers, the-burden: barge }
+  - structure: grim-necessary-work
+    bindings: { the-executor: haulers, the-task: barge }
+  - structure: odd-one-out
+    bindings: { the-serious-peers: haulers, the-outlier: youth }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: barge, the-bleak-reality: haulers }

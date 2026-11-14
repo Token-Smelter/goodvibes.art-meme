@@ -1,0 +1,73 @@
+id: michelangelo-adam
+title: The Creation of Adam
+artist: Michelangelo
+date: c. 1512
+source:
+  provider: commons
+  asset: File:Michelangelo - Creation of Adam (cropped).jpg
+  rights: public-domain
+image: images/michelangelo-adam.jpg
+what_is_happening: nude Adam reclines languidly on a rocky slope at left, barely lifting
+  a limp index finger, while bearded God surges dynamically across the sky at right
+  inside a billowing red cloak of angels, straining his outstretched arm so their
+  fingertips nearly meet across a tiny gap
+legible_in_2s: true
+content_flags:
+- nudity
+- religious-figure
+content_intensity: mild
+comic_registers:
+- wry
+- hyperbolic
+- deadpan
+- light
+- absurdist
+targets:
+- id: adam
+  kind: figure
+  subject_point:
+  - 0.18
+  - 0.48
+  label_box:
+  - 0.03
+  - 0.06
+  - 0.26
+  - 0.1
+- id: touch
+  kind: region
+  subject_point:
+  - 0.382
+  - 0.422
+  label_box:
+  - 0.27
+  - 0.19
+  - 0.25
+  - 0.1
+- id: god
+  kind: figure
+  subject_point:
+  - 0.53
+  - 0.37
+  label_box:
+  - 0.38
+  - 0.74
+  - 0.25
+  - 0.1
+uses:
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: god
+    the-anointed: adam
+- structure: unlikely-convergence
+  bindings:
+    party-a: adam
+    party-b: god
+    the-shared-cause: touch
+- structure: misplaced-intensity
+  bindings:
+    the-intense-speaker: god
+    the-unimpressed-audience: adam
+- structure: asymmetric-effort
+  bindings:
+    the-overextender: god
+    the-minimal-contributor: adam

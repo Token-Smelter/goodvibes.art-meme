@@ -1,0 +1,41 @@
+id: velazquez-breda
+title: The Surrender of Breda
+artist: Diego Velázquez
+date: 1634-1635
+source:
+  provider: commons
+  asset: "File:Velazquez-The Surrender of Breda.jpg"
+  rights: public-domain
+image: images/velazquez-breda.jpg
+image_sha256: null
+what_is_happening: between rival armies before a smoky plain, the bowing Dutch commander presents the iron city key to the victorious Spanish general, who leans in graciously with a hand on his shoulder while a dense wall of upright Spanish lances towers behind him
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light, dark]
+targets:
+  - id: dutch_commander
+    kind: figure
+    subject_point: [0.42, 0.56]
+    label_box: [0.15, 0.14, 0.28, 0.07]
+  - id: spanish_commander
+    kind: figure
+    subject_point: [0.60, 0.62]
+    label_box: [0.57, 0.91, 0.28, 0.07]
+  - id: city_key
+    kind: object
+    subject_point: [0.545, 0.56]
+    label_box: [0.26, 0.91, 0.26, 0.07]
+  - id: spanish_lances
+    kind: group
+    subject_point: [0.78, 0.24]
+    label_box: [0.32, 0.04, 0.28, 0.07]
+uses:
+  - structure: unlikely-convergence
+    bindings: { party-a: dutch_commander, party-b: spanish_commander, the-shared-cause: city_key }
+  - structure: lopsided-trade
+    bindings: { the-offerer: dutch_commander, the-recipient: spanish_commander, the-poisoned-offer: city_key }
+  - structure: flourish-on-mundane
+    bindings: { the-bestower: spanish_commander, the-anointed: dutch_commander }
+  - structure: overkill-response
+    bindings: { the-overkill-actor: spanish_lances, the-outmatched-target: dutch_commander }

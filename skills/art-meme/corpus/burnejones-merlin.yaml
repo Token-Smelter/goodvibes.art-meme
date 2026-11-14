@@ -1,0 +1,68 @@
+id: burnejones-merlin
+title: The Beguiling of Merlin
+artist: Edward Burne-Jones
+date: 1872-1877
+source:
+  provider: commons
+  asset: File:Beguiling of Merlin.jpg
+  rights: public-domain
+image: images/burnejones-merlin.jpg
+what_is_happening: a tall barefoot woman with small snakes coiled in her hair holds
+  open a large book and gazes coldly down at a pale, limp-limbed older man slumped
+  and entangled helplessly in a blooming hawthorn tree
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- dark
+- wry
+- deadpan
+- hyperbolic
+targets:
+- id: nimue
+  kind: figure
+  subject_point:
+  - 0.56
+  - 0.76
+  label_box:
+  - 0.31
+  - 0.92
+  - 0.3
+  - 0.065
+- id: merlin
+  kind: figure
+  subject_point:
+  - 0.15
+  - 0.33
+  label_box:
+  - 0.04
+  - 0.03
+  - 0.3
+  - 0.065
+- id: spellbook
+  kind: object
+  subject_point:
+  - 0.82
+  - 0.24
+  label_box:
+  - 0.66
+  - 0.03
+  - 0.3
+  - 0.065
+uses:
+- structure: welcomed-subversion
+  bindings:
+    the-recipient: merlin
+    the-trojan-gift: nimue
+- structure: betrayed-mentor
+  bindings:
+    the-authority: nimue
+    the-wayward-figure: merlin
+- structure: strong-vs-weak
+  bindings:
+    the-mighty: nimue
+    the-pathetic: merlin
+- structure: surprised-by-own-consequence
+  bindings:
+    the-shocked-actor: merlin
+    the-own-consequence: spellbook

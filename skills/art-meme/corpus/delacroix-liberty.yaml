@@ -1,0 +1,82 @@
+id: delacroix-liberty
+title: Liberty Leading the People
+artist: Eugène Delacroix
+date: '1830'
+source:
+  provider: commons
+  asset: File:La Liberté guidant le peuple - Eugène Delacroix - Musée du Louvre Peintures
+    RF 129 - après restauration 2024.jpg
+  rights: public-domain
+image: images/delacroix-liberty.jpg
+what_is_happening: bare-chested Liberty hoists the French tricolor flag and a bayoneted
+  musket as she strides barefoot through gunsmoke over a barricade of rubble and corpses,
+  rallying armed insurgents in a top hat and work clothes on the left and a shouting
+  boy brandishing two pistols on the right
+legible_in_2s: true
+content_flags:
+- nudity
+- graphic-violence
+content_intensity: moderate
+comic_registers:
+- hyperbolic
+- wry
+- absurdist
+- dark
+targets:
+- id: liberty
+  kind: figure
+  subject_point:
+  - 0.64
+  - 0.25
+  label_box:
+  - 0.67
+  - 0.04
+  - 0.29
+  - 0.07
+- id: insurgents
+  kind: group
+  subject_point:
+  - 0.25
+  - 0.26
+  label_box:
+  - 0.03
+  - 0.04
+  - 0.28
+  - 0.07
+- id: pistol-boy
+  kind: figure
+  subject_point:
+  - 0.73
+  - 0.25
+  label_box:
+  - 0.76
+  - 0.18
+  - 0.22
+  - 0.07
+- id: fallen-dead
+  kind: group
+  subject_point:
+  - 0.56
+  - 0.84
+  label_box:
+  - 0.33
+  - 0.9
+  - 0.28
+  - 0.07
+uses:
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: liberty
+    the-bleak-reality: fallen-dead
+- structure: ironic-triumph
+  bindings:
+    the-celebrant: liberty
+    the-dubious-prize: fallen-dead
+- structure: plan-collapse
+  bindings:
+    the-leader: liberty
+    the-doomed-followers: insurgents
+- structure: odd-one-out
+  bindings:
+    the-serious-peers: insurgents
+    the-outlier: pistol-boy

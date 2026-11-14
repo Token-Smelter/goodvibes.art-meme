@@ -1,0 +1,33 @@
+id: fuseli-scylla
+title: Odysseus in Front of Scylla and Charybdis
+artist: Henry Fuseli
+date: 1794-1796
+source:
+  provider: commons
+  asset: "File:Johann Heinrich Füssli 054.jpg"
+  rights: public-domain
+image: images/fuseli-scylla.jpg
+image_sha256: null
+what_is_happening: heroic Odysseus stands braced with raised shield on the curved prow of his ship between monstrous Scylla lunging from the dark cliff above and the churning vortex and spray of Charybdis below
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: scylla
+    kind: figure
+    subject_point: [0.74, 0.14]
+    label_box: [0.69, 0.27, 0.28, 0.07]
+  - id: odysseus
+    kind: figure
+    subject_point: [0.65, 0.58]
+    label_box: [0.73, 0.58, 0.25, 0.07]
+  - id: charybdis
+    kind: region
+    subject_point: [0.27, 0.72]
+    label_box: [0.04, 0.89, 0.28, 0.07]
+uses:
+  - structure: impossible-choice
+    bindings: { the-chooser: odysseus, option-a: scylla, option-b: charybdis }
+  - structure: hopeless-challenger
+    bindings: { the-challenger: odysseus, the-colossus: scylla }

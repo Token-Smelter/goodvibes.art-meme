@@ -1,0 +1,41 @@
+id: spitzweg-poet
+title: The Poor Poet
+artist: Carl Spitzweg
+date: "1839"
+source:
+  provider: commons
+  asset: "File:Carl Spitzweg - Der arme Poet (Neue Pinakothek).jpg"
+  rights: public-domain
+image: images/spitzweg-poet.jpg
+image_sha256: null
+what_is_happening: in a cramped garret attic with snow-lit rooftops outside the window, a bespectacled man in a nightcap huddles under blankets on a floor mattress with a quill in his mouth, holding manuscript sheets and pinching his fingers together beneath an open black umbrella rigged under the leaky rafters, beside stacked books and an unlit stove stuffed with papers
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light, absurdist, dark]
+targets:
+  - id: poet
+    kind: figure
+    subject_point: [0.67, 0.65]
+    label_box: [0.68, 0.89, 0.28, 0.07]
+  - id: umbrella
+    kind: object
+    subject_point: [0.58, 0.30]
+    label_box: [0.69, 0.12, 0.28, 0.07]
+  - id: leaky-roof
+    kind: region
+    subject_point: [0.51, 0.11]
+    label_box: [0.35, 0.02, 0.28, 0.07]
+  - id: stove-papers
+    kind: object
+    subject_point: [0.25, 0.80]
+    label_box: [0.35, 0.90, 0.28, 0.07]
+uses:
+  - structure: bandaid-on-rupture
+    bindings: { the-tiny-patch: umbrella, the-overwhelming-rupture: leaky-roof }
+  - structure: escalating-desperation
+    bindings: { the-actor: poet, the-original-problem: leaky-roof, the-current-workaround: umbrella }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: poet, the-disaster: leaky-roof }
+  - structure: unseen-shielding
+    bindings: { the-protector: umbrella, the-threat: leaky-roof, the-sheltered: poet }

@@ -1,0 +1,39 @@
+id: gerome-cockfight
+title: The Cock Fight
+artist: Jean-Léon Gérôme
+date: 1846
+source:
+  provider: commons
+  asset: "File:Jean-Léon Gérôme - Young Greeks Attending a Cock Fight - Google Art Project.jpg"
+  rights: public-domain
+image: images/gerome-cockfight.jpg
+image_sha256: null
+what_is_happening: two roosters clash in a flurry of feathers and raised claws in the foreground while a semi-draped young woman leans serenely on her hand to watch and a nude laurel-crowned youth kneels forward with his hand on one bird's back
+legible_in_2s: true
+content_flags: [nudity, animal-peril]
+content_intensity: moderate
+comic_registers: [wry, deadpan, light, hyperbolic]
+targets:
+  - id: woman
+    kind: figure
+    subject_point: [0.33, 0.20]
+    label_box: [0.16, 0.03, 0.27, 0.07]
+  - id: youth
+    kind: figure
+    subject_point: [0.72, 0.40]
+    label_box: [0.64, 0.16, 0.28, 0.07]
+  - id: black-rooster
+    kind: figure
+    subject_point: [0.19, 0.72]
+    label_box: [0.02, 0.91, 0.27, 0.07]
+  - id: brown-rooster
+    kind: figure
+    subject_point: [0.43, 0.82]
+    label_box: [0.36, 0.91, 0.27, 0.07]
+uses:
+  - structure: gleeful-brawl-spectator
+    bindings: { fighter-a: black-rooster, fighter-b: brown-rooster, the-amused-spectator: woman }
+  - structure: duplicate-standoff
+    bindings: { culprit-a: black-rooster, culprit-b: brown-rooster }
+  - structure: asymmetric-effort
+    bindings: { the-overextender: youth, the-minimal-contributor: woman }

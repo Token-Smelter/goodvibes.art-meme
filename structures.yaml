@@ -1,16 +1,20 @@
 # Emotional structure registry — the matching pivot.
-# Seeded from real session-moment archetypes; famous memes recorded as
-# origin_examples to cross-check that the abstraction preserves their semantics.
-# Growth rule: at ~25 entries build_skill.py warns; additions need merge review.
+# Bridges situations and popular meme templates to reusable relational roles.
+# Growth rule: at ~95 entries build_skill.py warns; additions must trace to
+# >=1 recurring session moment or canonical labelable meme template.
 
 - id: feral-consumption
+  family: conflict
   description: appetite overrides reason; the actor knows it's wrong and cannot stop
   roles: [the-consumer, the-consumed]
   origin_examples:
     - kind: artwork
       ref: goya-saturn
+    - kind: meme
+      ref: devouring-spaghetti-greed
 
 - id: self-destruction
+  family: folly
   description: the actor damages what is their own, mid-act, aware
   roles: [the-actor, the-damaged-self]
   origin_examples:
@@ -18,14 +22,18 @@
       ref: "force-pushed over my own uncommitted fix"
 
 - id: temptation-triangle
+  family: desire
   description: committed attention abandoned for a new attraction
   roles: [the-distracted, the-temptation, the-neglected]
   origin_examples:
     - kind: meme
       ref: distracted-boyfriend
       bindings: { the-distracted: boyfriend, the-temptation: passing-woman, the-neglected: girlfriend }
+    - kind: meme
+      ref: left-exit-12-off-ramp
 
 - id: denial-amid-disaster
+  family: disaster
   description: ordinary activity continues while catastrophe unfolds in frame
   roles: [the-oblivious, the-disaster]
   origin_examples:
@@ -34,6 +42,7 @@
       bindings: { the-oblivious: dog, the-disaster: burning-room }
 
 - id: accusation-vs-indifference
+  family: conflict
   description: furious accusation meets serene, total unconcern
   roles: [the-accuser, the-indifferent]
   origin_examples:
@@ -42,13 +51,17 @@
       bindings: { the-accuser: yelling-woman, the-indifferent: cat }
 
 - id: premature-celebration
+  family: hubris
   description: triumph declared while the actual outcome is still undecided or already lost
   roles: [the-celebrant, the-unfinished-business]
   origin_examples:
     - kind: session
       ref: "tests green — the test file was never saved"
+    - kind: meme
+      ref: they-had-us-in-the-first-half
 
 - id: fragile-edifice
+  family: disaster
   description: something grand rests entirely on one small, ignored, load-bearing detail
   roles: [the-edifice, the-load-bearing-detail]
   origin_examples:
@@ -57,13 +70,17 @@
       bindings: { the-edifice: all-modern-infrastructure, the-load-bearing-detail: random-person-in-nebraska }
 
 - id: unheeded-warning
+  family: revelation
   description: the prophet is right, specific, and completely ignored
   roles: [the-prophet, the-deaf-audience]
   origin_examples:
     - kind: session
       ref: "the deprecation warning in every CI run since March"
+    - kind: meme
+      ref: cassandra-warning
 
 - id: hubris-before-fall
+  family: hubris
   description: soaring on borrowed confidence toward a limit everyone else can see
   roles: [the-ascendant, the-ignored-limit]
   origin_examples:
@@ -71,34 +88,47 @@
       ref: fall-of-icarus
 
 - id: escalating-desperation
+  family: folly
   description: each workaround is bigger and stranger than the problem it patches
   roles: [the-actor, the-original-problem, the-current-workaround]
   origin_examples:
     - kind: session
       ref: "regex → parser → vendored fork → maintainer"
+    - kind: meme
+      ref: modern-problems-require-modern-solutions
 
 - id: the-haunting
+  family: disaster
   description: what you shipped returns at night to sit on your chest
   roles: [the-sleeper, the-incubus]
   origin_examples:
     - kind: artwork
       ref: fuseli-nightmare
+    - kind: meme
+      ref: brain-at-3am-keeping-you-awake
 
 - id: demanded-proof
+  family: revelation
   description: refuses to believe it works until the finger is physically in the wound
   roles: [the-doubter, the-wound]
   origin_examples:
     - kind: artwork
       ref: caravaggio-thomas
+    - kind: meme
+      ref: press-x-to-doubt
 
 - id: the-overwhelm
+  family: reaction
   description: everything is too much; pure unfiltered reaction while the world carries on
   roles: [the-overwhelmed]
   origin_examples:
     - kind: artwork
       ref: munch-scream
+    - kind: meme
+      ref: confused-math-lady
 
 - id: the-survey
+  family: scale
   description: standing at the edge, contemplating the vast thing before entering it
   roles: [the-surveyor, the-expanse]
   origin_examples:
@@ -106,6 +136,7 @@
       ref: friedrich-wanderer
 
 - id: the-live-demo
+  family: spectacle
   description: the demonstration proceeds before an audience; the thing in the jar is not going to make it
   roles: [the-demonstrator, the-subject, the-mourners]
   origin_examples:
@@ -113,6 +144,7 @@
       ref: wright-airpump
 
 - id: grim-necessary-work
+  family: toil
   description: the grim task is executed deliberately, with focus and zero pleasure
   roles: [the-executor, the-task]
   origin_examples:
@@ -120,6 +152,7 @@
       ref: "deleting the legacy module everyone was afraid of"
 
 - id: the-hustle
+  family: deception
   description: everyone at the table is in on it except the mark
   roles: [the-hustler, the-mark]
   origin_examples:
@@ -127,13 +160,17 @@
       ref: latour-cheat
 
 - id: disproportionate-pain
+  family: reaction
   description: a tiny thing bites; the reaction is total
   roles: [the-bitten, the-tiny-thing]
   origin_examples:
     - kind: session
       ref: "one-character typo, forty-minute debugging spiral"
+    - kind: meme
+      ref: stepping-on-lego
 
 - id: struck-down-mid-work
+  family: toil
   description: fallen at the desk, pen still in hand, the last message unsent
   roles: [the-fallen, the-final-message]
   origin_examples:
@@ -141,6 +178,7 @@
       ref: david-marat
 
 - id: the-distant-hope
+  family: avoidance
   description: everyone waves desperately at the tiny thing on the horizon that may not have seen them
   roles: [the-desperate, the-far-salvation]
   origin_examples:
@@ -148,6 +186,7 @@
       ref: gericault-medusa
 
 - id: the-grand-project
+  family: hubris
   description: the magnificent thing under construction that everyone privately knows will never be finished
   roles: [the-project, the-management]
   origin_examples:
@@ -155,6 +194,7 @@
       ref: bruegel-babel
 
 - id: the-reckoning
+  family: conflict
   description: standing before the squad; the outcome is not in doubt, only the timing
   roles: [the-condemned, the-squad]
   origin_examples:
@@ -162,6 +202,7 @@
       ref: goya-thirdmay
 
 - id: the-looming
+  family: scale
   description: the enormous thing has appeared on the horizon and everyone below is fleeing
   roles: [the-looming-thing, the-fleeing]
   origin_examples:
@@ -169,6 +210,7 @@
       ref: goya-colossus
 
 - id: the-pursuit
+  family: conflict
   description: one party chases another flat out and is closing in, while the quarry can only keep running
   roles: [the-pursuer, the-pursued]
   origin_examples:
@@ -176,8 +218,11 @@
       ref: "the deadline gaining on the half-finished migration"
     - kind: artwork
       ref: catlin-comanche-osage
+    - kind: meme
+      ref: floating-boy-chasing-running-boy
 
 - id: the-eternal-task
+  family: toil
   description: carrying the boulder up the hill again, knowing it comes back down
   roles: [the-laborer, the-burden]
   origin_examples:
@@ -185,8 +230,689 @@
       ref: titian-sisyphus
 
 - id: lone-individual-vs-organized-force
+  family: conflict
   description: one powerless individual stands exposed and defiant before an organized, impersonal, overwhelming force
   roles: [the-individual, the-force]
   origin_examples:
     - kind: artwork
       ref: goya-thirdmay
+
+- id: tiered-preference
+  family: choice
+  description: the sensible option disdained while the indulgent or absurd option is embraced
+  roles: [the-chooser, the-rejected, the-preferred]
+  origin_examples:
+    - kind: meme
+      ref: drake-hotline-bling
+    - kind: meme
+      ref: tuxedo-winnie-the-pooh
+
+- id: impossible-choice
+  family: choice
+  description: forced to choose between mutually ruinous paths while frozen at the fork
+  roles: [the-chooser, option-a, option-b]
+  origin_examples:
+    - kind: meme
+      ref: two-buttons-sweating-guy
+    - kind: meme
+      ref: trolley-problem
+
+- id: smug-thesis
+  family: spectacle
+  description: planting a provocative claim in public and daring anyone to refute it
+  roles: [the-provocateur, the-thesis]
+  origin_examples:
+    - kind: meme
+      ref: change-my-mind-crowder
+    - kind: meme
+      ref: lisa-simpson-presentation
+
+- id: confident-misclassification
+  family: folly
+  description: pointing serenely at something obvious and declaring it to be the wrong thing entirely
+  roles: [the-misidentifier, the-misidentified-thing]
+  origin_examples:
+    - kind: meme
+      ref: is-this-a-pigeon
+    - kind: meme
+      ref: ancient-aliens-guy
+
+- id: surprised-by-own-consequence
+  family: folly
+  description: genuine shock at the predictable consequence of one's own action
+  roles: [the-shocked-actor, the-own-consequence]
+  origin_examples:
+    - kind: meme
+      ref: surprised-pikachu
+    - kind: meme
+      ref: well-well-if-it-isnt-the-consequences-of-my-own-actions
+
+- id: proud-arsonist
+  family: disaster
+  description: serene satisfaction in the foreground while the devastation one caused burns behind
+  roles: [the-smiling-cause, the-aftermath]
+  origin_examples:
+    - kind: meme
+      ref: disaster-girl
+
+- id: devil-on-shoulder
+  family: desire
+  description: a shadowy counsel whispering the reckless idea into a receptive ear
+  roles: [the-listener, the-tempter]
+  origin_examples:
+    - kind: meme
+      ref: evil-kermit-inner-me
+
+- id: pointed-non-comment
+  family: avoidance
+  description: watching questionable behavior from a safe distance with silent, judgmental side-eye
+  roles: [the-observer, the-judged-behavior]
+  origin_examples:
+    - kind: meme
+      ref: kermit-sipping-tea
+    - kind: meme
+      ref: monkey-puppet-side-eye
+    - kind: meme
+      ref: signature-look-of-superiority
+
+- id: the-long-wait
+  family: avoidance
+  description: sitting motionless in empty space waiting for something that shows no sign of arriving
+  roles: [the-waiter, the-awaited-thing]
+  origin_examples:
+    - kind: meme
+      ref: sad-pablo-escobar-waiting
+    - kind: meme
+      ref: waiting-skeleton-on-bench
+
+- id: suppressed-rage
+  family: reaction
+  description: maintaining outward composure while fury coils visibly beneath the surface
+  roles: [the-composed-exterior, the-rage-trigger]
+  origin_examples:
+    - kind: meme
+      ref: arthurs-clenched-fist
+
+- id: mockery-echo
+  family: spectacle
+  description: jeeringly mimicking or pointing at a target with theatrical derision
+  roles: [the-mocker, the-mocked-target]
+  origin_examples:
+    - kind: meme
+      ref: mocking-spongebob
+    - kind: meme
+      ref: joseph-ducreux-archaic-rap
+
+- id: hidden-pain-smile
+  family: reaction
+  description: holding a polite social pose while quietly dying inside
+  roles: [the-smiler, the-hidden-suffering]
+  origin_examples:
+    - kind: meme
+      ref: hide-the-pain-harold
+    - kind: meme
+      ref: crying-wojak-behind-mask
+
+- id: veteran-amusement
+  family: spectacle
+  description: the seasoned regular watching the newcomer panic at a routine catastrophe
+  roles: [the-veteran, the-panicking-novice]
+  origin_examples:
+    - kind: meme
+      ref: james-franco-first-time
+
+- id: secret-in-the-corner
+  family: avoidance
+  description: nursing private knowledge on the margin while the room carries on unaware
+  roles: [the-knower, the-oblivious-group]
+  origin_examples:
+    - kind: meme
+      ref: they-dont-know-party-corner
+
+- id: duplicate-standoff
+  family: folly
+  description: mirror-image culprits confronting or blaming each other for the exact same fault
+  roles: [culprit-a, culprit-b]
+  origin_examples:
+    - kind: meme
+      ref: spiderman-pointing-at-spiderman
+
+- id: plan-collapse
+  family: folly
+  description: following a confident chain of steps straight into a collective ditch
+  roles: [the-leader, the-doomed-followers]
+  origin_examples:
+    - kind: meme
+      ref: grus-plan
+    - kind: meme
+      ref: blind-leading-the-blind
+
+- id: absurd-refusal
+  family: choice
+  description: enduring absurd trouble rather than accept one simple, reasonable demand
+  roles: [the-refuser, the-refused-demand]
+  origin_examples:
+    - kind: meme
+      ref: uno-draw-25
+    - kind: meme
+      ref: no-i-dont-think-i-will
+
+- id: ironic-triumph
+  family: hubris
+  description: celebrating wildly over a dubious, broken, or third-rate outcome
+  roles: [the-celebrant, the-dubious-prize]
+  origin_examples:
+    - kind: meme
+      ref: bronze-medal-champagne-guy
+    - kind: meme
+      ref: stonks
+
+- id: truth-rejected
+  family: revelation
+  description: turning away in disgust or dismissal when handed the plain truth
+  roles: [the-rejector, the-unwanted-truth]
+  origin_examples:
+    - kind: meme
+      ref: scroll-of-truth
+    - kind: meme
+      ref: hard-to-swallow-pills
+    - kind: meme
+      ref: if-those-kids-could-read
+
+- id: strong-vs-weak
+  family: scale
+  description: heroic might juxtaposed directly against pathetic fragility
+  roles: [the-mighty, the-pathetic]
+  origin_examples:
+    - kind: meme
+      ref: buff-doge-vs-cheems
+    - kind: meme
+      ref: virgin-vs-chad
+
+- id: lopsided-trade
+  family: deception
+  description: presenting a ceremonial offer whose terms covertly ruin the recipient
+  roles: [the-offerer, the-recipient, the-poisoned-offer]
+  origin_examples:
+    - kind: meme
+      ref: trade-offer-i-receive-you-receive
+    - kind: meme
+      ref: pawn-stars-best-i-can-do
+
+- id: overwhelming-abundance
+  family: scale
+  description: burying everyone in sight beneath an excessive flood of one thing
+  roles: [the-source, the-buried-recipients]
+  origin_examples:
+    - kind: meme
+      ref: buzz-and-woody-everywhere
+
+- id: unguarded-prize
+  family: deception
+  description: eyeing or seizing an unprotected target while its owner sleeps or looks away
+  roles: [the-opportunist, the-unguarded-target]
+  origin_examples:
+    - kind: meme
+      ref: its-free-real-estate
+    - kind: meme
+      ref: guy-rubbing-hands-behind-tree
+
+- id: revealed-constant
+  family: revelation
+  description: sudden realization of a hidden truth that was sitting in plain sight the whole time
+  roles: [the-realizer, the-hidden-constant]
+  origin_examples:
+    - kind: meme
+      ref: always-has-been-astronauts
+    - kind: meme
+      ref: scooby-doo-mask-reveal
+
+- id: dawning-betrayal
+  family: revelation
+  description: abrupt stunned freeze as an unwelcome revelation shatters the room's assumptions
+  roles: [the-bearer-of-news, the-stunned-group]
+  origin_examples:
+    - kind: meme
+      ref: anakin-padme-for-the-better-right
+    - kind: meme
+      ref: tom-unsettled-face
+
+- id: correction-by-force
+  family: conflict
+  description: shutting down a bad take or reckless act mid-motion with immediate force
+  roles: [the-enforcer, the-stopped-offender]
+  origin_examples:
+    - kind: meme
+      ref: batman-slapping-robin
+    - kind: meme
+      ref: bonk-go-to-horny-jail
+
+- id: overkill-response
+  family: scale
+  description: bringing overwhelming divine or martial force against a comparatively small target
+  roles: [the-overkill-actor, the-outmatched-target]
+  origin_examples:
+    - kind: meme
+      ref: thanos-fine-ill-do-it-myself
+    - kind: meme
+      ref: hydrogen-bomb-vs-coughing-baby
+
+- id: cheerful-doom
+  family: disaster
+  description: riding briskly or serenely straight inside an obviously perilous situation
+  roles: [the-cheerful-rider, the-peril]
+  origin_examples:
+    - kind: meme
+      ref: ralph-wiggum-im-in-danger
+    - kind: meme
+      ref: coffin-dance
+
+- id: slow-retreat
+  family: avoidance
+  description: backing away or recoiling after walking into something one wishes never to have seen
+  roles: [the-recoiler, the-unwanted-sight]
+  origin_examples:
+    - kind: meme
+      ref: homer-backing-into-bushes
+    - kind: meme
+      ref: grandpa-simpson-walking-in-and-out
+
+- id: doubling-down
+  family: hubris
+  description: clinging defiantly to one's position while reality and witnesses say otherwise
+  roles: [the-defiant-holdout, the-witnesses]
+  origin_examples:
+    - kind: meme
+      ref: principal-skinner-no-its-the-children
+
+- id: futile-rage-at-abstraction
+  family: folly
+  description: hurling fury at an indifferent sky, monument, or unmovable force
+  roles: [the-rager, the-unmovable-thing]
+  origin_examples:
+    - kind: meme
+      ref: old-man-yells-at-cloud
+
+- id: conspiracy-wall
+  family: folly
+  description: surrounded by phantoms and obsessive connections visible only to the theorizer
+  roles: [the-theorist, the-phantoms]
+  origin_examples:
+    - kind: meme
+      ref: charlie-day-pepe-silvia
+
+- id: misplaced-intensity
+  family: spectacle
+  description: delivering an urgent, dramatic pitch to an unimpressed or bored audience
+  roles: [the-intense-speaker, the-unimpressed-audience]
+  origin_examples:
+    - kind: meme
+      ref: bro-explaining-to-girl
+    - kind: meme
+      ref: sir-this-is-a-wendys
+
+- id: the-exit
+  family: avoidance
+  description: departing a deteriorating scene cleanly and without looking back
+  roles: [the-departer, the-abandoned-mess]
+  origin_examples:
+    - kind: meme
+      ref: spongebob-ight-imma-head-out
+    - kind: meme
+      ref: adios-wormhole
+
+- id: positional-advantage
+  family: conflict
+  description: commanding the high ground while the challenger still tries to climb into range
+  roles: [the-high-ground, the-climbing-challenger]
+  origin_examples:
+    - kind: meme
+      ref: obi-wan-i-have-the-high-ground
+
+- id: inexplicable-recurrence
+  family: disaster
+  description: the problem everyone thought was gone walks right back through the door
+  roles: [the-returned-problem, the-shocked-household]
+  origin_examples:
+    - kind: meme
+      ref: somehow-palpatine-returned
+    - kind: meme
+      ref: moe-throwing-barney-out
+
+- id: betrayed-mentor
+  family: conflict
+  description: grief or cold judgment over a favored figure who squandered trust
+  roles: [the-authority, the-wayward-figure]
+  origin_examples:
+    - kind: meme
+      ref: you-were-the-chosen-one
+    - kind: meme
+      ref: im-not-mad-just-disappointed
+
+- id: status-artifact-agony
+  family: desire
+  description: agonized fixation on an object of status, beauty, or rival craftsmanship
+  roles: [the-fixated, the-coveted-object]
+  origin_examples:
+    - kind: meme
+      ref: american-psycho-business-card
+    - kind: meme
+      ref: wolverine-looking-at-picture-frame
+
+- id: lost-in-emptiness
+  family: avoidance
+  description: solitary figure dwarfed by vast emptiness with no signpost or rescue
+  roles: [the-solitary-figure, the-void]
+  origin_examples:
+    - kind: meme
+      ref: confused-john-travolta
+
+- id: flourish-on-mundane
+  family: hubris
+  description: bestowing grand solemnity, knighthood, or theatrical ceremony upon a humble recipient
+  roles: [the-bestower, the-anointed]
+  origin_examples:
+    - kind: meme
+      ref: obama-awarding-obama-medal
+    - kind: meme
+      ref: salt-bae-garnish
+
+- id: collective-mischief
+  family: spectacle
+  description: a tight crew assembled in shared glee over a scheme or audacious stunt
+  roles: [the-crew, the-shared-stunt]
+  origin_examples:
+    - kind: meme
+      ref: me-and-the-boys
+
+- id: intervention
+  family: desire
+  description: physically holding someone back from lunging into ruin or temptation
+  roles: [the-restrainer, the-impulsive-actor, the-lure]
+  origin_examples:
+    - kind: meme
+      ref: running-away-balloon
+    - kind: meme
+      ref: stop-it-get-some-help
+
+- id: reality-vs-dream
+  family: scale
+  description: heroic or romanticized ideal contrasted against bleak, unglamorous reality
+  roles: [the-glorious-claim, the-bleak-reality]
+  origin_examples:
+    - kind: meme
+      ref: expectation-vs-reality
+    - kind: meme
+      ref: what-i-ordered-vs-what-arrived
+
+- id: the-summoning
+  family: spectacle
+  description: a dramatic, uninvited apparition bursting into an ordinary room
+  roles: [the-apparition, the-startled-witnesses]
+  origin_examples:
+    - kind: meme
+      ref: kool-aid-man-oh-yeah
+    - kind: meme
+      ref: allow-us-to-introduce-ourselves
+
+- id: self-sabotage-blame
+  family: folly
+  description: inflicting the wound oneself and immediately blaming an external party
+  roles: [the-self-saboteur, the-scapegoat]
+  origin_examples:
+    - kind: meme
+      ref: stick-in-own-bicycle-wheel-baton-roue
+    - kind: meme
+      ref: eric-andre-who-killed-hannibal
+
+- id: cosmetic-facade
+  family: deception
+  description: presenting a polished, composed front while chaos or rot is barely concealed behind
+  roles: [the-polished-front, the-hidden-mess]
+  origin_examples:
+    - kind: meme
+      ref: homer-simpson-backfat-clips
+
+- id: neglected-priority
+  family: avoidance
+  description: lavishing attention on the favored party while another struggles neglected nearby
+  roles: [the-doting-party, the-favored, the-neglected]
+  origin_examples:
+    - kind: meme
+      ref: mother-ignoring-drowning-kid-in-pool
+
+- id: odd-one-out
+  family: spectacle
+  description: formidable or solemn peers flanked by one glaringly out-of-place member
+  roles: [the-serious-peers, the-outlier]
+  origin_examples:
+    - kind: meme
+      ref: three-headed-dragon-kevin
+
+- id: ambush-mid-routine
+  family: conflict
+  description: an unsuspecting subject about to be blindsided by a looming threat right behind them
+  roles: [the-unsuspecting, the-lurking-threat]
+  origin_examples:
+    - kind: meme
+      ref: undertaker-standing-behind-aj-styles
+    - kind: meme
+      ref: train-hitting-school-bus
+
+- id: welcomed-subversion
+  family: deception
+  description: accepting an enticing gift or guest that conceals the ruin inside it
+  roles: [the-recipient, the-trojan-gift]
+  origin_examples:
+    - kind: meme
+      ref: trojan-horse
+
+- id: unseen-shielding
+  family: conflict
+  description: absorbing the incoming blows so a sheltered party remains untouched
+  roles: [the-protector, the-threat, the-sheltered]
+  origin_examples:
+    - kind: meme
+      ref: silent-protector-soldier-shielding-sleeping-child
+
+- id: unlikely-convergence
+  family: choice
+  description: distinct parties clasping hands or uniting around a single shared cause
+  roles: [party-a, party-b, the-shared-cause]
+  origin_examples:
+    - kind: meme
+      ref: epic-handshake-predator
+
+- id: bandaid-on-rupture
+  family: folly
+  description: applying a tiny, improvised defense against an overwhelming structural failure
+  roles: [the-tiny-patch, the-overwhelming-rupture]
+  origin_examples:
+    - kind: meme
+      ref: flex-tape-slap-on-leaking-tank
+
+- id: hopeless-challenger
+  family: scale
+  description: a small challenger standing ground directly before a towering colossus or beast
+  roles: [the-challenger, the-colossus]
+  origin_examples:
+    - kind: meme
+      ref: yhorm-the-giant-vs-tiny-knight
+
+- id: midwit-horseshoe
+  family: folly
+  description: naive instinct and seasoned mastery converge on the same plain answer while the anxious middle overcomplicates everything
+  roles: [the-simpleton, the-overthinker, the-sage]
+  origin_examples:
+    - kind: meme
+      ref: iq-bell-curve-midwit
+
+- id: domino-cascade
+  family: disaster
+  description: a trivial initial trigger sets off an unstoppable chain reaction ending in massive collapse
+  roles: [the-tiny-trigger, the-catastrophic-end]
+  origin_examples:
+    - kind: meme
+      ref: domino-effect
+
+- id: clown-self-delusion
+  family: folly
+  description: talking oneself into an obviously foolish belief while sporting the fool's costume
+  roles: [the-self-deluder, the-foolish-premise]
+  origin_examples:
+    - kind: meme
+      ref: clown-applying-makeup
+
+- id: sequential-reaper
+  family: disaster
+  description: a relentless force moves methodically from victim to victim toward the next target
+  roles: [the-reaper, the-fallen-predecessors, the-next-target]
+  origin_examples:
+    - kind: meme
+      ref: grim-reaper-knocking-doors
+
+- id: outnumbered-encirclement
+  family: conflict
+  description: a single cornered or calm figure ringed on all sides by closing blades or adversaries
+  roles: [the-encircled, the-surrounding-ring]
+  origin_examples:
+    - kind: meme
+      ref: flynn-rider-surrounded-by-swords
+    - kind: meme
+      ref: john-wick-surrounded-by-guns
+
+- id: overkill-pile-on
+  family: conflict
+  description: continuing to heap blows onto a target that is already completely defeated
+  roles: [the-pile-on, the-already-defeated]
+  origin_examples:
+    - kind: meme
+      ref: stop-hes-already-dead
+    - kind: meme
+      ref: jojo-abbacchio-joins-kicking
+
+- id: lifeline-to-the-fallen
+  family: revelation
+  description: a poised rescuer reaches down into the wreckage to haul a battered party to safety
+  roles: [the-savior, the-fallen]
+  origin_examples:
+    - kind: meme
+      ref: mercy-overwatch-offering-hand
+
+- id: usurpation
+  family: conflict
+  description: an audacious upstart seizes command directly in front of the deposed authority
+  roles: [the-usurper, the-displaced-authority]
+  origin_examples:
+    - kind: meme
+      ref: look-at-me-im-the-captain-now
+    - kind: meme
+      ref: under-new-management-megamind
+
+- id: credit-theft
+  family: deception
+  description: copying or taking dictation from the real source while signing one's own name to the work
+  roles: [the-true-source, the-appropriator, the-work]
+  origin_examples:
+    - kind: meme
+      ref: i-made-this
+    - kind: meme
+      ref: can-i-copy-your-homework
+
+- id: excluded-onlooker
+  family: desire
+  description: watching wistfully through a window or barrier while others outside enjoy what one is denied
+  roles: [the-excluded-watcher, the-carefree-outsiders]
+  origin_examples:
+    - kind: meme
+      ref: squidward-looking-out-window
+    - kind: meme
+      ref: eric-andre-let-me-in
+
+- id: punished-truth-teller
+  family: revelation
+  description: stating the one plain, verifiable truth and facing immediate outrage from the room
+  roles: [the-truth-teller, the-hostile-room]
+  origin_examples:
+    - kind: meme
+      ref: why-are-you-booing-me-im-right
+    - kind: meme
+      ref: boardroom-meeting-suggestion
+
+- id: gleeful-brawl-spectator
+  family: spectacle
+  description: two rivals tear into each other while a third party watches from the sidelines with pure delight
+  roles: [fighter-a, fighter-b, the-amused-spectator]
+  origin_examples:
+    - kind: meme
+      ref: dabbing-dude-while-girls-fight
+    - kind: meme
+      ref: simpsons-monkey-knife-fight
+
+- id: hiding-from-stalker
+  family: avoidance
+  description: holding one's breath behind cover while a lethal searcher prowls nearby
+  roles: [the-hiding-prey, the-prowling-hunter]
+  origin_examples:
+    - kind: meme
+      ref: anime-girl-hiding-from-terminator
+    - kind: meme
+      ref: hobbits-hiding-from-nazgul
+
+- id: hollow-contribution
+  family: hubris
+  description: striking an authoritative or satisfied pose while others perform all of the real labor
+  roles: [the-poser, the-actual-workers]
+  origin_examples:
+    - kind: meme
+      ref: my-job-here-is-done-tuxedo-mask
+    - kind: meme
+      ref: group-project-slacker
+
+- id: misread-preoccupation
+  family: avoidance
+  description: one partner reads dark intrigue into the other's silence, which is lost in blank preoccupation
+  roles: [the-suspicious-partner, the-distant-partner]
+  origin_examples:
+    - kind: meme
+      ref: i-bet-hes-thinking-about-other-women
+
+- id: divergent-outlook
+  family: choice
+  description: two peers sharing the exact same object or journey while reacting with opposite despair and delight
+  roles: [the-bleak-observer, the-bright-observer]
+  origin_examples:
+    - kind: meme
+      ref: two-guys-on-a-bus
+
+- id: decoy-distraction
+  family: deception
+  description: a front-stage distraction holds the mark's gaze while an accomplice executes the real operation behind
+  roles: [the-decoy, the-mark, the-covert-operator]
+  origin_examples:
+    - kind: session
+      ref: "bikeshedding formatting in the PR while the schema migration sneaks through"
+
+- id: asymmetric-effort
+  family: toil
+  description: one side stretches to maximum effort while the counterpart barely lifts a finger to meet halfway
+  roles: [the-overextender, the-minimal-contributor]
+  origin_examples:
+    - kind: artwork
+      ref: michelangelo-adam
+
+- id: the-gatekeeper
+  family: conflict
+  description: an implacable guardian blocks passage until an arcane test or check is answered
+  roles: [the-gatekeeper, the-challenger]
+  origin_examples:
+    - kind: meme
+      ref: you-shall-not-pass-bridge-of-death
+
+- id: crumbs-beside-plenty
+  family: scale
+  description: gleaning meager scraps on the margin while towering abundance sits stacked nearby
+  roles: [the-scavengers, the-scraps, the-hoard]
+  origin_examples:
+    - kind: meme
+      ref: giant-water-pipe-drip-trickle

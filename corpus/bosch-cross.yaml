@@ -1,0 +1,45 @@
+id: bosch-cross
+title: Christ Carrying the Cross
+artist: Hieronymus Bosch
+date: c. 1510-1535
+source:
+  provider: commons
+  asset: "File:Jheronimus Bosch or follower 001.jpg"
+  rights: public-domain
+image: images/bosch-cross.jpg
+image_sha256: null
+what_is_happening: at dead center, a serene eyes-closed Christ wearing a crown of thorns bears a heavy wooden cross-beam while surrounded on all sides by tightly packed, snarling, grotesque faces pressing in to jeer at him
+legible_in_2s: true
+content_flags: [religious-figure, religious-imagery]
+content_intensity: moderate
+comic_registers: [dark, wry, deadpan, hyperbolic]
+targets:
+  - id: christ
+    kind: figure
+    subject_point: [0.40, 0.61]
+    label_box: [0.22, 0.89, 0.28, 0.07]
+  - id: jeering_mob
+    kind: group
+    subject_point: [0.82, 0.84]
+    label_box: [0.68, 0.90, 0.29, 0.07]
+  - id: cross
+    kind: object
+    subject_point: [0.22, 0.20]
+    label_box: [0.02, 0.02, 0.25, 0.07]
+uses:
+  - structure: outnumbered-encirclement
+    bindings:
+      the-encircled: christ
+      the-surrounding-ring: jeering_mob
+  - structure: accusation-vs-indifference
+    bindings:
+      the-accuser: jeering_mob
+      the-indifferent: christ
+  - structure: punished-truth-teller
+    bindings:
+      the-truth-teller: christ
+      the-hostile-room: jeering_mob
+  - structure: grim-necessary-work
+    bindings:
+      the-executor: christ
+      the-task: cross

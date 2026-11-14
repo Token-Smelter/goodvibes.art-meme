@@ -1,0 +1,73 @@
+id: manet-folies
+title: A Bar at the Folies-Bergère
+artist: Édouard Manet
+date: '1882'
+source:
+  provider: commons
+  asset: File:"Un Bar aux Folies-Bergère" by Édouard Manet (1882).jpg
+  rights: public-domain
+image: images/manet-folies.jpg
+what_is_happening: a hollow-eyed barmaid stands braced behind a bottle-lined marble
+  counter staring blankly ahead, while the huge mirror behind her reflects a glittering
+  music-hall crowd and her own back leaning attentively toward a top-hatted gentleman
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- deadpan
+- wry
+- dark
+targets:
+- id: barmaid
+  kind: figure
+  subject_point:
+  - 0.45
+  - 0.72
+  label_box:
+  - 0.32
+  - 0.91
+  - 0.24
+  - 0.07
+- id: reflected-barmaid
+  kind: figure
+  subject_point:
+  - 0.8
+  - 0.36
+  label_box:
+  - 0.67
+  - 0.49
+  - 0.27
+  - 0.07
+- id: patron
+  kind: figure
+  subject_point:
+  - 0.92
+  - 0.05
+  label_box:
+  - 0.57
+  - 0.02
+  - 0.25
+  - 0.065
+- id: crowd
+  kind: group
+  subject_point:
+  - 0.18
+  - 0.28
+  label_box:
+  - 0.02
+  - 0.41
+  - 0.27
+  - 0.07
+uses:
+- structure: misplaced-intensity
+  bindings:
+    the-intense-speaker: patron
+    the-unimpressed-audience: barmaid
+- structure: hidden-pain-smile
+  bindings:
+    the-smiler: reflected-barmaid
+    the-hidden-suffering: barmaid
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: crowd
+    the-bleak-reality: barmaid

@@ -1,0 +1,45 @@
+id: dore-samson
+title: The Death of Samson
+artist: Gustave Doré
+date: "1866"
+source:
+  provider: commons
+  asset: "File:064.The Death of Samson.jpg"
+  rights: public-domain
+image: images/dore-samson.jpg
+image_sha256: null
+what_is_happening: a small lone man braces between two colossal stone columns and pushes them apart, causing the segmented pillars and multi-story temple roof overhead to buckle and crash down onto a panicking crowd tumbling down the steps below
+legible_in_2s: true
+content_flags: [violence, death, religious-imagery]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, absurdist, wry]
+targets:
+  - id: samson
+    kind: figure
+    subject_point: [0.57, 0.51]
+    label_box: [0.45, 0.61, 0.27, 0.06]
+  - id: collapsing_temple
+    kind: object
+    subject_point: [0.55, 0.13]
+    label_box: [0.69, 0.10, 0.28, 0.06]
+  - id: panicking_crowd
+    kind: group
+    subject_point: [0.46, 0.82]
+    label_box: [0.38, 0.91, 0.28, 0.06]
+uses:
+  - structure: domino-cascade
+    bindings:
+      the-tiny-trigger: samson
+      the-catastrophic-end: collapsing_temple
+  - structure: fragile-edifice
+    bindings:
+      the-edifice: collapsing_temple
+      the-load-bearing-detail: samson
+  - structure: overkill-response
+    bindings:
+      the-overkill-actor: samson
+      the-outmatched-target: panicking_crowd
+  - structure: grim-necessary-work
+    bindings:
+      the-executor: samson
+      the-task: collapsing_temple

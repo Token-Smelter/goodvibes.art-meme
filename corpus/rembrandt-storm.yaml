@@ -1,0 +1,41 @@
+id: rembrandt-storm
+title: The Storm on the Sea of Galilee
+artist: Rembrandt
+date: 1633
+source:
+  provider: commons
+  asset: "File:Rembrandt Christ in the Storm on the Lake of Galilee.jpg"
+  rights: public-domain
+image: images/rembrandt-storm.jpg
+image_sha256: null
+what_is_happening: a wooden sailboat is pitched steeply upward by a towering foaming wave beneath black storm clouds; frantic sailors at the bow strain against the mast and torn rigging while panicked men in the stern crowd and plead around a single calm bearded figure with a faint halo
+legible_in_2s: true
+content_flags: [religious-figure]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: rigging_crew
+    kind: group
+    subject_point: [0.30, 0.51]
+    label_box: [0.04, 0.33, 0.28, 0.07]
+  - id: disciples
+    kind: group
+    subject_point: [0.54, 0.72]
+    label_box: [0.66, 0.50, 0.30, 0.07]
+  - id: christ
+    kind: figure
+    subject_point: [0.65, 0.76]
+    label_box: [0.66, 0.89, 0.30, 0.07]
+  - id: wave
+    kind: region
+    subject_point: [0.22, 0.80]
+    label_box: [0.04, 0.89, 0.28, 0.07]
+uses:
+  - structure: veteran-amusement
+    bindings: { the-veteran: christ, the-panicking-novice: disciples }
+  - structure: accusation-vs-indifference
+    bindings: { the-accuser: disciples, the-indifferent: christ }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: christ, the-disaster: wave }
+  - structure: bandaid-on-rupture
+    bindings: { the-tiny-patch: rigging_crew, the-overwhelming-rupture: wave }

@@ -20,9 +20,14 @@ def work(wid, flags, *uses):
 
 FIXTURE = {
     "structures": [
-        {"id": "chase", "description": "one party chases another", "roles": ["hunter", "prey"]},
-        {"id": "feast", "description": "appetite overrides reason", "roles": ["eater", "eaten"]},
-        {"id": "quiet", "description": "silent contemplation", "roles": ["watcher"]},
+        {"id": "chase", "family": "conflict", "description": "one party chases another",
+         "roles": ["hunter", "prey"],
+         "origin_examples": [{"kind": "meme", "ref": "floating-boy-chasing-running-boy"}]},
+        {"id": "feast", "family": "conflict", "description": "appetite overrides reason",
+         "roles": ["eater", "eaten"],
+         "origin_examples": [{"kind": "meme", "ref": "trojan-feast-greed"}]},
+        {"id": "quiet", "family": "avoidance", "description": "silent contemplation",
+         "roles": ["watcher"]},
     ],
     "works": [
         work("both", ["gore"], ("chase", {"hunter": "a", "prey": "b"}),
@@ -97,6 +102,19 @@ class DiscoveryTests(unittest.TestCase):
             run("--structures", "nonsense")
         self.assertIn("unknown structures", str(ctx.exception))
 
+    def test_families_and_family_drill_expose_bridges_without_full_geometry(self):
+        fams = {f["family"]: f for f in run_yaml("--families", "--exclude-flags", "gore")}
+        self.assertEqual(fams["conflict"]["structure_count"], 2)
+        drilled = {r["structure"]: r for r in run_yaml("--family", "conflict", "--exclude-flags", "gore")}
+        self.assertEqual(([w["id"] for w in drilled["chase"]["work_refs"]], drilled["chase"]["meme_bridges"]),
+                         (["gentle"], ["floating-boy-chasing-running-boy"]))
+
+    def test_meme_bridge_lookup_and_max_works_cap(self):
+        res = run_yaml("--meme", "floating boy", "--max-works", "1")
+        top = res["structures"][0]
+        self.assertEqual((top["structure"], len(top["artworks"]), top["total_eligible_works"], top["truncated_works"]),
+                         ("chase", 1, 2, 1))
+
 
 class CommittedCorpusTests(unittest.TestCase):
     index = yaml.safe_load((PROJECT / "skills/art-meme/index.yaml").read_text())
@@ -145,6 +163,15 @@ class CommittedCorpusTests(unittest.TestCase):
     def test_older_multi_use_paintings_keep_both_structures(self):
         self.assertEqual(set(self.uses("homer-gulfstream")), {"denial-amid-disaster", "the-distant-hope"})
         self.assertEqual(set(self.uses("goya-saturn")), {"feral-consumption", "self-destruction"})
+
+    def test_expanded_corpus_covers_all_structures_and_keeps_index_geometry_free(self):
+        self.assertGreaterEqual(len(self.index["works"]), 159)
+        self.assertEqual(len(self.index["structures"]), 100)
+        covered = {u["structure"] for w in self.index["works"] for u in w["uses"]}
+        self.assertEqual(covered, {s["id"] for s in self.index["structures"]})
+        self.assertTrue(all("label_box" not in t for w in self.index["works"] for t in w["targets"]))
+        trojan = yaml.safe_load((PROJECT / "skills/art-meme/corpus/tiepolo-trojanhorse.yaml").read_text())
+        self.assertTrue(all(len(t["label_box"]) == 4 for t in trojan["targets"]))
 
 
 if __name__ == "__main__":

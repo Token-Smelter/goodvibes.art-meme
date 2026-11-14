@@ -1,0 +1,60 @@
+id: courbet-desperate
+title: The Desperate Man
+artist: Gustave Courbet
+date: c. 1843-1845
+source:
+  provider: commons
+  asset: File:Gustave Courbet - Le Désespéré (1843).jpg
+  rights: public-domain
+image: images/courbet-desperate.jpg
+what_is_happening: in a tight close-up against a bare wall, a young bearded man in
+  a loose white shirt and dark blue neckcloth stares straight ahead with bulging,
+  horrified eyes and parted lips while both hands clutch and yank at his own dark
+  hair
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- hyperbolic
+- dark
+- wry
+- absurdist
+targets:
+- id: man
+  kind: figure
+  subject_point:
+  - 0.51
+  - 0.76
+  label_box:
+  - 0.67
+  - 0.89
+  - 0.3
+  - 0.07
+- id: torn-hair
+  kind: object
+  subject_point:
+  - 0.48
+  - 0.15
+  label_box:
+  - 0.69
+  - 0.04
+  - 0.28
+  - 0.07
+- id: clutching-hand
+  kind: object
+  subject_point:
+  - 0.2
+  - 0.34
+  label_box:
+  - 0.03
+  - 0.04
+  - 0.28
+  - 0.07
+uses:
+- structure: the-overwhelm
+  bindings:
+    the-overwhelmed: man
+- structure: self-destruction
+  bindings:
+    the-actor: man
+    the-damaged-self: torn-hair

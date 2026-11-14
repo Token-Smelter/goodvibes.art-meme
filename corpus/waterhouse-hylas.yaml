@@ -1,0 +1,35 @@
+id: waterhouse-hylas
+title: Hylas and the Nymphs
+artist: John William Waterhouse
+date: "1896"
+source:
+  provider: commons
+  asset: "File:Waterhouse Hylas and the Nymphs Manchester Art Gallery 1896.15.jpg"
+  rights: public-domain
+image: images/waterhouse-hylas.jpg
+image_sha256: null
+what_is_happening: a young man in a blue tunic kneels on a mossy bank with a water pitcher, leaning over a dark lily-pad pool as seven bare-breasted water nymphs rise from the water gazing intently up at him, clasping his extended arm and tugging his garment
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [wry, deadpan, dark]
+targets:
+  - id: hylas
+    kind: figure
+    subject_point: [0.24, 0.31]
+    label_box: [0.04, 0.04, 0.26, 0.07]
+  - id: nymphs
+    kind: group
+    subject_point: [0.69, 0.35]
+    label_box: [0.64, 0.06, 0.28, 0.07]
+  - id: pitcher
+    kind: object
+    subject_point: [0.30, 0.46]
+    label_box: [0.02, 0.74, 0.25, 0.07]
+uses:
+  - structure: temptation-triangle
+    bindings: { the-distracted: hylas, the-temptation: nymphs, the-neglected: pitcher }
+  - structure: the-hustle
+    bindings: { the-hustler: nymphs, the-mark: hylas }
+  - structure: cheerful-doom
+    bindings: { the-cheerful-rider: hylas, the-peril: nymphs }

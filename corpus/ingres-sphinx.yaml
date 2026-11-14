@@ -1,0 +1,41 @@
+id: ingres-sphinx
+title: Oedipus and the Sphinx
+artist: Jean-Auguste-Dominique Ingres
+date: "1808"
+source:
+  provider: commons
+  asset: "File:Œdipe explique l'énigme du sphinx - Jean-Auguste Dominique Ingres - Musée du Louvre Peintures RF 218.jpg"
+  rights: public-domain
+image: images/ingres-sphinx.jpg
+image_sha256: null
+what_is_happening: inside a dark rocky pass with human bones at his feet, a nude Oedipus leans on his raised knee and gestures earnestly to explain the riddle to a winged Sphinx perched in shadow, who averts her gaze while a terrified man in the sunlit background throws up his hands and flees
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [wry, deadpan, hyperbolic]
+targets:
+  - id: oedipus
+    kind: figure
+    subject_point: [0.56, 0.32]
+    label_box: [0.58, 0.04, 0.29, 0.07]
+  - id: sphinx
+    kind: figure
+    subject_point: [0.10, 0.24]
+    label_box: [0.04, 0.03, 0.28, 0.07]
+  - id: fleeing-man
+    kind: figure
+    subject_point: [0.79, 0.71]
+    label_box: [0.72, 0.58, 0.25, 0.07]
+  - id: remains
+    kind: object
+    subject_point: [0.23, 0.94]
+    label_box: [0.04, 0.74, 0.27, 0.07]
+uses:
+  - structure: misplaced-intensity
+    bindings: { the-intense-speaker: oedipus, the-unimpressed-audience: sphinx }
+  - structure: truth-rejected
+    bindings: { the-rejector: sphinx, the-unwanted-truth: oedipus }
+  - structure: slow-retreat
+    bindings: { the-recoiler: fleeing-man, the-unwanted-sight: sphinx }
+  - structure: the-gatekeeper
+    bindings: { the-gatekeeper: sphinx, the-challenger: oedipus }

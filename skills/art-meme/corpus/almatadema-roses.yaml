@@ -1,0 +1,81 @@
+id: almatadema-roses
+title: The Roses of Heliogabalus
+artist: Lawrence Alma-Tadema
+date: '1888'
+source:
+  provider: commons
+  asset: File:The Roses of Heliogabalus.jpg
+  rights: public-domain
+image: images/almatadema-roses.jpg
+what_is_happening: on a raised marble dais beneath sunlit columns, the young Roman
+  emperor Heliogabalus reclines in golden silk holding a wine cup alongside garlanded
+  courtiers, watching calmly as an enormous cascade of pink rose petals released from
+  an overhead awning buries the banquet guests thrashing below, while one flower-crowned
+  guest lounges unbothered on green cushions at lower right
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- hyperbolic
+- wry
+- deadpan
+- absurdist
+- dark
+targets:
+- id: emperor
+  kind: figure
+  subject_point:
+  - 0.5
+  - 0.19
+  label_box:
+  - 0.36
+  - 0.02
+  - 0.24
+  - 0.08
+- id: petals
+  kind: object
+  subject_point:
+  - 0.14
+  - 0.43
+  label_box:
+  - 0.02
+  - 0.05
+  - 0.26
+  - 0.08
+- id: guests
+  kind: group
+  subject_point:
+  - 0.49
+  - 0.76
+  label_box:
+  - 0.27
+  - 0.56
+  - 0.27
+  - 0.08
+- id: lounger
+  kind: figure
+  subject_point:
+  - 0.85
+  - 0.77
+  label_box:
+  - 0.71
+  - 0.9
+  - 0.27
+  - 0.08
+uses:
+- structure: overwhelming-abundance
+  bindings:
+    the-source: emperor
+    the-buried-recipients: guests
+- structure: welcomed-subversion
+  bindings:
+    the-recipient: guests
+    the-trojan-gift: petals
+- structure: denial-amid-disaster
+  bindings:
+    the-oblivious: lounger
+    the-disaster: petals
+- structure: pointed-non-comment
+  bindings:
+    the-observer: emperor
+    the-judged-behavior: guests

@@ -1,0 +1,76 @@
+id: pukirev-marriage
+title: The Unequal Marriage
+artist: Vasili Pukirev
+date: '1862'
+source:
+  provider: commons
+  asset: File:Vasily Pukirev - Неравный брак - Google Art Project.jpg
+  rights: public-domain
+image: images/pukirev-marriage.jpg
+what_is_happening: inside a dimly lit church, a stooped priest in gold brocade vestments
+  holds a wedding ring toward the limp outstretched hand of a pale, tearful young
+  bride in white satin, while her stiff, elderly groom in a medal-pinned tailcoat
+  stands beside her holding a lit candle and a dark-haired young man at the far right
+  glares sideways with crossed arms
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- dark
+- wry
+- deadpan
+targets:
+- id: priest
+  kind: figure
+  subject_point:
+  - 0.18
+  - 0.74
+  label_box:
+  - 0.04
+  - 0.87
+  - 0.27
+  - 0.07
+- id: groom
+  kind: figure
+  subject_point:
+  - 0.46
+  - 0.25
+  label_box:
+  - 0.32
+  - 0.07
+  - 0.28
+  - 0.07
+- id: bride
+  kind: figure
+  subject_point:
+  - 0.8
+  - 0.76
+  label_box:
+  - 0.66
+  - 0.87
+  - 0.28
+  - 0.07
+- id: onlooker
+  kind: figure
+  subject_point:
+  - 0.91
+  - 0.22
+  label_box:
+  - 0.69
+  - 0.07
+  - 0.27
+  - 0.07
+uses:
+- structure: lopsided-trade
+  bindings:
+    the-offerer: priest
+    the-recipient: bride
+    the-poisoned-offer: groom
+- structure: pointed-non-comment
+  bindings:
+    the-observer: onlooker
+    the-judged-behavior: groom
+- structure: suppressed-rage
+  bindings:
+    the-composed-exterior: onlooker
+    the-rage-trigger: groom

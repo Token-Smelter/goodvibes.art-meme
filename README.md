@@ -66,17 +66,19 @@ printf '%s\n' '{"artwork":"titian-sisyphus","labels":{"sisyphus":"me","boulder":
 
 The image command returns a local `path` for inspection and source provenance. The renderer also downloads automatically when needed. It keeps the full composition, adds labels without cropping, and appends artist/title/date below the canvas.
 
-## Discover structures first
+## Discover bridged structures first (3-tier progressive disclosure)
 
-A situation usually admits several structural readings. The agent writes 2–4 of them in plain words and runs, from `skills/art-meme/`:
+With 100 structures and 159 artworks, the agent never loads `index.yaml` whole into context. Instead it routes through three compact tiers from `skills/art-meme/`:
 
 ```bash
-uv run scripts/match.py --query "a deadline chasing our half-finished migration"
-uv run scripts/match.py --browse
+uv run scripts/match.py --families                                  # Tier 0: families + meme bridges + work counts
+uv run scripts/match.py --family deception,conflict                 # Tier 0.5: roles + compact work_refs
+uv run scripts/match.py --meme "trojan horse" --max-works 5         # Bridge from canonical meme template -> structure
+uv run scripts/match.py --query "a deadline chasing our migration" --max-works 6
 uv run scripts/match.py --structures the-pursuit --exclude-flags graphic-violence
 ```
 
-`--query` returns candidate structures with description, roles, and eligible artworks grouped under each with their role→target bindings (a painting with several `uses[]` appears under each). Scoring is lexical word-stem overlap, not semantic understanding, and it never returns a nearest structure by force: `status: no-match` means no word overlap; `coverage: uncovered` means the structure exists but no eligible painting does (after `--exclude-flags`, which are also listed as `excluded_by_flags`). The agent then shortlists structure + painting pairs with the role mapping before rendering. `--structures` keeps its original filter behavior.
+`--query` and `--meme` use lexical word-stem overlap, not semantic understanding, and never return a nearest structure by force: `status: no-match` means zero word overlap; `coverage: uncovered` means the structure exists but no eligible painting does (after `--exclude-flags`, listed as `excluded_by_flags`). `index.yaml` omits float label geometry so discovery stays compact; `render.py` loads full coordinates from `corpus/<id>.yaml` only for the chosen painting.
 
 ## Images stay outside the package
 

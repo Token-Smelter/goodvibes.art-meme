@@ -1,0 +1,77 @@
+id: titian-actaeon
+title: Diana and Actaeon
+artist: Titian
+date: 1556-1559
+source:
+  provider: commons
+  asset: File:Titian - Diana and Actaeon - Google Art Project.jpg
+  rights: public-domain
+image: images/titian-actaeon.jpg
+what_is_happening: young hunter Actaeon stumbles past a red curtain into a vaulted
+  bathing grotto on the left and throws both hands up in shock as nude nymphs scramble
+  to cover themselves or peek from behind a stone pillar, crowned Diana glares furiously
+  over her shoulder on the right, and Diana's tiny lapdog barks fiercely across the
+  pool at the intruder
+legible_in_2s: true
+content_flags:
+- nudity
+content_intensity: moderate
+comic_registers:
+- wry
+- hyperbolic
+- dark
+- deadpan
+targets:
+- id: actaeon
+  kind: figure
+  subject_point:
+  - 0.1
+  - 0.43
+  label_box:
+  - 0.02
+  - 0.04
+  - 0.26
+  - 0.07
+- id: nymphs
+  kind: group
+  subject_point:
+  - 0.49
+  - 0.55
+  label_box:
+  - 0.34
+  - 0.04
+  - 0.27
+  - 0.07
+- id: diana
+  kind: figure
+  subject_point:
+  - 0.83
+  - 0.56
+  label_box:
+  - 0.68
+  - 0.14
+  - 0.28
+  - 0.07
+- id: lapdog
+  kind: figure
+  subject_point:
+  - 0.84
+  - 0.84
+  label_box:
+  - 0.66
+  - 0.91
+  - 0.29
+  - 0.07
+uses:
+- structure: slow-retreat
+  bindings:
+    the-recoiler: actaeon
+    the-unwanted-sight: diana
+- structure: the-summoning
+  bindings:
+    the-apparition: actaeon
+    the-startled-witnesses: nymphs
+- structure: hopeless-challenger
+  bindings:
+    the-challenger: lapdog
+    the-colossus: actaeon

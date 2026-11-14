@@ -1,0 +1,33 @@
+id: landseer-dignity
+title: Dignity and Impudence
+artist: Edwin Landseer
+date: "1839"
+source:
+  provider: commons
+  asset: "File:Dignity.and.impudence.jpg"
+  rights: public-domain
+image: images/landseer-dignity.jpg
+image_sha256: null
+what_is_happening: "a large, solemn golden bloodhound rests its heavy paws across a wooden kennel doorway and gazes gravely to the left, while a tiny, scruffy white terrier sits tucked directly beside it with perky ears and its pink tongue sticking out"
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [light, wry, deadpan, absurdist]
+targets:
+  - id: bloodhound
+    kind: figure
+    subject_point: [0.46, 0.21]
+    label_box: [0.21, 0.06, 0.30, 0.07]
+  - id: terrier
+    kind: figure
+    subject_point: [0.77, 0.67]
+    label_box: [0.64, 0.82, 0.30, 0.07]
+uses:
+  - structure: odd-one-out
+    bindings: { the-serious-peers: bloodhound, the-outlier: terrier }
+  - structure: strong-vs-weak
+    bindings: { the-mighty: bloodhound, the-pathetic: terrier }
+  - structure: divergent-outlook
+    bindings: { the-bleak-observer: bloodhound, the-bright-observer: terrier }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: bloodhound, the-bleak-reality: terrier }

@@ -1,0 +1,37 @@
+id: bellows-stag
+title: "Stag at Sharkey's"
+artist: George Bellows
+date: "1909"
+source:
+  provider: commons
+  asset: "File:George Bellows (American, 1882-1925) - Stag at Sharkey's - 1922.1133 - Cleveland Museum of Art.jpg"
+  rights: public-domain
+image: images/bellows-stag.jpg
+image_sha256: null
+what_is_happening: inside a dark prizefight ring, a muscular boxer in black trunks charges forward with a cocked right arm, driving a bloodied opponent in green trunks backward while a white-shirted referee leans in and cigar-smoking spectators jeer from ringside
+legible_in_2s: true
+content_flags: [graphic-violence, substance-use]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: charging-boxer
+    kind: figure
+    subject_point: [0.50, 0.15]
+    label_box: [0.64, 0.05, 0.28, 0.07]
+  - id: reeling-boxer
+    kind: figure
+    subject_point: [0.33, 0.29]
+    label_box: [0.04, 0.23, 0.22, 0.07]
+  - id: referee
+    kind: figure
+    subject_point: [0.65, 0.34]
+    label_box: [0.71, 0.22, 0.25, 0.07]
+  - id: ringside-crowd
+    kind: group
+    subject_point: [0.31, 0.77]
+    label_box: [0.10, 0.88, 0.28, 0.07]
+uses:
+  - structure: correction-by-force
+    bindings: { the-enforcer: charging-boxer, the-stopped-offender: reeling-boxer }
+  - structure: veteran-amusement
+    bindings: { the-veteran: ringside-crowd, the-panicking-novice: reeling-boxer }

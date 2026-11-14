@@ -1,0 +1,35 @@
+id: rubens-philosophers
+title: Democritus and Heraclitus
+artist: Peter Paul Rubens
+date: 1603
+source:
+  provider: commons
+  asset: "File:Demócrito y Heráclito, de Rubens (Museo Nacional de Escultura de Valladolid).JPG"
+  rights: public-domain
+image: images/rubens-philosophers.jpg
+image_sha256: null
+what_is_happening: "two philosophers lean together over the same globe: on the left, bearded Democritus in a red cloak grins and points, while on the right, black-hooded Heraclitus frowns in sorrow with tightly clasped hands"
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light, dark]
+targets:
+  - id: democritus
+    kind: figure
+    subject_point: [0.20, 0.15]
+    label_box: [0.03, 0.02, 0.29, 0.08]
+  - id: heraclitus
+    kind: figure
+    subject_point: [0.68, 0.13]
+    label_box: [0.68, 0.02, 0.29, 0.08]
+  - id: globe
+    kind: object
+    subject_point: [0.52, 0.78]
+    label_box: [0.36, 0.90, 0.28, 0.08]
+uses:
+  - structure: divergent-outlook
+    bindings: { the-bleak-observer: heraclitus, the-bright-observer: democritus }
+  - structure: veteran-amusement
+    bindings: { the-veteran: democritus, the-panicking-novice: heraclitus }
+  - structure: smug-thesis
+    bindings: { the-provocateur: democritus, the-thesis: globe }

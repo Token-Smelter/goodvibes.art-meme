@@ -1,0 +1,41 @@
+id: rousseau-gypsy
+title: The Sleeping Gypsy
+artist: Henri Rousseau
+date: "1897"
+source:
+  provider: commons
+  asset: "File:La Bohémienne endormie.jpg"
+  rights: public-domain
+image: images/rousseau-gypsy.jpg
+image_sha256: null
+what_is_happening: under a full moon in an empty desert at night, a wide-eyed lion stands directly over and sniffs a traveler sleeping peacefully in a striped robe beside a mandolin and water jar
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [deadpan, wry, absurdist, light]
+targets:
+  - id: lion
+    kind: figure
+    subject_point: [0.45, 0.38]
+    label_box: [0.32, 0.11, 0.26, 0.07]
+  - id: sleeper
+    kind: figure
+    subject_point: [0.39, 0.76]
+    label_box: [0.26, 0.905, 0.26, 0.065]
+  - id: mandolin
+    kind: object
+    subject_point: [0.75, 0.82]
+    label_box: [0.62, 0.92, 0.26, 0.07]
+  - id: moon
+    kind: object
+    subject_point: [0.84, 0.13]
+    label_box: [0.71, 0.25, 0.25, 0.07]
+uses:
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: sleeper, the-disaster: lion }
+  - structure: ambush-mid-routine
+    bindings: { the-unsuspecting: sleeper, the-lurking-threat: lion }
+  - structure: unguarded-prize
+    bindings: { the-opportunist: lion, the-unguarded-target: sleeper }
+  - structure: the-haunting
+    bindings: { the-sleeper: sleeper, the-incubus: lion }

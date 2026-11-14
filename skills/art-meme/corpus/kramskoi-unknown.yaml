@@ -1,0 +1,59 @@
+id: kramskoi-unknown
+title: Portrait of an Unknown Woman
+artist: Ivan Kramskoi
+date: '1883'
+source:
+  provider: commons
+  asset: File:Kramskoy Portrait of a Woman.jpg
+  rights: public-domain
+image: images/kramskoi-unknown.jpg
+what_is_happening: a richly dressed young woman in a fur-trimmed velvet coat and plumed
+  hat sits poised in an open leather carriage, looking down through half-lowered eyelids
+  with cool, haughty disdain as a misty winter avenue recedes behind her
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+targets:
+- id: woman
+  kind: figure
+  subject_point:
+  - 0.65
+  - 0.48
+  label_box:
+  - 0.72
+  - 0.3
+  - 0.25
+  - 0.07
+- id: street
+  kind: region
+  subject_point:
+  - 0.24
+  - 0.54
+  label_box:
+  - 0.14
+  - 0.27
+  - 0.26
+  - 0.07
+- id: carriage
+  kind: object
+  subject_point:
+  - 0.84
+  - 0.72
+  label_box:
+  - 0.7
+  - 0.89
+  - 0.27
+  - 0.07
+uses:
+- structure: pointed-non-comment
+  bindings:
+    the-observer: woman
+    the-judged-behavior: street
+- structure: the-exit
+  bindings:
+    the-departer: woman
+    the-abandoned-mess: street
