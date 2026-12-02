@@ -1,0 +1,80 @@
+id: caravaggio-emmaus
+title: Supper at Emmaus
+artist: Caravaggio
+date: 1601
+source:
+  provider: commons
+  asset: File:1602-3 Caravaggio,Supper at Emmaus National Gallery, London.jpg
+  rights: public-domain
+image: images/caravaggio-emmaus.jpg
+what_is_happening: at a supper table laid with bread, roast fowl, and fruit, a beardless
+  man in red raises his hand in calm blessing while two seated companions recoil in
+  sudden astonishment—one gripping his chair, the other flinging both arms wide—and
+  a standing server in a white cap watches blankly
+legible_in_2s: true
+content_flags:
+- religious-figure
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- hyperbolic
+- light
+targets:
+- id: christ
+  kind: figure
+  subject_point:
+  - 0.56
+  - 0.24
+  label_box:
+  - 0.43
+  - 0.05
+  - 0.25
+  - 0.07
+- id: right_disciple
+  kind: figure
+  subject_point:
+  - 0.79
+  - 0.33
+  label_box:
+  - 0.71
+  - 0.13
+  - 0.26
+  - 0.07
+- id: innkeeper
+  kind: figure
+  subject_point:
+  - 0.28
+  - 0.11
+  label_box:
+  - 0.01
+  - 0.04
+  - 0.23
+  - 0.07
+- id: meal
+  kind: object
+  subject_point:
+  - 0.58
+  - 0.72
+  label_box:
+  - 0.45
+  - 0.88
+  - 0.26
+  - 0.07
+uses:
+- structure: revealed-constant
+  bindings:
+    the-realizer: right_disciple
+    the-hidden-constant: christ
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: christ
+    the-anointed: meal
+- structure: accusation-vs-indifference
+  bindings:
+    the-accuser: right_disciple
+    the-indifferent: christ
+- structure: pointed-non-comment
+  bindings:
+    the-observer: innkeeper
+    the-judged-behavior: christ

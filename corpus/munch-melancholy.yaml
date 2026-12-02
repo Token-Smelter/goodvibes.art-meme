@@ -1,0 +1,37 @@
+id: munch-melancholy
+title: Melancholy
+artist: Edvard Munch
+date: "1892"
+source:
+  provider: commons
+  asset: "File:Edvard Munch - Melancholy - NG.M.02813 - National Museum of Art, Architecture and Design.jpg"
+  rights: public-domain
+image: images/munch-melancholy.jpg
+image_sha256: null
+what_is_happening: a dark-haired man in black sits brooding in the rocky foreground with his head propped on his hand while three tiny figures, one in white, gather on a distant yellow pier beside a small orange boat
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, dark, light]
+targets:
+  - id: brooder
+    kind: figure
+    subject_point: [0.82, 0.63]
+    label_box: [0.68, 0.39, 0.27, 0.07]
+  - id: pier-group
+    kind: group
+    subject_point: [0.33, 0.29]
+    label_box: [0.20, 0.05, 0.26, 0.07]
+  - id: boat
+    kind: object
+    subject_point: [0.18, 0.36]
+    label_box: [0.05, 0.52, 0.26, 0.07]
+uses:
+  - structure: secret-in-the-corner
+    bindings: { the-knower: brooder, the-oblivious-group: pier-group }
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: brooder }
+  - structure: suppressed-rage
+    bindings: { the-composed-exterior: brooder, the-rage-trigger: pier-group }
+  - structure: the-long-wait
+    bindings: { the-waiter: brooder, the-awaited-thing: boat }

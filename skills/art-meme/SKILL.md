@@ -15,13 +15,21 @@ Run the commands below from this skill's own directory (`cd` there first) so the
 
 ## Pipeline
 
-1. **Distill** the situation into one sentence: *who wants what, who's winning, who's horrified.* Choose 1–3 candidate structure ids from `index.yaml` `structures` (read the whole file — it's small). Note the desired comic register and any content constraints from context (e.g. exclude `graphic-violence` in professional settings).
-2. **Filter (code, not judgment):**
-   ```bash
-   uv run scripts/match.py --structures <id,id> [--exclude-flags <flag,flag>]
-   ```
-   Empty result → **abstain**: tell the user no artwork fits that structure, offer the nearest structures that do exist. Do not stretch a wrong painting.
-3. **Pick** from the survivors: best structural fit first, then register fit. Intensity mismatch is allowed and often *is* the joke (Saturn for a trivial dependency bump). Repeating a recently used work is worse than a slightly weaker fit. Fetch the chosen original for visual inspection:
+1. **Distill** the situation into one sentence: *who wants what, who's winning, who's horrified.* Write **2–4 plausible structural readings** of it (and note any popular meme template with the same relational geometry, e.g. *Trojan Horse*, *Bell Curve*, *Distracted Boyfriend*). Note the desired comic register and any content constraints from context (e.g. exclude `graphic-violence` in professional settings). **Never read `index.yaml` whole into context** — use the 3-tier selector below.
+2. **Discover via bridged structures (code, lexical — progressive disclosure):**
+   - **Tier 0 (route to structure IDs without loading all artworks):**
+     ```bash
+     uv run scripts/match.py --meme "<canonical meme template>" [--max-works 5] [--exclude-flags <flags>]
+     uv run scripts/match.py --families [--exclude-flags <flags>]              # ~13 families + meme bridges + work counts
+     uv run scripts/match.py --family <family,family> [--exclude-flags <flags>] # roles + compact work_refs in chosen families
+     ```
+   - **Tier 1 (discover by plain-word reading or filter exact structure IDs):**
+     ```bash
+     uv run scripts/match.py --query "<reading in your own words>" [--limit 5] [--max-works 6] [--exclude-flags <flags>]
+     uv run scripts/match.py --structures <id,id> [--max-works 8] [--exclude-flags <flags>]
+     ```
+   `--query` and `--meme` rank by lexical word-stem overlap, not semantic understanding, so a high score is not a fit and a missing one is not a refutation. Statuses: `no-match` (zero overlap — rephrase or inspect `--families`; never force a nearest structure) and `coverage: uncovered` (structure exists, no eligible painting). Present a **short shortlist** (2–4 structure + artwork pairs): why each reading fits, which participant maps to which role, and the painting alternatives under it. Empty result → **abstain**.
+3. **Pick & inspect on demand (Tier 2):** choose the best structural + register fit (intensity mismatch is allowed and often *is* the joke). Only now inspect `corpus/<id>.yaml` if you need unbound targets, and fetch the chosen original for visual inspection:
    ```bash
    uv run scripts/get_image.py <artwork-id>
    ```

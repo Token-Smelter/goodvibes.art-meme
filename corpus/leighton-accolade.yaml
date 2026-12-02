@@ -1,0 +1,39 @@
+id: leighton-accolade
+title: The Accolade
+artist: Edmund Blair Leighton
+date: "1901"
+source:
+  provider: commons
+  asset: "File:Accolade by Edmund Blair Leighton.jpg"
+  rights: public-domain
+image: images/leighton-accolade.jpg
+image_sha256: null
+what_is_happening: a crowned queen in a white medieval gown stands before a red tapestry and touches the flat of a sword to the shoulder of a bowed knight kneeling in chainmail and a red eagle surcoat, while a young squire holding the matching shield and solemn onlookers watch from the right
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [hyperbolic, wry, deadpan, light]
+targets:
+  - id: queen
+    kind: figure
+    subject_point: [0.30, 0.46]
+    label_box: [0.02, 0.42, 0.24, 0.06]
+  - id: knight
+    kind: figure
+    subject_point: [0.56, 0.75]
+    label_box: [0.05, 0.87, 0.29, 0.06]
+  - id: sword
+    kind: object
+    subject_point: [0.69, 0.563]
+    label_box: [0.42, 0.13, 0.29, 0.06]
+  - id: squire
+    kind: figure
+    subject_point: [0.88, 0.52]
+    label_box: [0.75, 0.69, 0.23, 0.06]
+uses:
+  - structure: flourish-on-mundane
+    bindings: { the-bestower: queen, the-anointed: knight }
+  - structure: neglected-priority
+    bindings: { the-doting-party: queen, the-favored: knight, the-neglected: squire }
+  - structure: lopsided-trade
+    bindings: { the-offerer: queen, the-recipient: knight, the-poisoned-offer: sword }

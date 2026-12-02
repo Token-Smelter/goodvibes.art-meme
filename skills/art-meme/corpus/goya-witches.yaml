@@ -1,0 +1,67 @@
+id: goya-witches
+title: Witches' Sabbath
+artist: Francisco Goya
+date: 1797-1798
+source:
+  provider: commons
+  asset: File:Francisco de Goya y Lucientes - Witches Sabbath - Google Art Project.jpg
+  rights: public-domain
+image: images/goya-witches.jpg
+what_is_happening: beneath a crescent moon and circling bats, a giant horned black
+  he-goat crowned with oak leaves sits upright extending a hoof toward a gaunt woman
+  presenting an infant, surrounded by a rapt circle of witches and dead or skeletal
+  babies
+legible_in_2s: true
+content_flags:
+- graphic-violence
+- nudity
+content_intensity: grotesque
+comic_registers:
+- dark
+- wry
+- hyperbolic
+- absurdist
+targets:
+- id: goat
+  kind: figure
+  subject_point:
+  - 0.47
+  - 0.38
+  label_box:
+  - 0.33
+  - 0.13
+  - 0.28
+  - 0.07
+- id: coven
+  kind: group
+  subject_point:
+  - 0.35
+  - 0.78
+  label_box:
+  - 0.14
+  - 0.88
+  - 0.28
+  - 0.07
+- id: supplicant
+  kind: figure
+  subject_point:
+  - 0.85
+  - 0.47
+  label_box:
+  - 0.65
+  - 0.23
+  - 0.29
+  - 0.075
+uses:
+- structure: devil-on-shoulder
+  bindings:
+    the-listener: coven
+    the-tempter: goat
+- structure: plan-collapse
+  bindings:
+    the-leader: goat
+    the-doomed-followers: coven
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: goat
+    the-anointed: supplicant

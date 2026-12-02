@@ -1,0 +1,39 @@
+id: bruegel-blind
+title: "The Blind Leading the Blind"
+artist: Pieter Bruegel the Elder
+date: "1568"
+source:
+  provider: commons
+  asset: "File:Притча о слепых.jpeg"
+  rights: public-domain
+image: images/bruegel-blind.jpg
+image_sha256: null
+what_is_happening: six blind men walk in a linked diagonal file from upper left toward lower right, holding each other's shoulders and staffs; the leader at far right has already fallen backward into a muddy ditch, pulling the second man down headfirst after him while the remaining four still march forward unaware beneath a calm village church
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [dark, wry, deadpan, absurdist]
+targets:
+  - id: fallen_leader
+    kind: figure
+    subject_point: [0.95, 0.80]
+    label_box: [0.69, 0.33, 0.28, 0.08]
+  - id: stumbling_man
+    kind: figure
+    subject_point: [0.67, 0.58]
+    label_box: [0.27, 0.89, 0.27, 0.08]
+  - id: following_chain
+    kind: group
+    subject_point: [0.28, 0.50]
+    label_box: [0.02, 0.76, 0.28, 0.08]
+  - id: church
+    kind: object
+    subject_point: [0.635, 0.23]
+    label_box: [0.36, 0.03, 0.25, 0.08]
+uses:
+  - structure: plan-collapse
+    bindings: { the-leader: fallen_leader, the-doomed-followers: following_chain }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: following_chain, the-disaster: fallen_leader }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: church, the-bleak-reality: fallen_leader }

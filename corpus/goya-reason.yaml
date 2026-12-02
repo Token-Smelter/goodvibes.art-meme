@@ -1,0 +1,37 @@
+id: goya-reason
+title: The Sleep of Reason Produces Monsters
+artist: Francisco Goya
+date: "1799"
+source:
+  provider: commons
+  asset: "File:Francisco José de Goya y Lucientes - The sleep of reason produces monsters (No. 43), from Los Caprichos - Google Art Project.jpg"
+  rights: public-domain
+image: images/goya-reason.jpg
+image_sha256: null
+what_is_happening: a man sleeps slumped with his head buried in his arms on a writing desk while a swarm of wide-eyed owls and dark bats rises around him and a lynx watches from the floor
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [dark, wry, hyperbolic, absurdist]
+targets:
+  - id: sleeper
+    kind: figure
+    subject_point: [0.31, 0.63]
+    label_box: [0.04, 0.76, 0.30, 0.07]
+  - id: monsters
+    kind: group
+    subject_point: [0.56, 0.21]
+    label_box: [0.10, 0.08, 0.30, 0.07]
+  - id: owl
+    kind: figure
+    subject_point: [0.15, 0.485]
+    label_box: [0.04, 0.32, 0.27, 0.07]
+uses:
+  - structure: the-haunting
+    bindings: { the-sleeper: sleeper, the-incubus: monsters }
+  - structure: ambush-mid-routine
+    bindings: { the-unsuspecting: sleeper, the-lurking-threat: monsters }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: sleeper, the-disaster: monsters }
+  - structure: conspiracy-wall
+    bindings: { the-theorist: sleeper, the-phantoms: monsters }

@@ -1,0 +1,41 @@
+id: waterhouse-sirens
+title: Ulysses and the Sirens
+artist: John William Waterhouse
+date: "1891"
+source:
+  provider: commons
+  asset: "File:WATERHOUSE - Ulises y las Sirenas (National Gallery of Victoria, Melbourne, 1891. Óleo sobre lienzo, 100.6 x 202 cm).jpg"
+  rights: public-domain
+image: images/waterhouse-sirens.jpg
+image_sha256: null
+what_is_happening: a bearded man stands bound hand and foot to a ship's mast, straining toward giant bird-bodied women with human heads who swoop around the vessel and perch on its rail singing, while the crew row steadily onward with cloths bound over their ears
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, hyperbolic, dark]
+targets:
+  - id: ulysses
+    kind: figure
+    subject_point: [0.64, 0.45]
+    label_box: [0.37, 0.43, 0.24, 0.09]
+  - id: ropes
+    kind: object
+    subject_point: [0.685, 0.48]
+    label_box: [0.73, 0.49, 0.25, 0.09]
+  - id: sirens
+    kind: group
+    subject_point: [0.42, 0.37]
+    label_box: [0.20, 0.04, 0.26, 0.09]
+  - id: rowers
+    kind: group
+    subject_point: [0.90, 0.76]
+    label_box: [0.70, 0.88, 0.26, 0.09]
+uses:
+  - structure: intervention
+    bindings: { the-restrainer: ropes, the-impulsive-actor: ulysses, the-lure: sirens }
+  - structure: misplaced-intensity
+    bindings: { the-intense-speaker: sirens, the-unimpressed-audience: rowers }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: rowers, the-disaster: sirens }
+  - structure: devil-on-shoulder
+    bindings: { the-listener: ulysses, the-tempter: sirens }

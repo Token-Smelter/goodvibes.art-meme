@@ -1,0 +1,81 @@
+id: camuccini-caesar
+title: The Death of Julius Caesar
+artist: Vincenzo Camuccini
+date: 1804-1805
+source:
+  provider: commons
+  asset: File:Vincenzo Camuccini - La morte di Cesare.jpg
+  rights: public-domain
+image: images/camuccini-caesar.jpg
+what_is_happening: a ring of Roman senators with raised daggers swarms Julius Caesar
+  as he drops to one knee beneath a marble statue, stretching out his hand and locking
+  eyes with Brutus at the front of the attackers while horrified onlookers recoil
+  on the right
+legible_in_2s: true
+content_flags:
+- violence
+- death
+content_intensity: moderate
+comic_registers:
+- dark
+- hyperbolic
+- wry
+- deadpan
+targets:
+- id: caesar
+  kind: figure
+  subject_point:
+  - 0.35
+  - 0.78
+  label_box:
+  - 0.15
+  - 0.91
+  - 0.26
+  - 0.08
+- id: conspirators
+  kind: group
+  subject_point:
+  - 0.4
+  - 0.5
+  label_box:
+  - 0.35
+  - 0.14
+  - 0.27
+  - 0.08
+- id: brutus
+  kind: figure
+  subject_point:
+  - 0.6
+  - 0.74
+  label_box:
+  - 0.49
+  - 0.91
+  - 0.26
+  - 0.08
+- id: recoiling_senators
+  kind: group
+  subject_point:
+  - 0.76
+  - 0.43
+  label_box:
+  - 0.64
+  - 0.03
+  - 0.27
+  - 0.08
+uses:
+- structure: overkill-pile-on
+  bindings:
+    the-pile-on: conspirators
+    the-already-defeated: caesar
+- structure: betrayed-mentor
+  bindings:
+    the-authority: caesar
+    the-wayward-figure: brutus
+- structure: outnumbered-encirclement
+  bindings:
+    the-encircled: caesar
+    the-surrounding-ring: conspirators
+- structure: slow-retreat
+  bindings:
+    the-recoiler: recoiling_senators
+    the-unwanted-sight: conspirators

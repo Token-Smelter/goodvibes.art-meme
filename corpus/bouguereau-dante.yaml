@@ -1,0 +1,41 @@
+id: bouguereau-dante
+title: Dante and Virgil
+artist: William-Adolphe Bouguereau
+date: "1850"
+source:
+  provider: commons
+  asset: "File:William-Adolphe Bouguereau (1825-1905) - Dante And Virgil In Hell (1850).jpg"
+  rights: public-domain
+image: images/bouguereau-dante.jpg
+image_sha256: null
+what_is_happening: in a smoky red Hell, one muscular nude man drives his knee into another nude man's spine, wrenches his arm back, and sinks his teeth into his bare throat while two cloaked poets stand huddled on the left recoiling in horror and a bat-winged demon hovers above with arms crossed and a wide fanged grin
+legible_in_2s: true
+content_flags: [graphic-violence, nudity]
+content_intensity: grotesque
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: attacker
+    kind: figure
+    subject_point: [0.25, 0.78]
+    label_box: [0.03, 0.91, 0.28, 0.065]
+  - id: victim
+    kind: figure
+    subject_point: [0.64, 0.80]
+    label_box: [0.54, 0.92, 0.28, 0.06]
+  - id: poets
+    kind: group
+    subject_point: [0.12, 0.25]
+    label_box: [0.03, 0.02, 0.27, 0.06]
+  - id: demon
+    kind: figure
+    subject_point: [0.64, 0.21]
+    label_box: [0.69, 0.02, 0.28, 0.06]
+uses:
+  - structure: feral-consumption
+    bindings: { the-consumer: attacker, the-consumed: victim }
+  - structure: correction-by-force
+    bindings: { the-enforcer: attacker, the-stopped-offender: victim }
+  - structure: slow-retreat
+    bindings: { the-recoiler: poets, the-unwanted-sight: attacker }
+  - structure: pointed-non-comment
+    bindings: { the-observer: poets, the-judged-behavior: attacker }

@@ -1,0 +1,63 @@
+id: caravaggio-judith
+title: Judith Beheading Holofernes
+artist: Caravaggio
+date: c. 1598-1599
+source:
+  provider: commons
+  asset: File:Caravaggio - Giuditta e Oloferne (ca. 1599).jpg
+  rights: public-domain
+image: images/caravaggio-judith.jpg
+what_is_happening: beneath a dark red curtain, a young woman in a white bodice leans
+  back at full arm's length with a squeamish, furrowed grimace while sawing through
+  the neck of a screaming bearded man on a bed as blood spurts onto the sheets; right
+  behind her, an elderly maid stares intensely forward holding a cloth sack ready
+legible_in_2s: true
+content_flags:
+- graphic-violence
+- gore
+content_intensity: grotesque
+comic_registers:
+- dark
+- deadpan
+- wry
+- hyperbolic
+targets:
+- id: holofernes
+  kind: figure
+  subject_point:
+  - 0.22
+  - 0.41
+  label_box:
+  - 0.04
+  - 0.12
+  - 0.28
+  - 0.07
+- id: judith
+  kind: figure
+  subject_point:
+  - 0.6
+  - 0.4
+  label_box:
+  - 0.44
+  - 0.22
+  - 0.26
+  - 0.07
+- id: maid
+  kind: figure
+  subject_point:
+  - 0.9
+  - 0.23
+  label_box:
+  - 0.72
+  - 0.04
+  - 0.26
+  - 0.07
+uses:
+- structure: grim-necessary-work
+  bindings:
+    the-executor: judith
+    the-task: holofernes
+- structure: correction-by-force
+  bindings:
+    the-enforcer: judith
+    the-stopped-offender: holofernes

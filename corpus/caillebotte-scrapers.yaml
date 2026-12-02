@@ -1,0 +1,39 @@
+id: caillebotte-scrapers
+title: "The Floor Scrapers"
+artist: "Gustave Caillebotte"
+date: "1875"
+source:
+  provider: commons
+  asset: "File:Gustave Caillebotte - The Floor Planers - Google Art Project.jpg"
+  rights: public-domain
+image: images/caillebotte-scrapers.jpg
+image_sha256: null
+what_is_happening: seen from a steep overhead angle inside an empty paneled room with a sunlit wrought-iron balcony window in back, three shirtless workmen kneel on a wide parquet floor, leaning forward on taut arms to scrape dark varnish strip by strip with hand blades amid curled wood shavings, while an opened wine bottle and glass sit at the right margin
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [deadpan, wry, dark, hyperbolic]
+targets:
+  - id: balcony
+    kind: region
+    subject_point: [0.35, 0.07]
+    label_box: [0.44, 0.03, 0.25, 0.07]
+  - id: scrapers
+    kind: group
+    subject_point: [0.50, 0.35]
+    label_box: [0.46, 0.14, 0.24, 0.07]
+  - id: floor
+    kind: region
+    subject_point: [0.26, 0.63]
+    label_box: [0.05, 0.83, 0.25, 0.07]
+  - id: wine
+    kind: object
+    subject_point: [0.935, 0.68]
+    label_box: [0.74, 0.80, 0.24, 0.07]
+uses:
+  - structure: grim-necessary-work
+    bindings: { the-executor: scrapers, the-task: floor }
+  - structure: the-eternal-task
+    bindings: { the-laborer: scrapers, the-burden: floor }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: balcony, the-bleak-reality: scrapers }

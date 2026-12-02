@@ -1,0 +1,35 @@
+id: redon-cyclops
+title: The Cyclops
+artist: Odilon Redon
+date: "c. 1914"
+source:
+  provider: commons
+  asset: "File:Odilon Redon - The Cyclops, c. 1914.jpg"
+  rights: public-domain
+image: images/redon-cyclops.jpg
+image_sha256: null
+what_is_happening: an enormous one-eyed giant peers shyly over a dark purple mountain ridge down at a small nude woman sleeping unaware in a colorful flower-strewn meadow below
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [absurdist, wry, dark, deadpan]
+targets:
+  - id: cyclops
+    kind: figure
+    subject_point: [0.34, 0.15]
+    label_box: [0.20, 0.03, 0.28, 0.065]
+  - id: sleeper
+    kind: figure
+    subject_point: [0.62, 0.68]
+    label_box: [0.48, 0.89, 0.29, 0.065]
+  - id: ridge
+    kind: region
+    subject_point: [0.18, 0.46]
+    label_box: [0.04, 0.62, 0.28, 0.065]
+uses:
+  - structure: unguarded-prize
+    bindings: { the-opportunist: cyclops, the-unguarded-target: sleeper }
+  - structure: ambush-mid-routine
+    bindings: { the-unsuspecting: sleeper, the-lurking-threat: cyclops }
+  - structure: status-artifact-agony
+    bindings: { the-fixated: cyclops, the-coveted-object: sleeper }

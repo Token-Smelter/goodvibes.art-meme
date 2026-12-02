@@ -1,0 +1,41 @@
+id: waterhouse-shalott
+title: The Lady of Shalott
+artist: John William Waterhouse
+date: 1888
+source:
+  provider: commons
+  asset: "File:John William Waterhouse The Lady of Shalott.jpg"
+  rights: public-domain
+image: images/waterhouse-shalott.jpg
+image_sha256: null
+what_is_happening: a young woman in a white gown with long auburn hair sits with an anguished, transfixed expression in a dark boat among river reeds, releasing an iron mooring chain from her hand while an ornate embroidered tapestry drags over the gunwale into the water and three candles burn down at the prow
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, hyperbolic, dark, absurdist, light]
+targets:
+  - id: lady
+    kind: figure
+    subject_point: [0.41, 0.27]
+    label_box: [0.28, 0.06, 0.28, 0.07]
+  - id: shore
+    kind: region
+    subject_point: [0.14, 0.44]
+    label_box: [0.03, 0.18, 0.24, 0.07]
+  - id: tapestry
+    kind: object
+    subject_point: [0.46, 0.72]
+    label_box: [0.35, 0.89, 0.28, 0.07]
+  - id: candles
+    kind: object
+    subject_point: [0.72, 0.48]
+    label_box: [0.60, 0.13, 0.28, 0.07]
+uses:
+  - structure: the-exit
+    bindings: { the-departer: lady, the-abandoned-mess: shore }
+  - structure: absurd-refusal
+    bindings: { the-refuser: lady, the-refused-demand: shore }
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: lady }
+  - structure: self-destruction
+    bindings: { the-actor: lady, the-damaged-self: tapestry }

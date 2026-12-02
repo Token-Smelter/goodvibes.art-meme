@@ -1,0 +1,43 @@
+id: caravaggio-cardsharps
+title: The Cardsharps
+artist: Caravaggio
+date: c. 1594
+source:
+  provider: commons
+  asset: "File:Caravaggio - The Cardsharps (1596-97) Kimbell Art Museum.jpg"
+  rights: public-domain
+image: images/caravaggio-cardsharps.jpg
+image_sha256: null
+what_is_happening: an innocent youth studies his hand of cards while an older accomplice peeks over his shoulder and signals two fingers to a younger cardsharp pulling hidden cards from behind his belt
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light]
+targets:
+  - id: mark
+    kind: figure
+    subject_point: [0.23, 0.15]
+    label_box: [0.02, 0.03, 0.25, 0.07]
+  - id: signaler
+    kind: figure
+    subject_point: [0.44, 0.10]
+    label_box: [0.48, 0.03, 0.25, 0.07]
+  - id: cardsharp
+    kind: figure
+    subject_point: [0.74, 0.44]
+    label_box: [0.75, 0.30, 0.23, 0.07]
+  - id: hidden-cards
+    kind: object
+    subject_point: [0.85, 0.76]
+    label_box: [0.71, 0.90, 0.27, 0.07]
+uses:
+  - structure: the-hustle
+    bindings: { the-hustler: cardsharp, the-mark: mark }
+  - structure: ambush-mid-routine
+    bindings: { the-unsuspecting: mark, the-lurking-threat: signaler }
+  - structure: cosmetic-facade
+    bindings: { the-polished-front: cardsharp, the-hidden-mess: hidden-cards }
+  - structure: unguarded-prize
+    bindings: { the-opportunist: signaler, the-unguarded-target: mark }
+  - structure: decoy-distraction
+    bindings: { the-decoy: cardsharp, the-mark: mark, the-covert-operator: signaler }

@@ -1,0 +1,41 @@
+id: steen-luxury
+title: Beware of Luxury
+artist: Jan Steen
+date: c. 1663
+source:
+  provider: commons
+  asset: "File:Jan Steen 004.jpg"
+  rights: public-domain
+image: images/steen-luxury.jpg
+image_sha256: null
+what_is_happening: a tipsy hostess smiles out at the viewer with a wine jug and a lounging man kicks his leg across her lap ignoring a finger-wagging woman in black, while behind them the mother sleeps at the table as a dog eats the dinner, children smoke a pipe and raid the cupboard, and litter covers the floor
+legible_in_2s: true
+content_flags: [substance-use]
+content_intensity: mild
+comic_registers: [wry, hyperbolic, absurdist, light]
+targets:
+  - id: hostess
+    kind: figure
+    subject_point: [0.43, 0.68]
+    label_box: [0.30, 0.91, 0.26, 0.07]
+  - id: lounging-man
+    kind: figure
+    subject_point: [0.65, 0.60]
+    label_box: [0.59, 0.91, 0.27, 0.07]
+  - id: scold
+    kind: figure
+    subject_point: [0.74, 0.28]
+    label_box: [0.63, 0.02, 0.26, 0.07]
+  - id: table-chaos
+    kind: region
+    subject_point: [0.12, 0.47]
+    label_box: [0.02, 0.02, 0.26, 0.07]
+uses:
+  - structure: unheeded-warning
+    bindings: { the-prophet: scold, the-deaf-audience: lounging-man }
+  - structure: accusation-vs-indifference
+    bindings: { the-accuser: scold, the-indifferent: lounging-man }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: hostess, the-disaster: table-chaos }
+  - structure: proud-arsonist
+    bindings: { the-smiling-cause: hostess, the-aftermath: table-chaos }

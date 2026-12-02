@@ -1,0 +1,37 @@
+id: fleury-galileo
+title: Galileo before the Holy Office
+artist: Joseph-Nicolas Robert-Fleury
+date: "1847"
+source:
+  provider: commons
+  asset: "File:Galileo before the Holy Office - Joseph-Nicolas Robert-Fleury, 1847.png"
+  rights: public-domain
+image: images/fleury-galileo.png
+image_sha256: null
+what_is_happening: white-bearded Galileo stands before an ecclesiastical tribunal with one hand pressed to his chest and the other planted firmly on an open astronomical treatise on a lectern, while red-robed cardinals and black-clad inquisitors lean in and confront him in stern outrage
+legible_in_2s: true
+content_flags: [religious-imagery]
+content_intensity: mild
+comic_registers: [wry, deadpan, hyperbolic, dark]
+targets:
+  - id: galileo
+    kind: figure
+    subject_point: [0.38, 0.72]
+    label_box: [0.25, 0.91, 0.24, 0.07]
+  - id: proofs
+    kind: object
+    subject_point: [0.50, 0.63]
+    label_box: [0.54, 0.91, 0.24, 0.07]
+  - id: inquisitors
+    kind: group
+    subject_point: [0.63, 0.74]
+    label_box: [0.76, 0.76, 0.22, 0.07]
+uses:
+  - structure: punished-truth-teller
+    bindings: { the-truth-teller: galileo, the-hostile-room: inquisitors }
+  - structure: doubling-down
+    bindings: { the-defiant-holdout: galileo, the-witnesses: inquisitors }
+  - structure: lone-individual-vs-organized-force
+    bindings: { the-individual: galileo, the-force: inquisitors }
+  - structure: truth-rejected
+    bindings: { the-rejector: inquisitors, the-unwanted-truth: proofs }

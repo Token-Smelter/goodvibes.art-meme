@@ -1,0 +1,80 @@
+id: caravaggio-matthew
+title: The Calling of Saint Matthew
+artist: Caravaggio
+date: 1599-1600
+source:
+  provider: commons
+  asset: File:Caravaggio — The Calling of Saint Matthew.jpg
+  rights: cc0
+image: images/caravaggio-matthew.jpg
+what_is_happening: under a diagonal shaft of light in a dark room, two barefoot robed
+  men enter on the right and point across at a table of well-dressed tax collectors;
+  a bearded man points to his own chest in startled disbelief while two plumed youths
+  turn to stare and two figures on the far left stay hunched over counting coins
+legible_in_2s: true
+content_flags:
+- religious-figure
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+- dark
+targets:
+- id: christ
+  kind: figure
+  subject_point:
+  - 0.87
+  - 0.33
+  label_box:
+  - 0.74
+  - 0.17
+  - 0.24
+  - 0.07
+- id: matthew
+  kind: figure
+  subject_point:
+  - 0.31
+  - 0.4
+  label_box:
+  - 0.2
+  - 0.13
+  - 0.25
+  - 0.07
+- id: coin_counters
+  kind: group
+  subject_point:
+  - 0.15
+  - 0.53
+  label_box:
+  - 0.02
+  - 0.26
+  - 0.26
+  - 0.07
+- id: onlookers
+  kind: group
+  subject_point:
+  - 0.54
+  - 0.56
+  label_box:
+  - 0.37
+  - 0.26
+  - 0.26
+  - 0.07
+uses:
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: christ
+    the-anointed: matthew
+- structure: the-summoning
+  bindings:
+    the-apparition: christ
+    the-startled-witnesses: onlookers
+- structure: unheeded-warning
+  bindings:
+    the-prophet: christ
+    the-deaf-audience: coin_counters
+- structure: surprised-by-own-consequence
+  bindings:
+    the-shocked-actor: matthew
+    the-own-consequence: christ

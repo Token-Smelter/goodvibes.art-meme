@@ -1,0 +1,67 @@
+id: rembrandt-prodigal
+title: The Return of the Prodigal Son
+artist: Rembrandt
+date: c. 1668
+source:
+  provider: commons
+  asset: File:Rembrandt Harmensz van Rijn - Return of the Prodigal Son - Google Art
+    Project.jpg
+  rights: public-domain
+image: images/rembrandt-prodigal.jpg
+what_is_happening: an elderly bearded man in a red cloak bends tenderly to lay both
+  hands on the shoulders of a ragged, barefoot young man kneeling against his chest,
+  while a tall bearded man in a rich red robe stands stiffly on the right with hands
+  clasped over a staff, watching silently
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+- dark
+targets:
+- id: father
+  kind: figure
+  subject_point:
+  - 0.21
+  - 0.39
+  label_box:
+  - 0.04
+  - 0.16
+  - 0.28
+  - 0.07
+- id: son
+  kind: figure
+  subject_point:
+  - 0.27
+  - 0.72
+  label_box:
+  - 0.45
+  - 0.87
+  - 0.28
+  - 0.07
+- id: elder_brother
+  kind: figure
+  subject_point:
+  - 0.83
+  - 0.16
+  label_box:
+  - 0.64
+  - 0.04
+  - 0.3
+  - 0.07
+uses:
+- structure: neglected-priority
+  bindings:
+    the-doting-party: father
+    the-favored: son
+    the-neglected: elder_brother
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: father
+    the-anointed: son
+- structure: pointed-non-comment
+  bindings:
+    the-observer: elder_brother
+    the-judged-behavior: son

@@ -1,0 +1,37 @@
+id: friedrich-ice
+title: The Sea of Ice
+artist: Caspar David Friedrich
+date: 1823-1824
+source:
+  provider: commons
+  asset: "File:Caspar David Friedrich - Das Eismeer - Hamburger Kunsthalle - 02.jpg"
+  rights: public-domain
+image: images/friedrich-ice.jpg
+image_sha256: null
+what_is_happening: massive jagged slabs of sea ice thrust diagonally skyward into a towering central pyramid, crushing and half-burying the tilted wooden hull and broken masts of a sailing ship on the right beneath a cold clear sky and distant horizon icebergs
+legible_in_2s: true
+content_flags: []
+content_intensity: moderate
+comic_registers: [dark, deadpan, wry, hyperbolic]
+targets:
+  - id: ice_pile
+    kind: object
+    subject_point: [0.50, 0.29]
+    label_box: [0.38, 0.03, 0.27, 0.07]
+  - id: shipwreck
+    kind: object
+    subject_point: [0.82, 0.46]
+    label_box: [0.68, 0.16, 0.28, 0.07]
+  - id: distant_iceberg
+    kind: object
+    subject_point: [0.11, 0.28]
+    label_box: [0.04, 0.05, 0.27, 0.07]
+uses:
+  - structure: overkill-response
+    bindings: { the-overkill-actor: ice_pile, the-outmatched-target: shipwreck }
+  - structure: strong-vs-weak
+    bindings: { the-mighty: ice_pile, the-pathetic: shipwreck }
+  - structure: overwhelming-abundance
+    bindings: { the-source: ice_pile, the-buried-recipients: shipwreck }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: distant_iceberg, the-bleak-reality: shipwreck }

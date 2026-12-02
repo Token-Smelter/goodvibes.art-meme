@@ -1,0 +1,46 @@
+id: giorgione-philosophers
+title: The Three Philosophers
+artist: Giorgione
+date: c. 1509
+source:
+  provider: commons
+  asset: "File:Giorgione - Three Philosophers - Google Art Project.jpg"
+  rights: public-domain
+image: images/giorgione-philosophers.jpg
+image_sha256: null
+what_is_happening: three thinkers of three ages gather on a rock ledge beside a dark cavern mouth—a seated youth holding a square and compasses gazes intently into the cave, a turbaned middle-aged scholar stands lost in downward thought, and a hooded white-bearded elder holds an astronomical chart while casting a sideways look toward him
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light]
+targets:
+  - id: seated_youth
+    kind: figure
+    subject_point: [0.53, 0.72]
+    label_box: [0.30, 0.87, 0.27, 0.07]
+  - id: middle_scholar
+    kind: figure
+    subject_point: [0.71, 0.26]
+    label_box: [0.42, 0.06, 0.26, 0.07]
+  - id: bearded_sage
+    kind: figure
+    subject_point: [0.89, 0.30]
+    label_box: [0.71, 0.09, 0.26, 0.07]
+  - id: dark_cavern
+    kind: region
+    subject_point: [0.28, 0.48]
+    label_box: [0.05, 0.22, 0.27, 0.07]
+uses:
+  - structure: midwit-horseshoe
+    bindings:
+      the-simpleton: seated_youth
+      the-overthinker: middle_scholar
+      the-sage: bearded_sage
+  - structure: misread-preoccupation
+    bindings:
+      the-suspicious-partner: bearded_sage
+      the-distant-partner: middle_scholar
+  - structure: the-long-wait
+    bindings:
+      the-waiter: seated_youth
+      the-awaited-thing: dark_cavern

@@ -1,0 +1,75 @@
+id: bocklin-isle
+title: Isle of the Dead
+artist: Arnold Böcklin
+date: '1883'
+source:
+  provider: commons
+  asset: File:Arnold Böcklin - Die Toteninsel I (Basel, Kunstmuseum).jpg
+  rights: public-domain
+image: images/bocklin-isle.jpg
+what_is_happening: across mirror-still dark water beneath a brooding sky, a tiny rowboat
+  carrying a seated oarsman, a white-draped coffin, and an upright figure shrouded
+  in stark white glides silently toward a towering rocky island of carved tomb portals
+  and black cypress trees
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- dark
+- deadpan
+- wry
+- hyperbolic
+targets:
+- id: island
+  kind: region
+  subject_point:
+  - 0.61
+  - 0.28
+  label_box:
+  - 0.68
+  - 0.06
+  - 0.28
+  - 0.07
+- id: oarsman
+  kind: figure
+  subject_point:
+  - 0.4
+  - 0.83
+  label_box:
+  - 0.04
+  - 0.85
+  - 0.26
+  - 0.07
+- id: white-figure
+  kind: figure
+  subject_point:
+  - 0.417
+  - 0.815
+  label_box:
+  - 0.35
+  - 0.9
+  - 0.28
+  - 0.07
+- id: coffin
+  kind: object
+  subject_point:
+  - 0.45
+  - 0.84
+  label_box:
+  - 0.67
+  - 0.85
+  - 0.27
+  - 0.07
+uses:
+- structure: the-survey
+  bindings:
+    the-surveyor: white-figure
+    the-expanse: island
+- structure: cheerful-doom
+  bindings:
+    the-cheerful-rider: white-figure
+    the-peril: island
+- structure: grim-necessary-work
+  bindings:
+    the-executor: oarsman
+    the-task: coffin

@@ -1,0 +1,78 @@
+id: david-sabines
+title: The Intervention of the Sabine Women
+artist: Jacques-Louis David
+date: '1799'
+source:
+  provider: commons
+  asset: File:The Intervention of the Sabine Women - David (Louvre INV 3691).jpg
+  rights: public-domain
+image: images/david-sabines.jpg
+what_is_happening: amid a forest of raised spears beneath fortress walls, a woman
+  in white flings both arms wide directly between a sword-bearing warrior on the left
+  and a golden-shielded warrior cocking a spear on the right, while naked toddlers
+  sprawl on the ground at her feet
+legible_in_2s: true
+content_flags:
+- nudity
+- violence
+content_intensity: moderate
+comic_registers:
+- hyperbolic
+- wry
+- deadpan
+targets:
+- id: tatius
+  kind: figure
+  subject_point:
+  - 0.21
+  - 0.5
+  label_box:
+  - 0.03
+  - 0.22
+  - 0.25
+  - 0.07
+- id: hersilia
+  kind: figure
+  subject_point:
+  - 0.41
+  - 0.54
+  label_box:
+  - 0.31
+  - 0.28
+  - 0.26
+  - 0.07
+- id: romulus
+  kind: figure
+  subject_point:
+  - 0.69
+  - 0.46
+  label_box:
+  - 0.64
+  - 0.22
+  - 0.26
+  - 0.07
+- id: children
+  kind: group
+  subject_point:
+  - 0.38
+  - 0.9
+  label_box:
+  - 0.04
+  - 0.91
+  - 0.27
+  - 0.07
+uses:
+- structure: unseen-shielding
+  bindings:
+    the-protector: hersilia
+    the-threat: romulus
+    the-sheltered: children
+- structure: intervention
+  bindings:
+    the-restrainer: hersilia
+    the-impulsive-actor: romulus
+    the-lure: tatius
+- structure: lone-individual-vs-organized-force
+  bindings:
+    the-individual: hersilia
+    the-force: romulus

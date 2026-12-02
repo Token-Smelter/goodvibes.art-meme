@@ -1,0 +1,80 @@
+id: fedotov-cavalier
+title: The Fresh Cavalier
+artist: Pavel Fedotov
+date: '1846'
+source:
+  provider: commons
+  asset: File:Pavel Fedotov - The fresh cavalier - Google Art Project.jpg
+  rights: public-domain
+image: images/fedotov-cavalier.jpg
+what_is_happening: in a cluttered room littered with broken crockery and empty wine
+  bottles, a barefoot clerk with paper hair-curlers drapes his torn bathrobe like
+  a Roman toga and points proudly at a tiny new medal on his chest, while a smirking
+  maid holds out his worn-out, gaping-soled boots
+legible_in_2s: true
+content_flags:
+- substance-use
+content_intensity: mild
+comic_registers:
+- wry
+- absurdist
+- hyperbolic
+- deadpan
+targets:
+- id: maid
+  kind: figure
+  subject_point:
+  - 0.28
+  - 0.26
+  label_box:
+  - 0.12
+  - 0.11
+  - 0.27
+  - 0.07
+- id: cavalier
+  kind: figure
+  subject_point:
+  - 0.65
+  - 0.23
+  label_box:
+  - 0.58
+  - 0.05
+  - 0.29
+  - 0.07
+- id: medal
+  kind: object
+  subject_point:
+  - 0.66
+  - 0.39
+  label_box:
+  - 0.72
+  - 0.28
+  - 0.26
+  - 0.07
+- id: room-mess
+  kind: region
+  subject_point:
+  - 0.68
+  - 0.91
+  label_box:
+  - 0.33
+  - 0.9
+  - 0.28
+  - 0.07
+uses:
+- structure: cosmetic-facade
+  bindings:
+    the-polished-front: cavalier
+    the-hidden-mess: room-mess
+- structure: clown-self-delusion
+  bindings:
+    the-self-deluder: cavalier
+    the-foolish-premise: medal
+- structure: ironic-triumph
+  bindings:
+    the-celebrant: cavalier
+    the-dubious-prize: medal
+- structure: mockery-echo
+  bindings:
+    the-mocker: maid
+    the-mocked-target: cavalier

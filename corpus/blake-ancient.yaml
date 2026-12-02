@@ -1,0 +1,37 @@
+id: blake-ancient
+title: The Ancient of Days
+artist: William Blake
+date: "1794"
+source:
+  provider: commons
+  asset: "File:Europe a Prophecy copy K plate 01.jpg"
+  rights: public-domain
+image: images/blake-ancient.jpg
+image_sha256: null
+what_is_happening: crouching inside a blazing golden sun-disc ringed by heavy storm clouds with his white hair and beard whipped sideways by wind, a muscular bearded figure thrusts one arm straight down into the black abyss below to spread a giant pair of compasses across the darkness
+legible_in_2s: true
+content_flags: [religious-figure]
+content_intensity: mild
+comic_registers: [hyperbolic, deadpan, wry, absurdist]
+targets:
+  - id: ancient
+    kind: figure
+    subject_point: [0.58, 0.35]
+    label_box: [0.35, 0.05, 0.30, 0.07]
+  - id: compasses
+    kind: object
+    subject_point: [0.38, 0.77]
+    label_box: [0.06, 0.70, 0.28, 0.07]
+  - id: void
+    kind: region
+    subject_point: [0.50, 0.82]
+    label_box: [0.36, 0.88, 0.29, 0.07]
+uses:
+  - structure: overkill-response
+    bindings: { the-overkill-actor: ancient, the-outmatched-target: void }
+  - structure: flourish-on-mundane
+    bindings: { the-bestower: ancient, the-anointed: void }
+  - structure: grim-necessary-work
+    bindings: { the-executor: ancient, the-task: void }
+  - structure: the-survey
+    bindings: { the-surveyor: ancient, the-expanse: void }

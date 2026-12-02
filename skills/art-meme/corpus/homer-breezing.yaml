@@ -1,0 +1,74 @@
+id: homer-breezing
+title: Breezing Up (A Fair Wind)
+artist: Winslow Homer
+date: 1873-1876
+source:
+  provider: commons
+  asset: File:Winslow Homer - Breezing Up (A Fair Wind) - Google Art Project.jpg
+  rights: public-domain
+image: images/homer-breezing.jpg
+what_is_happening: an older bearded man and three boys sail briskly to the left in
+  a small wooden catboat heeled sharply into choppy green waves under full sail, with
+  one boy steering at the tiller and a two-masted schooner on the distant horizon
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- light
+- wry
+- hyperbolic
+- deadpan
+targets:
+- id: boat-crew
+  kind: group
+  subject_point:
+  - 0.48
+  - 0.56
+  label_box:
+  - 0.39
+  - 0.19
+  - 0.27
+  - 0.08
+- id: billowing-sail
+  kind: object
+  subject_point:
+  - 0.07
+  - 0.11
+  label_box:
+  - 0.14
+  - 0.07
+  - 0.25
+  - 0.08
+- id: choppy-sea
+  kind: region
+  subject_point:
+  - 0.78
+  - 0.77
+  label_box:
+  - 0.64
+  - 0.86
+  - 0.28
+  - 0.08
+- id: distant-schooner
+  kind: object
+  subject_point:
+  - 0.89
+  - 0.59
+  label_box:
+  - 0.69
+  - 0.33
+  - 0.28
+  - 0.08
+uses:
+- structure: collective-mischief
+  bindings:
+    the-crew: boat-crew
+    the-shared-stunt: billowing-sail
+- structure: cheerful-doom
+  bindings:
+    the-cheerful-rider: boat-crew
+    the-peril: choppy-sea
+- structure: hubris-before-fall
+  bindings:
+    the-ascendant: boat-crew
+    the-ignored-limit: choppy-sea

@@ -1,0 +1,35 @@
+id: bouguereau-satyr
+title: Nymphs and Satyr
+artist: William-Adolphe Bouguereau
+date: "1873"
+source:
+  provider: commons
+  asset: "File:William-Adolphe Bouguereau (1825-1905) - Nymphs and Satyr (1873) HQ.jpg"
+  rights: public-domain
+image: images/bouguereau-satyr.jpg
+image_sha256: null
+what_is_happening: four smiling nude women surround a bearded goat-legged satyr in a wooded glade and tug his arms and head toward a shallow pond while he leans hard backward and digs his hooves into the bank to resist
+legible_in_2s: true
+content_flags: [nudity, sexual-themes]
+content_intensity: moderate
+comic_registers: [light, wry, hyperbolic, absurdist]
+targets:
+  - id: satyr
+    kind: figure
+    subject_point: [0.33, 0.56]
+    label_box: [0.10, 0.85, 0.28, 0.06]
+  - id: nymphs
+    kind: group
+    subject_point: [0.55, 0.35]
+    label_box: [0.39, 0.06, 0.30, 0.06]
+  - id: pond
+    kind: region
+    subject_point: [0.83, 0.78]
+    label_box: [0.68, 0.88, 0.29, 0.06]
+uses:
+  - structure: absurd-refusal
+    bindings: { the-refuser: satyr, the-refused-demand: pond }
+  - structure: collective-mischief
+    bindings: { the-crew: nymphs, the-shared-stunt: satyr }
+  - structure: lone-individual-vs-organized-force
+    bindings: { the-individual: satyr, the-force: nymphs }

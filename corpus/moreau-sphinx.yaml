@@ -1,0 +1,37 @@
+id: moreau-sphinx
+title: "Oedipus and the Sphinx"
+artist: "Gustave Moreau"
+date: "1864"
+source:
+  provider: commons
+  asset: "File:Oedipus and the Sphinx MET DP-14201-023.jpg"
+  rights: cc0
+image: images/moreau-sphinx.jpg
+image_sha256: null
+what_is_happening: "On a narrow rocky precipice above the mangled limbs and bones of fallen victims, a winged lion-bodied Sphinx clings with paws to the chest and hip of a poised spear-bearer, locking eyes with him at close range."
+legible_in_2s: true
+content_flags: [nudity, gore]
+content_intensity: moderate
+comic_registers: [dark, deadpan, hyperbolic, wry]
+targets:
+  - id: oedipus
+    kind: figure
+    subject_point: [0.68, 0.21]
+    label_box: [0.56, 0.04, 0.35, 0.06]
+  - id: sphinx
+    kind: figure
+    subject_point: [0.25, 0.26]
+    label_box: [0.05, 0.04, 0.34, 0.06]
+  - id: remains
+    kind: group
+    subject_point: [0.44, 0.93]
+    label_box: [0.20, 0.75, 0.30, 0.05]
+uses:
+  - structure: misplaced-intensity
+    bindings: { the-intense-speaker: sphinx, the-unimpressed-audience: oedipus }
+  - structure: accusation-vs-indifference
+    bindings: { the-accuser: sphinx, the-indifferent: oedipus }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: oedipus, the-bleak-reality: remains }
+  - structure: the-gatekeeper
+    bindings: { the-gatekeeper: sphinx, the-challenger: oedipus }

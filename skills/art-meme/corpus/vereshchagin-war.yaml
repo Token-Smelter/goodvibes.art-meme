@@ -1,0 +1,73 @@
+id: vereshchagin-war
+title: The Apotheosis of War
+artist: Vasily Vereshchagin
+date: '1871'
+source:
+  provider: commons
+  asset: File:1871 Vereshchagin Apotheose des Krieges anagoria.JPG
+  rights: public-domain
+image: images/vereshchagin-war.jpg
+what_is_happening: a massive pyramid of bleached, battle-scarred human skulls rises
+  on a barren sunlit plain beside bare dead trees and distant ruined city walls, while
+  black crows perch on the skulls and circle in the clear sky above and one lone crow
+  stands on a single skull at left facing the pile
+legible_in_2s: true
+content_flags:
+- graphic-violence
+- violence-aftermath
+content_intensity: grotesque
+comic_registers:
+- dark
+- deadpan
+- hyperbolic
+- wry
+targets:
+- id: skull-pyramid
+  kind: object
+  subject_point:
+  - 0.73
+  - 0.67
+  label_box:
+  - 0.64
+  - 0.87
+  - 0.29
+  - 0.08
+- id: crows
+  kind: group
+  subject_point:
+  - 0.57
+  - 0.2
+  label_box:
+  - 0.24
+  - 0.05
+  - 0.28
+  - 0.08
+- id: lone-crow
+  kind: figure
+  subject_point:
+  - 0.06
+  - 0.61
+  label_box:
+  - 0.03
+  - 0.82
+  - 0.26
+  - 0.08
+- id: ruined-city
+  kind: region
+  subject_point:
+  - 0.91
+  - 0.43
+  label_box:
+  - 0.68
+  - 0.2
+  - 0.28
+  - 0.08
+uses:
+- structure: the-survey
+  bindings:
+    the-surveyor: lone-crow
+    the-expanse: skull-pyramid
+- structure: unguarded-prize
+  bindings:
+    the-opportunist: crows
+    the-unguarded-target: skull-pyramid

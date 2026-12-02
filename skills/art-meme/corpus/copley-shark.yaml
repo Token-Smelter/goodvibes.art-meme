@@ -1,0 +1,78 @@
+id: copley-shark
+title: Watson and the Shark
+artist: John Singleton Copley
+date: '1778'
+source:
+  provider: commons
+  asset: File:Watsonandtheshark-original.jpg
+  rights: public-domain
+image: images/copley-shark.jpg
+what_is_happening: sailors crowded in a harbor rowboat lean far over the gunwale extending
+  saving hands to haul a naked swimmer out of the waves as a huge open-jawed shark
+  lunges at him from the right and a boatman on the bow drives a long pike down toward
+  the shark
+legible_in_2s: true
+content_flags:
+- nudity
+- violence
+content_intensity: moderate
+comic_registers:
+- hyperbolic
+- dark
+- wry
+- absurdist
+targets:
+- id: rescuers
+  kind: group
+  subject_point:
+  - 0.43
+  - 0.52
+  label_box:
+  - 0.02
+  - 0.41
+  - 0.25
+  - 0.07
+- id: harpooner
+  kind: figure
+  subject_point:
+  - 0.68
+  - 0.26
+  label_box:
+  - 0.75
+  - 0.24
+  - 0.23
+  - 0.07
+- id: swimmer
+  kind: figure
+  subject_point:
+  - 0.33
+  - 0.81
+  label_box:
+  - 0.02
+  - 0.63
+  - 0.25
+  - 0.07
+- id: shark
+  kind: figure
+  subject_point:
+  - 0.76
+  - 0.77
+  label_box:
+  - 0.73
+  - 0.57
+  - 0.25
+  - 0.07
+uses:
+- structure: lifeline-to-the-fallen
+  bindings:
+    the-savior: rescuers
+    the-fallen: swimmer
+- structure: unseen-shielding
+  bindings:
+    the-protector: harpooner
+    the-threat: shark
+    the-sheltered: swimmer
+- structure: correction-by-force
+  bindings:
+    the-enforcer: harpooner
+    the-stopped-offender: shark

@@ -1,0 +1,31 @@
+id: gerome-truth
+title: Truth Coming Out of Her Well
+artist: Jean-Léon Gérôme
+date: "1896"
+source:
+  provider: commons
+  asset: "File:Jean Léon Gerome 1896 La Vérité sortant du puits.JPG"
+  rights: public-domain
+image: images/gerome-truth.jpg
+image_sha256: null
+what_is_happening: a pale nude woman climbs furiously out of a dark stone courtyard well with one leg swung over the rim, mouth wide open in a shout and a knotted whip gripped in her right hand
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: truth
+    kind: figure
+    subject_point: [0.47, 0.50]
+    label_box: [0.65, 0.22, 0.29, 0.07]
+  - id: whip
+    kind: object
+    subject_point: [0.30, 0.78]
+    label_box: [0.02, 0.75, 0.23, 0.07]
+  - id: well
+    kind: object
+    subject_point: [0.78, 0.74]
+    label_box: [0.66, 0.90, 0.30, 0.07]
+uses:
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: truth }

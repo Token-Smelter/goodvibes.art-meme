@@ -1,0 +1,41 @@
+id: hogarth-tete
+title: "Marriage A-la-Mode: 2, The Tête à Tête"
+artist: "William Hogarth"
+date: "c. 1743"
+source:
+  provider: commons
+  asset: "File:Marriage A-la-Mode 2, The Tête à Tête - William Hogarth.jpg"
+  rights: public-domain
+image: images/hogarth-tete.jpg
+image_sha256: null
+what_is_happening: "In a grand drawing room strewn with an overturned chair, instrument cases, and scattered cards, a slumped nobleman stares blankly with a dog sniffing at his pocket while his wife stretches contentedly beside a tea table and an exasperated steward departs carrying a ledger and unpaid bills with one hand raised to heaven."
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, deadpan, light, dark]
+targets:
+  - id: steward
+    kind: figure
+    subject_point: [0.08, 0.37]
+    label_box: [0.02, 0.05, 0.23, 0.07]
+  - id: wife
+    kind: figure
+    subject_point: [0.55, 0.39]
+    label_box: [0.43, 0.23, 0.24, 0.07]
+  - id: husband
+    kind: figure
+    subject_point: [0.63, 0.78]
+    label_box: [0.51, 0.88, 0.24, 0.07]
+  - id: wreckage
+    kind: region
+    subject_point: [0.29, 0.78]
+    label_box: [0.19, 0.60, 0.24, 0.07]
+uses:
+  - structure: the-exit
+    bindings: { the-departer: steward, the-abandoned-mess: wreckage }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: wife, the-disaster: wreckage }
+  - structure: proud-arsonist
+    bindings: { the-smiling-cause: wife, the-aftermath: wreckage }
+  - structure: unheeded-warning
+    bindings: { the-prophet: steward, the-deaf-audience: husband }

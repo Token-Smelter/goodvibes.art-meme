@@ -1,0 +1,69 @@
+id: homer-foxhunt
+title: The Fox Hunt
+artist: Winslow Homer
+date: '1893'
+source:
+  provider: commons
+  asset: File:Fox Hunt 1893 Winslow Homer.jpg
+  rights: public-domain
+image: images/homer-foxhunt.jpg
+what_is_happening: a lone red fox struggles belly-deep through heavy coastal snowdrifts
+  while looking up at a flock of large black crows swooping down directly toward it
+  from a dark winter sky
+legible_in_2s: true
+content_flags:
+- animal-distress
+content_intensity: moderate
+comic_registers:
+- dark
+- wry
+- deadpan
+- hyperbolic
+targets:
+- id: fox
+  kind: figure
+  subject_point:
+  - 0.39
+  - 0.67
+  label_box:
+  - 0.18
+  - 0.82
+  - 0.28
+  - 0.08
+- id: crows
+  kind: group
+  subject_point:
+  - 0.5
+  - 0.14
+  label_box:
+  - 0.06
+  - 0.1
+  - 0.28
+  - 0.08
+- id: snowdrift
+  kind: region
+  subject_point:
+  - 0.55
+  - 0.53
+  label_box:
+  - 0.66
+  - 0.49
+  - 0.28
+  - 0.08
+uses:
+- structure: lone-individual-vs-organized-force
+  bindings:
+    the-individual: fox
+    the-force: crows
+- structure: the-looming
+  bindings:
+    the-looming-thing: crows
+    the-fleeing: fox
+- structure: the-pursuit
+  bindings:
+    the-pursuer: crows
+    the-pursued: fox
+- structure: the-reckoning
+  bindings:
+    the-condemned: fox
+    the-squad: crows

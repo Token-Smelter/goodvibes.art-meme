@@ -1,0 +1,37 @@
+id: wyeth-hands
+title: "One More Step, Mr. Hands"
+artist: "N. C. Wyeth"
+date: "1911"
+source:
+  provider: commons
+  asset: "File:One More Step, Mr. Hands.jpg"
+  rights: public-domain
+image: images/wyeth-hands.jpg
+image_sha256: null
+what_is_happening: "Braced high in a ship's mast rigging against bright sail and sky, a young man in a dark coat aims two pistols straight down at a ragged, blood-stained sailor climbing the rope shrouds below with a drawn dagger."
+legible_in_2s: true
+content_flags: [graphic-violence, wound-imagery]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, deadpan, wry]
+targets:
+  - id: gunman
+    kind: figure
+    subject_point: [0.61, 0.19]
+    label_box: [0.68, 0.14, 0.27, 0.07]
+  - id: pistols
+    kind: object
+    subject_point: [0.48, 0.36]
+    label_box: [0.04, 0.22, 0.27, 0.07]
+  - id: climber
+    kind: figure
+    subject_point: [0.54, 0.83]
+    label_box: [0.69, 0.62, 0.28, 0.07]
+  - id: dagger
+    kind: object
+    subject_point: [0.17, 0.92]
+    label_box: [0.04, 0.74, 0.26, 0.07]
+uses:
+  - structure: positional-advantage
+    bindings: { the-high-ground: gunman, the-climbing-challenger: climber }
+  - structure: correction-by-force
+    bindings: { the-enforcer: gunman, the-stopped-offender: climber }

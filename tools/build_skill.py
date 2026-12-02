@@ -12,7 +12,6 @@ the repository installs directly as an Agent Plugin — never hand-edit it.
 import json
 import shutil
 import sys
-from datetime import UTC, datetime
 from pathlib import Path
 
 import yaml
@@ -20,7 +19,7 @@ from get_image import ImageError, validate_source
 
 REPO = Path(__file__).resolve().parent.parent
 SKILL_NAME = "art-meme"
-STRUCTURE_WARN = 25
+STRUCTURE_WARN = 110
 
 
 def fail(errors):
@@ -87,10 +86,17 @@ def main():
     for w in works:
         (tmp / "corpus" / f"{w['id']}.yaml").write_text(
             yaml.safe_dump(w, sort_keys=False, allow_unicode=True))
+    # Strip per-target float geometry from index.yaml so discovery stays compact;
+    # render.py reads full subject_point/label_box from corpus/<id>.yaml on demand.
+    index_works = [
+        {**w, "targets": [{"id": t["id"], "kind": t["kind"]} for t in w["targets"]]}
+        for w in works
+    ]
+    # No build timestamp: it would change the committed package every day and
+    # turn a drift check into a date check. Git records when this was built.
     (tmp / "index.yaml").write_text(yaml.safe_dump({
-        "generated": datetime.now(UTC).date().isoformat(),
         "structures": list(structures.values()),
-        "works": works,
+        "works": index_works,
     }, sort_keys=False, allow_unicode=True))
     shutil.copy2(REPO / "LICENSE", tmp / "LICENSE")
     shutil.copy2(REPO / "tools/get_image.py", tmp / "scripts/get_image.py")

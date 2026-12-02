@@ -1,0 +1,74 @@
+id: latour-fortuneteller
+title: The Fortune Teller
+artist: Georges de La Tour
+date: c. 1630
+source:
+  provider: commons
+  asset: File:Georges de La Tour 016.jpg
+  rights: public-domain
+image: images/latour-fortuneteller.jpg
+what_is_happening: while an old fortune teller holds a smug young gentleman's gaze
+  over a coin in his palm, three female accomplices pick his pocket and snip the gold
+  medal off his chain
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+targets:
+- id: mark
+  kind: figure
+  subject_point:
+  - 0.35
+  - 0.13
+  label_box:
+  - 0.13
+  - 0.01
+  - 0.26
+  - 0.07
+- id: chain-cutter
+  kind: figure
+  subject_point:
+  - 0.6
+  - 0.14
+  label_box:
+  - 0.43
+  - 0.02
+  - 0.26
+  - 0.07
+- id: fortuneteller
+  kind: figure
+  subject_point:
+  - 0.81
+  - 0.17
+  label_box:
+  - 0.72
+  - 0.02
+  - 0.26
+  - 0.07
+- id: gold-medal
+  kind: object
+  subject_point:
+  - 0.608
+  - 0.83
+  label_box:
+  - 0.46
+  - 0.91
+  - 0.27
+  - 0.07
+uses:
+- structure: the-hustle
+  bindings:
+    the-hustler: fortuneteller
+    the-mark: mark
+- structure: unguarded-prize
+  bindings:
+    the-opportunist: chain-cutter
+    the-unguarded-target: gold-medal
+- structure: decoy-distraction
+  bindings:
+    the-decoy: fortuneteller
+    the-mark: mark
+    the-covert-operator: chain-cutter

@@ -1,0 +1,82 @@
+id: bosch-conjurer
+title: The Conjurer
+artist: Hieronymus Bosch (follower)
+date: c. 1502
+source:
+  provider: commons
+  asset: File:Hieronymus Bosch 051.jpg
+  rights: public-domain
+image: images/bosch-conjurer.jpg
+what_is_happening: a conjurer in a tall black hat and orange robe holds up a small
+  ball behind a cup-and-ball table while a spellbound spectator in pink leans far
+  over the table with a tiny frog emerging from his mouth; right behind the spectator,
+  a spectacled accomplice gazes piously skyward while stealthily stealing the spectator's
+  belt purse
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- dark
+- deadpan
+- absurdist
+- light
+targets:
+- id: conjurer
+  kind: figure
+  subject_point:
+  - 0.83
+  - 0.25
+  label_box:
+  - 0.67
+  - 0.04
+  - 0.28
+  - 0.07
+- id: mark
+  kind: figure
+  subject_point:
+  - 0.23
+  - 0.74
+  label_box:
+  - 0.35
+  - 0.9
+  - 0.28
+  - 0.07
+- id: pickpocket
+  kind: figure
+  subject_point:
+  - 0.1
+  - 0.23
+  label_box:
+  - 0.16
+  - 0.04
+  - 0.28
+  - 0.07
+- id: purse
+  kind: object
+  subject_point:
+  - 0.12
+  - 0.54
+  label_box:
+  - 0.02
+  - 0.9
+  - 0.26
+  - 0.07
+uses:
+- structure: the-hustle
+  bindings:
+    the-hustler: conjurer
+    the-mark: mark
+- structure: ambush-mid-routine
+  bindings:
+    the-unsuspecting: mark
+    the-lurking-threat: pickpocket
+- structure: unguarded-prize
+  bindings:
+    the-opportunist: pickpocket
+    the-unguarded-target: purse
+- structure: decoy-distraction
+  bindings:
+    the-decoy: conjurer
+    the-mark: mark
+    the-covert-operator: pickpocket

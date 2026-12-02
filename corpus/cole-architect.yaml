@@ -1,0 +1,37 @@
+id: cole-architect
+title: The Architect's Dream
+artist: Thomas Cole
+date: 1840
+source:
+  provider: commons
+  asset: "File:Thomas Cole - Architect’s Dream - Google Art Project.jpg"
+  rights: public-domain
+image: images/cole-architect.jpg
+image_sha256: null
+what_is_happening: a tiny architect reclines on a giant column capital surrounded by oversized blueprints and folios, gazing across an extravagant panorama combining Classical temples, aqueducts, Egyptian halls, a pyramid, and a Gothic cathedral
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, hyperbolic, light, deadpan]
+targets:
+  - id: monuments
+    kind: region
+    subject_point: [0.68, 0.34]
+    label_box: [0.50, 0.08, 0.26, 0.08]
+  - id: architect
+    kind: figure
+    subject_point: [0.718, 0.715]
+    label_box: [0.76, 0.64, 0.22, 0.08]
+  - id: blueprints
+    kind: object
+    subject_point: [0.71, 0.78]
+    label_box: [0.74, 0.88, 0.24, 0.08]
+uses:
+  - structure: the-grand-project
+    bindings: { the-project: monuments, the-management: architect }
+  - structure: escalating-desperation
+    bindings: { the-actor: architect, the-original-problem: blueprints, the-current-workaround: monuments }
+  - structure: the-survey
+    bindings: { the-surveyor: architect, the-expanse: monuments }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: monuments, the-bleak-reality: blueprints }

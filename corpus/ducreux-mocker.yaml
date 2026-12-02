@@ -1,0 +1,33 @@
+id: ducreux-mocker
+title: "Portrait de l'artiste sous les traits d'un moqueur"
+artist: Joseph Ducreux
+date: "c. 1793"
+source:
+  provider: commons
+  asset: "File:Joseph Ducreux - Self-portrait of the artist as a mocker.jpg"
+  rights: public-domain
+image: images/ducreux-mocker.jpg
+image_sha256: null
+what_is_happening: an older man in a wide-brimmed black hat, powdered wig, ruffled cravat, and brown coat turns toward the viewer with a wide, sly, mocking grin, leaning one hand on a wooden cane while pointing his other index finger straight out at the viewer
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, hyperbolic, absurdist, light, deadpan]
+targets:
+  - id: mocker
+    kind: figure
+    subject_point: [0.35, 0.22]
+    label_box: [0.04, 0.04, 0.30, 0.07]
+  - id: pointing_hand
+    kind: object
+    subject_point: [0.38, 0.51]
+    label_box: [0.02, 0.38, 0.28, 0.07]
+  - id: cane
+    kind: object
+    subject_point: [0.25, 0.85]
+    label_box: [0.01, 0.89, 0.22, 0.07]
+uses:
+  - structure: mockery-echo
+    bindings: { the-mocker: mocker, the-mocked-target: pointing_hand }
+  - structure: smug-thesis
+    bindings: { the-provocateur: mocker, the-thesis: pointing_hand }

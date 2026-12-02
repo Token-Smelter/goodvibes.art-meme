@@ -1,0 +1,33 @@
+id: cabanel-angel
+title: The Fallen Angel
+artist: Alexandre Cabanel
+date: "1847"
+source:
+  provider: commons
+  asset: "File:Alexandre Cabanel - Fallen Angel.jpg"
+  rights: public-domain
+image: images/cabanel-angel.jpg
+image_sha256: null
+what_is_happening: a muscular nude winged youth sits reclined on a dark rock ledge with his raised forearm hiding the lower half of his face, glaring sideways with reddened eyes and a single falling tear while serene angels soar across the pale sky behind him
+legible_in_2s: true
+content_flags: [nudity, religious-figure]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, wry, deadpan]
+targets:
+  - id: fallen-angel
+    kind: figure
+    subject_point: [0.22, 0.54]
+    label_box: [0.05, 0.88, 0.28, 0.08]
+  - id: heavenly-host
+    kind: group
+    subject_point: [0.84, 0.22]
+    label_box: [0.68, 0.39, 0.29, 0.08]
+uses:
+  - structure: suppressed-rage
+    bindings: { the-composed-exterior: fallen-angel, the-rage-trigger: heavenly-host }
+  - structure: secret-in-the-corner
+    bindings: { the-knower: fallen-angel, the-oblivious-group: heavenly-host }
+  - structure: doubling-down
+    bindings: { the-defiant-holdout: fallen-angel, the-witnesses: heavenly-host }
+  - structure: reality-vs-dream
+    bindings: { the-glorious-claim: heavenly-host, the-bleak-reality: fallen-angel }

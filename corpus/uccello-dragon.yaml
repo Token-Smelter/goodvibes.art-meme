@@ -1,0 +1,37 @@
+id: uccello-dragon
+title: Saint George and the Dragon
+artist: Paolo Uccello
+date: c. 1470
+source:
+  provider: commons
+  asset: "File:Paolo Uccello - Saint George and the Dragon (National Gallery).jpg"
+  rights: public-domain
+image: images/uccello-dragon.jpg
+image_sha256: null
+what_is_happening: outside a dark rocky cave, an armored knight on a rearing white horse beneath a swirling storm cloud drives a long lance straight into the head of a bleeding green dragon, while on the left a crowned princess in a pink gown stands serenely upright holding the dragon by a dainty leash
+legible_in_2s: true
+content_flags: [graphic-violence, wound-imagery]
+content_intensity: moderate
+comic_registers: [deadpan, wry, absurdist, hyperbolic, dark]
+targets:
+  - id: princess
+    kind: figure
+    subject_point: [0.13, 0.72]
+    label_box: [0.02, 0.92, 0.25, 0.065]
+  - id: dragon
+    kind: figure
+    subject_point: [0.36, 0.56]
+    label_box: [0.24, 0.10, 0.27, 0.07]
+  - id: knight
+    kind: figure
+    subject_point: [0.83, 0.43]
+    label_box: [0.68, 0.04, 0.28, 0.07]
+uses:
+  - structure: overkill-response
+    bindings: { the-overkill-actor: knight, the-outmatched-target: dragon }
+  - structure: correction-by-force
+    bindings: { the-enforcer: knight, the-stopped-offender: dragon }
+  - structure: grim-necessary-work
+    bindings: { the-executor: knight, the-task: dragon }
+  - structure: denial-amid-disaster
+    bindings: { the-oblivious: princess, the-disaster: dragon }

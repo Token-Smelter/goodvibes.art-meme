@@ -1,0 +1,35 @@
+id: carracci-hercules
+title: The Choice of Hercules
+artist: Annibale Carracci
+date: c. 1596
+source:
+  provider: commons
+  asset: "File:Annibale Carracci - The Choice of Heracles - WGA4416.jpg"
+  rights: public-domain
+image: images/carracci-hercules.jpg
+image_sha256: null
+what_is_happening: seated nude on a rock leaning on his club beneath a palm tree, young Hercules deliberates between stern robed Virtue on the left pointing up a steep rocky crag and golden-haired Pleasure on the right in sheer swirling drapery gesturing toward flowers, theatrical masks, and musical instruments
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: mild
+comic_registers: [wry, deadpan, light, hyperbolic, absurdist]
+targets:
+  - id: hercules
+    kind: figure
+    subject_point: [0.46, 0.48]
+    label_box: [0.36, 0.91, 0.28, 0.07]
+  - id: virtue
+    kind: figure
+    subject_point: [0.28, 0.38]
+    label_box: [0.01, 0.33, 0.22, 0.07]
+  - id: pleasure
+    kind: figure
+    subject_point: [0.84, 0.30]
+    label_box: [0.69, 0.03, 0.28, 0.07]
+uses:
+  - structure: tiered-preference
+    bindings: { the-chooser: hercules, the-rejected: virtue, the-preferred: pleasure }
+  - structure: impossible-choice
+    bindings: { the-chooser: hercules, option-a: virtue, option-b: pleasure }
+  - structure: temptation-triangle
+    bindings: { the-distracted: hercules, the-temptation: pleasure, the-neglected: virtue }

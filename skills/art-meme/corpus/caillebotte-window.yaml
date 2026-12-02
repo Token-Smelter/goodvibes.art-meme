@@ -1,0 +1,64 @@
+id: caillebotte-window
+title: Young Man at His Window
+artist: Gustave Caillebotte
+date: '1876'
+source:
+  provider: commons
+  asset: File:Gustave Caillebotte - Jeune homme à sa fenêtre (B 32).jpg
+  rights: public-domain
+image: images/caillebotte-window.jpg
+what_is_happening: seen from behind inside a shaded apartment, a man in a dark suit
+  stands wide-stanced with hands in his pockets behind a tall open balcony window
+  and stone balustrade, gazing down at pedestrians and carriages moving across a bright
+  sunlit Paris boulevard
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- deadpan
+- light
+targets:
+- id: watcher
+  kind: figure
+  subject_point:
+  - 0.64
+  - 0.44
+  label_box:
+  - 0.69
+  - 0.5
+  - 0.28
+  - 0.07
+- id: outsiders
+  kind: group
+  subject_point:
+  - 0.31
+  - 0.36
+  label_box:
+  - 0.09
+  - 0.45
+  - 0.29
+  - 0.07
+- id: boulevard
+  kind: region
+  subject_point:
+  - 0.27
+  - 0.26
+  label_box:
+  - 0.15
+  - 0.02
+  - 0.25
+  - 0.065
+uses:
+- structure: excluded-onlooker
+  bindings:
+    the-excluded-watcher: watcher
+    the-carefree-outsiders: outsiders
+- structure: the-survey
+  bindings:
+    the-surveyor: watcher
+    the-expanse: boulevard
+- structure: pointed-non-comment
+  bindings:
+    the-observer: watcher
+    the-judged-behavior: outsiders

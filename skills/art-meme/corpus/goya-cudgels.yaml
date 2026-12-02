@@ -1,0 +1,61 @@
+id: goya-cudgels
+title: Fight with Cudgels
+artist: Francisco Goya
+date: c. 1820-1823
+source:
+  provider: commons
+  asset: File:Duelo a garrotazos de Goya fotografíado por J. Laurent.jpg
+  rights: public-domain
+image: images/goya-cudgels.jpg
+what_is_happening: two men buried to the knees in dark ground swing heavy wooden cudgels
+  at each other in a bleak landscape; the left fighter raises his club overhead while
+  the right fighter shields his face with one arm and draws his own club back
+legible_in_2s: true
+content_flags:
+- graphic-violence
+content_intensity: moderate
+comic_registers:
+- dark
+- wry
+- deadpan
+- hyperbolic
+targets:
+- id: left-fighter
+  kind: figure
+  subject_point:
+  - 0.24
+  - 0.56
+  label_box:
+  - 0.07
+  - 0.74
+  - 0.26
+  - 0.08
+- id: right-fighter
+  kind: figure
+  subject_point:
+  - 0.45
+  - 0.45
+  label_box:
+  - 0.41
+  - 0.14
+  - 0.27
+  - 0.08
+- id: cudgel
+  kind: object
+  subject_point:
+  - 0.17
+  - 0.27
+  label_box:
+  - 0.07
+  - 0.12
+  - 0.26
+  - 0.08
+uses:
+- structure: duplicate-standoff
+  bindings:
+    culprit-a: left-fighter
+    culprit-b: right-fighter
+- structure: correction-by-force
+  bindings:
+    the-enforcer: left-fighter
+    the-stopped-offender: right-fighter

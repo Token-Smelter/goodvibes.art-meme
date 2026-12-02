@@ -1,0 +1,31 @@
+id: blake-nebuchadnezzar
+title: Nebuchadnezzar
+artist: William Blake
+date: c. 1795-1805
+source:
+  provider: commons
+  asset: "File:William Blake - Nebuchadnezzar (Tate Britain).jpg"
+  rights: public-domain
+image: images/blake-nebuchadnezzar.jpg
+image_sha256: null
+what_is_happening: a naked, muscular, wild-eyed bearded man with shaggy animal hair along his limbs and long curved talons on his hands and feet crawls on all fours across stony ground inside a dark rocky hollow, staring outward in horrified anguish
+legible_in_2s: true
+content_flags: [nudity]
+content_intensity: moderate
+comic_registers: [dark, hyperbolic, absurdist, wry]
+targets:
+  - id: nebuchadnezzar
+    kind: figure
+    subject_point: [0.56, 0.36]
+    label_box: [0.04, 0.05, 0.28, 0.08]
+  - id: claws
+    kind: object
+    subject_point: [0.10, 0.82]
+    label_box: [0.22, 0.89, 0.28, 0.08]
+  - id: cavern
+    kind: region
+    subject_point: [0.62, 0.16]
+    label_box: [0.68, 0.05, 0.28, 0.08]
+uses:
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: nebuchadnezzar }

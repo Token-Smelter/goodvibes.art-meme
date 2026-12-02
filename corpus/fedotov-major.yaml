@@ -1,0 +1,35 @@
+id: fedotov-major
+title: "Major's Marriage Proposal"
+artist: Pavel Fedotov
+date: "1848"
+source:
+  provider: commons
+  asset: "File:Pavel Fedotov - Сватовство майора - Google Art Project.jpg"
+  rights: public-domain
+image: images/fedotov-major.jpg
+image_sha256: null
+what_is_happening: in a chandelier-lit merchant drawing room, a uniformed army major waits in the bright right-hand doorway twirling his mustache while a matchmaker in red gestures toward him; at center, the startled bride-to-be in a white ballgown lunges left to flee with hands raised, only for her mother in bronze silk to grab a fistful of her skirt and yank her back
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [light, wry, hyperbolic, deadpan]
+targets:
+  - id: daughter
+    kind: figure
+    subject_point: [0.32, 0.43]
+    label_box: [0.16, 0.11, 0.26, 0.07]
+  - id: mother
+    kind: figure
+    subject_point: [0.57, 0.79]
+    label_box: [0.43, 0.90, 0.26, 0.07]
+  - id: major
+    kind: figure
+    subject_point: [0.93, 0.41]
+    label_box: [0.71, 0.11, 0.26, 0.07]
+uses:
+  - structure: correction-by-force
+    bindings: { the-enforcer: mother, the-stopped-offender: daughter }
+  - structure: slow-retreat
+    bindings: { the-recoiler: daughter, the-unwanted-sight: major }
+  - structure: absurd-refusal
+    bindings: { the-refuser: daughter, the-refused-demand: major }

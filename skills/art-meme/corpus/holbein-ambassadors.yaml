@@ -1,0 +1,81 @@
+id: holbein-ambassadors
+title: The Ambassadors
+artist: Hans Holbein the Younger
+date: '1533'
+source:
+  provider: commons
+  asset: File:Hans Holbein the Younger - The Ambassadors - Google Art Project.jpg
+  rights: public-domain
+image: images/holbein-ambassadors.jpg
+what_is_happening: two wealthy, composed men—a nobleman in pink satin and white fur
+  at left and a dark-robed cleric-scholar at right—stand facing straight ahead beside
+  a two-tiered table crowded with globes, astronomical instruments, books, and a lute,
+  while an enormous diagonally stretched anamorphic human skull slashes across the
+  inlaid marble floor right between their feet
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- deadpan
+- wry
+- absurdist
+- dark
+targets:
+- id: nobleman
+  kind: figure
+  subject_point:
+  - 0.23
+  - 0.11
+  label_box:
+  - 0.03
+  - 0.02
+  - 0.27
+  - 0.065
+- id: table
+  kind: object
+  subject_point:
+  - 0.54
+  - 0.27
+  label_box:
+  - 0.36
+  - 0.02
+  - 0.28
+  - 0.065
+- id: scholar
+  kind: figure
+  subject_point:
+  - 0.85
+  - 0.12
+  label_box:
+  - 0.69
+  - 0.02
+  - 0.28
+  - 0.065
+- id: skull
+  kind: object
+  subject_point:
+  - 0.6
+  - 0.82
+  label_box:
+  - 0.56
+  - 0.91
+  - 0.26
+  - 0.065
+uses:
+- structure: hubris-before-fall
+  bindings:
+    the-ascendant: nobleman
+    the-ignored-limit: skull
+- structure: denial-amid-disaster
+  bindings:
+    the-oblivious: scholar
+    the-disaster: skull
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: table
+    the-bleak-reality: skull
+- structure: unlikely-convergence
+  bindings:
+    party-a: nobleman
+    party-b: scholar
+    the-shared-cause: table

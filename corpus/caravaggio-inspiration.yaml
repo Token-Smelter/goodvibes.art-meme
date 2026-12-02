@@ -1,0 +1,35 @@
+id: caravaggio-inspiration
+title: The Inspiration of Saint Matthew
+artist: Caravaggio
+date: "1602"
+source:
+  provider: commons
+  asset: "File:Caravaggio - La inspiración de San Mateo (San Luigi dei Francesi, Roma).jpg"
+  rights: public-domain
+image: images/caravaggio-inspiration.jpg
+image_sha256: null
+what_is_happening: out of a pitch-black void overhead, a hovering angel wrapped in swirling white cloth leans down and ticks off points on his fingers while startled, barefoot Saint Matthew kneels precariously on a tipping wooden stool below, looking up with pen poised over an open book
+legible_in_2s: true
+content_flags: [religious-figure]
+content_intensity: mild
+comic_registers: [wry, deadpan, light, hyperbolic]
+targets:
+  - id: angel
+    kind: figure
+    subject_point: [0.55, 0.19]
+    label_box: [0.66, 0.31, 0.29, 0.07]
+  - id: matthew
+    kind: figure
+    subject_point: [0.49, 0.50]
+    label_box: [0.66, 0.48, 0.29, 0.07]
+  - id: book
+    kind: object
+    subject_point: [0.21, 0.59]
+    label_box: [0.02, 0.71, 0.28, 0.07]
+uses:
+  - structure: credit-theft
+    bindings: { the-true-source: angel, the-appropriator: matthew, the-work: book }
+  - structure: devil-on-shoulder
+    bindings: { the-listener: matthew, the-tempter: angel }
+  - structure: the-summoning
+    bindings: { the-apparition: angel, the-startled-witnesses: matthew }

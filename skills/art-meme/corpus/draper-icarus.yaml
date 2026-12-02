@@ -1,0 +1,62 @@
+id: draper-icarus
+title: The Lament for Icarus
+artist: Herbert James Draper
+date: '1898'
+source:
+  provider: commons
+  asset: File:Herbert Draper - The Lament for Icarus - Google Art Project.jpg
+  rights: public-domain
+image: images/draper-icarus.jpg
+what_is_happening: On sea-washed rocks beneath sunlit cliffs, a limp young man in
+  a loincloth lies dead with immense feathered wings still strapped to his arms, mourned
+  by three nude sea nymphs—one cradling him, one playing a lyre, and one gazing up
+  from the water below.
+legible_in_2s: true
+content_flags:
+- nudity
+content_intensity: moderate
+comic_registers:
+- dark
+- hyperbolic
+- wry
+- deadpan
+targets:
+- id: icarus
+  kind: figure
+  subject_point:
+  - 0.24
+  - 0.6
+  label_box:
+  - 0.04
+  - 0.85
+  - 0.28
+  - 0.07
+- id: wings
+  kind: object
+  subject_point:
+  - 0.82
+  - 0.48
+  label_box:
+  - 0.72
+  - 0.31
+  - 0.25
+  - 0.07
+- id: mourners
+  kind: group
+  subject_point:
+  - 0.64
+  - 0.3
+  label_box:
+  - 0.58
+  - 0.05
+  - 0.28
+  - 0.07
+uses:
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: wings
+    the-bleak-reality: icarus
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: mourners
+    the-anointed: icarus

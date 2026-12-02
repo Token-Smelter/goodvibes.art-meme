@@ -1,0 +1,80 @@
+id: david-napoleon
+title: Napoleon Crossing the Alps
+artist: Jacques-Louis David
+date: '1801'
+source:
+  provider: commons
+  asset: File:David - Napoleon crossing the Alps - Malmaison2.jpg
+  rights: public-domain
+image: images/david-napoleon.jpg
+what_is_happening: wrapped in a billowing golden-orange cloak and bicorne hat, Napoleon
+  sits composed on a wildly rearing white stallion and points upward while looking
+  straight at the viewer; far below the horse's belly tiny foot-soldiers strain to
+  push cannon wheels up the rocky mountain slope, and foreground boulders bear the
+  carved names BONAPARTE, HANNIBAL, and KAROLVS MAGNVS
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- hyperbolic
+- wry
+- deadpan
+- light
+targets:
+- id: napoleon
+  kind: figure
+  subject_point:
+  - 0.68
+  - 0.34
+  label_box:
+  - 0.72
+  - 0.39
+  - 0.26
+  - 0.07
+- id: stallion
+  kind: figure
+  subject_point:
+  - 0.35
+  - 0.4
+  label_box:
+  - 0.02
+  - 0.33
+  - 0.24
+  - 0.07
+- id: soldiers
+  kind: group
+  subject_point:
+  - 0.31
+  - 0.73
+  label_box:
+  - 0.18
+  - 0.58
+  - 0.24
+  - 0.06
+- id: inscribed-rocks
+  kind: object
+  subject_point:
+  - 0.13
+  - 0.86
+  label_box:
+  - 0.23
+  - 0.8
+  - 0.26
+  - 0.06
+uses:
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: napoleon
+    the-bleak-reality: soldiers
+- structure: fragile-edifice
+  bindings:
+    the-edifice: napoleon
+    the-load-bearing-detail: soldiers
+- structure: plan-collapse
+  bindings:
+    the-leader: napoleon
+    the-doomed-followers: soldiers
+- structure: smug-thesis
+  bindings:
+    the-provocateur: napoleon
+    the-thesis: inscribed-rocks

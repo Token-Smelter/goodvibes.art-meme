@@ -1,0 +1,69 @@
+id: degas-absinthe
+title: L'Absinthe
+artist: Edgar Degas
+date: 1875-1876
+source:
+  provider: commons
+  asset: File:Edgar Degas - In a Café - Google Art Project 2.jpg
+  rights: public-domain
+image: images/degas-absinthe.jpg
+what_is_happening: in a drab café behind angled empty marble tables, a slumped woman
+  stares vacantly downward past a cloudy glass of absinthe while a bearded man with
+  a pipe beside her looks off in another direction
+legible_in_2s: true
+content_flags:
+- substance-use
+content_intensity: mild
+comic_registers:
+- deadpan
+- wry
+- dark
+targets:
+- id: woman
+  kind: figure
+  subject_point:
+  - 0.4
+  - 0.29
+  label_box:
+  - 0.03
+  - 0.27
+  - 0.29
+  - 0.07
+- id: man
+  kind: figure
+  subject_point:
+  - 0.79
+  - 0.12
+  label_box:
+  - 0.6
+  - 0.02
+  - 0.3
+  - 0.06
+- id: absinthe
+  kind: object
+  subject_point:
+  - 0.66
+  - 0.38
+  label_box:
+  - 0.66
+  - 0.53
+  - 0.3
+  - 0.07
+- id: empty-table
+  kind: object
+  subject_point:
+  - 0.43
+  - 0.85
+  label_box:
+  - 0.62
+  - 0.88
+  - 0.32
+  - 0.07
+uses:
+- structure: the-long-wait
+  bindings:
+    the-waiter: woman
+    the-awaited-thing: empty-table
+- structure: the-overwhelm
+  bindings:
+    the-overwhelmed: woman

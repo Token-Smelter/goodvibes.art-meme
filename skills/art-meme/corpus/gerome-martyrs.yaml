@@ -1,0 +1,79 @@
+id: gerome-martyrs
+title: The Christian Martyrs' Last Prayer
+artist: Jean-Léon Gérôme
+date: '1883'
+source:
+  provider: commons
+  asset: File:The Christian Martyrs' Last Prayer GA&C.jpg
+  rights: public-domain
+image: images/gerome-martyrs.jpg
+what_is_happening: a large maned lion stalks onto the rutted sand of a packed Roman
+  amphitheater as another lion and a tiger emerge from a pit behind it, facing a huddled
+  cluster of kneeling martyrs and an upright white-bearded elder while crucified victims
+  burn on crosses along the arena wall
+legible_in_2s: true
+content_flags:
+- graphic-violence
+- death
+- animal-peril
+- religious-imagery
+content_intensity: moderate
+comic_registers:
+- dark
+- hyperbolic
+- deadpan
+targets:
+- id: lions
+  kind: group
+  subject_point:
+  - 0.36
+  - 0.66
+  label_box:
+  - 0.06
+  - 0.54
+  - 0.22
+  - 0.08
+- id: martyrs
+  kind: group
+  subject_point:
+  - 0.63
+  - 0.68
+  label_box:
+  - 0.43
+  - 0.84
+  - 0.26
+  - 0.08
+- id: burning_crucified
+  kind: group
+  subject_point:
+  - 0.95
+  - 0.58
+  label_box:
+  - 0.72
+  - 0.83
+  - 0.26
+  - 0.08
+- id: imperial_arena
+  kind: group
+  subject_point:
+  - 0.46
+  - 0.34
+  label_box:
+  - 0.24
+  - 0.06
+  - 0.27
+  - 0.08
+uses:
+- structure: sequential-reaper
+  bindings:
+    the-reaper: lions
+    the-fallen-predecessors: burning_crucified
+    the-next-target: martyrs
+- structure: the-reckoning
+  bindings:
+    the-condemned: martyrs
+    the-squad: lions
+- structure: lone-individual-vs-organized-force
+  bindings:
+    the-individual: martyrs
+    the-force: imperial_arena

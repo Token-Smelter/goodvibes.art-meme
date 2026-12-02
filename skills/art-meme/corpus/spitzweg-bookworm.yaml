@@ -1,0 +1,78 @@
+id: spitzweg-bookworm
+title: The Bookworm
+artist: Carl Spitzweg
+date: c. 1850
+source:
+  provider: commons
+  asset: File:Carl Spitzweg - "The Bookworm".jpg
+  rights: public-domain
+image: images/spitzweg-bookworm.jpg
+what_is_happening: an elderly scholar standing high atop a tall library stepladder
+  below a 'METAPHYSIK' shelf plaque holds one open book inches from his nose while
+  simultaneously holding a second open book in his other hand, tucking a third thick
+  folio under his arm, and clamping a fourth volume between his knees
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- wry
+- light
+- deadpan
+- absurdist
+- hyperbolic
+targets:
+- id: bookworm
+  kind: figure
+  subject_point:
+  - 0.55
+  - 0.32
+  label_box:
+  - 0.62
+  - 0.09
+  - 0.35
+  - 0.07
+- id: close-book
+  kind: object
+  subject_point:
+  - 0.41
+  - 0.28
+  label_box:
+  - 0.22
+  - 0.03
+  - 0.35
+  - 0.07
+- id: held-books
+  kind: group
+  subject_point:
+  - 0.58
+  - 0.39
+  label_box:
+  - 0.65
+  - 0.35
+  - 0.33
+  - 0.07
+- id: knee-book
+  kind: object
+  subject_point:
+  - 0.46
+  - 0.54
+  label_box:
+  - 0.03
+  - 0.56
+  - 0.35
+  - 0.07
+uses:
+- structure: temptation-triangle
+  bindings:
+    the-distracted: bookworm
+    the-temptation: close-book
+    the-neglected: held-books
+- structure: escalating-desperation
+  bindings:
+    the-actor: bookworm
+    the-original-problem: held-books
+    the-current-workaround: knee-book
+- structure: feral-consumption
+  bindings:
+    the-consumer: bookworm
+    the-consumed: close-book

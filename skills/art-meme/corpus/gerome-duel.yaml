@@ -1,0 +1,62 @@
+id: gerome-duel
+title: The Duel After the Masquerade
+artist: Jean-Léon Gérôme
+date: 1857-1859
+source:
+  provider: commons
+  asset: File:Suites d'un bal masqué - Gérôme - Musée Condé.jpg
+  rights: public-domain
+image: images/gerome-duel.jpg
+what_is_happening: in a misty winter forest clearing, a mortally wounded man in a
+  white Pierrot clown suit collapses into the arms of frantic costumed seconds pressing
+  his chest wound, while on the right the victorious duelist in feathered masquerade
+  dress and a Harlequin companion walk away into the fog without looking back
+legible_in_2s: true
+content_flags:
+- wound-imagery
+content_intensity: moderate
+comic_registers:
+- dark
+- wry
+- deadpan
+- absurdist
+targets:
+- id: pierrot
+  kind: figure
+  subject_point:
+  - 0.31
+  - 0.76
+  label_box:
+  - 0.185
+  - 0.89
+  - 0.25
+  - 0.07
+- id: seconds
+  kind: group
+  subject_point:
+  - 0.35
+  - 0.505
+  label_box:
+  - 0.22
+  - 0.22
+  - 0.26
+  - 0.07
+- id: departing-pair
+  kind: group
+  subject_point:
+  - 0.86
+  - 0.355
+  label_box:
+  - 0.71
+  - 0.16
+  - 0.26
+  - 0.07
+uses:
+- structure: the-exit
+  bindings:
+    the-departer: departing-pair
+    the-abandoned-mess: pierrot
+- structure: grim-necessary-work
+  bindings:
+    the-executor: seconds
+    the-task: pierrot

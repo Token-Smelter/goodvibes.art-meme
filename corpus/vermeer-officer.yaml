@@ -1,0 +1,35 @@
+id: vermeer-officer
+title: "Officer and Laughing Girl"
+artist: Johannes Vermeer
+date: "c. 1657"
+source:
+  provider: commons
+  asset: "File:Johannes Vermeer - De Soldaat en het Lachende Meisje - Google Art Project.jpg"
+  rights: public-domain
+image: images/vermeer-officer.jpg
+image_sha256: null
+what_is_happening: a large shadowy cavalier in a wide-brimmed black hat and red coat sits close in the left foreground with his hand on his hip, leaning across a sunlit table toward a smiling young woman in a white headscarf who holds a wineglass beneath a large wall map of Holland
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [wry, light, deadpan, hyperbolic]
+targets:
+  - id: officer
+    kind: figure
+    subject_point: [0.34, 0.68]
+    label_box: [0.03, 0.88, 0.28, 0.07]
+  - id: laughing_girl
+    kind: figure
+    subject_point: [0.81, 0.68]
+    label_box: [0.68, 0.88, 0.29, 0.07]
+  - id: wall_map
+    kind: object
+    subject_point: [0.76, 0.22]
+    label_box: [0.66, 0.01, 0.30, 0.06]
+uses:
+  - structure: devil-on-shoulder
+    bindings: { the-listener: laughing_girl, the-tempter: officer }
+  - structure: cheerful-doom
+    bindings: { the-cheerful-rider: laughing_girl, the-peril: officer }
+  - structure: hidden-pain-smile
+    bindings: { the-smiler: laughing_girl, the-hidden-suffering: officer }

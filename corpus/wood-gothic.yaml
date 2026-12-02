@@ -1,0 +1,41 @@
+id: wood-gothic
+title: American Gothic
+artist: Grant Wood
+date: "1930"
+source:
+  provider: commons
+  asset: "File:Grant Wood - American Gothic (1930).jpg"
+  rights: public-domain
+image: images/wood-gothic.jpg
+image_sha256: null
+what_is_happening: a stern, bespectacled older man in denim overalls and a dark jacket stares rigidly forward while gripping an upright three-pronged pitchfork, beside a tight-lipped woman in a brown apron who cuts her eyes sideways toward him in front of a white clapboard house with a pointed Gothic window
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [deadpan, wry, light]
+targets:
+  - id: woman
+    kind: figure
+    subject_point: [0.18, 0.68]
+    label_box: [0.03, 0.82, 0.28, 0.065]
+  - id: farmer
+    kind: figure
+    subject_point: [0.83, 0.52]
+    label_box: [0.70, 0.68, 0.27, 0.065]
+  - id: pitchfork
+    kind: object
+    subject_point: [0.56, 0.82]
+    label_box: [0.68, 0.86, 0.29, 0.065]
+  - id: house
+    kind: object
+    subject_point: [0.35, 0.16]
+    label_box: [0.03, 0.03, 0.26, 0.065]
+uses:
+  - structure: pointed-non-comment
+    bindings: { the-observer: woman, the-judged-behavior: farmer }
+  - structure: doubling-down
+    bindings: { the-defiant-holdout: farmer, the-witnesses: woman }
+  - structure: grim-necessary-work
+    bindings: { the-executor: farmer, the-task: pitchfork }
+  - structure: suppressed-rage
+    bindings: { the-composed-exterior: woman, the-rage-trigger: farmer }

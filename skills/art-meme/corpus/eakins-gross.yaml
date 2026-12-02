@@ -1,0 +1,69 @@
+id: eakins-gross
+title: The Gross Clinic
+artist: Thomas Eakins
+date: '1875'
+source:
+  provider: commons
+  asset: File:Thomas Eakins, American - Portrait of Dr. Samuel D. Gross (The Gross
+    Clinic) - Google Art Project.jpg
+  rights: public-domain
+image: images/eakins-gross.jpg
+what_is_happening: a white-haired surgeon stands in a dark frock coat holding a bloody
+  scalpel to lecture a tiered medical amphitheater while four assistants probe an
+  open incision on a patient's thigh and a woman at left recoils, shielding her eyes
+  in horror
+legible_in_2s: true
+content_flags:
+- gore
+- wound-imagery
+content_intensity: moderate
+comic_registers:
+- dark
+- wry
+- deadpan
+- hyperbolic
+targets:
+- id: surgeon
+  kind: figure
+  subject_point:
+  - 0.45
+  - 0.49
+  label_box:
+  - 0.56
+  - 0.31
+  - 0.29
+  - 0.07
+- id: wound
+  kind: object
+  subject_point:
+  - 0.63
+  - 0.72
+  label_box:
+  - 0.55
+  - 0.9
+  - 0.3
+  - 0.07
+- id: mourner
+  kind: figure
+  subject_point:
+  - 0.11
+  - 0.62
+  label_box:
+  - 0.02
+  - 0.5
+  - 0.26
+  - 0.07
+uses:
+- structure: the-live-demo
+  bindings:
+    the-demonstrator: surgeon
+    the-subject: wound
+    the-mourners: mourner
+- structure: grim-necessary-work
+  bindings:
+    the-executor: surgeon
+    the-task: wound
+- structure: slow-retreat
+  bindings:
+    the-recoiler: mourner
+    the-unwanted-sight: wound

@@ -1,0 +1,35 @@
+id: brouwer-bitter
+title: The Bitter Potion
+artist: Adriaen Brouwer
+date: c. 1636-1638
+source:
+  provider: commons
+  asset: "File:Adriaen Brouwer - The Bitter Potion - Google Art Project.jpg"
+  rights: public-domain
+image: images/brouwer-bitter.jpg
+image_sha256: null
+what_is_happening: a dark-haired man in a soft cap clutches a small glass medicine vial to his chest with one hand and holds a shallow dosing cup in the other while squeezing his eyes shut and flinging his mouth wide open in a violent, gagging grimace
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers: [hyperbolic, wry, light, absurdist]
+targets:
+  - id: patient
+    kind: figure
+    subject_point: [0.15, 0.50]
+    label_box: [0.02, 0.02, 0.26, 0.065]
+  - id: bottle
+    kind: object
+    subject_point: [0.66, 0.65]
+    label_box: [0.06, 0.66, 0.28, 0.065]
+  - id: cup
+    kind: object
+    subject_point: [0.71, 0.92]
+    label_box: [0.18, 0.89, 0.28, 0.065]
+uses:
+  - structure: truth-rejected
+    bindings: { the-rejector: patient, the-unwanted-truth: bottle }
+  - structure: disproportionate-pain
+    bindings: { the-bitten: patient, the-tiny-thing: cup }
+  - structure: the-overwhelm
+    bindings: { the-overwhelmed: patient }

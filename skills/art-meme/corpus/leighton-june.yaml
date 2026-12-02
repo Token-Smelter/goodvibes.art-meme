@@ -1,0 +1,60 @@
+id: leighton-june
+title: Flaming June
+artist: Frederic Leighton
+date: c. 1895
+source:
+  provider: commons
+  asset: File:Flaming June, by Frederic Lord Leighton (1830-1896).jpg
+  rights: public-domain
+image: images/leighton-june.jpg
+what_is_happening: a young woman in billowing, luminous orange drapery sleeps deeply
+  curled on a white marble bench beneath an overhanging branch of red oleander blossoms,
+  while bright afternoon sunlight glints across the open Mediterranean sea behind
+  her
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- light
+- wry
+- deadpan
+targets:
+- id: sleeper
+  kind: figure
+  subject_point:
+  - 0.75
+  - 0.7
+  label_box:
+  - 0.64
+  - 0.9
+  - 0.3
+  - 0.07
+- id: sunlit-sea
+  kind: region
+  subject_point:
+  - 0.1
+  - 0.178
+  label_box:
+  - 0.05
+  - 0.07
+  - 0.28
+  - 0.07
+- id: oleander
+  kind: object
+  subject_point:
+  - 0.81
+  - 0.18
+  label_box:
+  - 0.39
+  - 0.07
+  - 0.26
+  - 0.07
+uses:
+- structure: the-long-wait
+  bindings:
+    the-waiter: sleeper
+    the-awaited-thing: sunlit-sea
+- structure: ambush-mid-routine
+  bindings:
+    the-unsuspecting: sleeper
+    the-lurking-threat: oleander

@@ -1,0 +1,80 @@
+id: david-horatii
+title: Oath of the Horatii
+artist: Jacques-Louis David
+date: '1784'
+source:
+  provider: commons
+  asset: File:Le Serment des Horaces - Jacques-Louis David - Musée du Louvre Peintures
+    INV 3692 ; MR 1432.jpg
+  rights: public-domain
+image: images/david-horatii.jpg
+what_is_happening: inside an austere stone hall, three armored brothers salute in
+  unison toward three bare swords held aloft by their bearded father in a red cloak,
+  while behind his back the women and children of the household slump together weeping
+legible_in_2s: true
+content_flags: []
+content_intensity: mild
+comic_registers:
+- hyperbolic
+- wry
+- deadpan
+- dark
+targets:
+- id: brothers
+  kind: group
+  subject_point:
+  - 0.19
+  - 0.365
+  label_box:
+  - 0.06
+  - 0.12
+  - 0.25
+  - 0.07
+- id: swords
+  kind: object
+  subject_point:
+  - 0.478
+  - 0.315
+  label_box:
+  - 0.35
+  - 0.05
+  - 0.25
+  - 0.07
+- id: father
+  kind: figure
+  subject_point:
+  - 0.57
+  - 0.385
+  label_box:
+  - 0.5
+  - 0.19
+  - 0.25
+  - 0.07
+- id: mourners
+  kind: group
+  subject_point:
+  - 0.85
+  - 0.54
+  label_box:
+  - 0.72
+  - 0.34
+  - 0.25
+  - 0.07
+uses:
+- structure: flourish-on-mundane
+  bindings:
+    the-bestower: father
+    the-anointed: brothers
+- structure: grim-necessary-work
+  bindings:
+    the-executor: brothers
+    the-task: swords
+- structure: reality-vs-dream
+  bindings:
+    the-glorious-claim: brothers
+    the-bleak-reality: mourners
+- structure: neglected-priority
+  bindings:
+    the-doting-party: father
+    the-favored: brothers
+    the-neglected: mourners
